@@ -81,7 +81,7 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 **Recent verified repository progress:**
 - The suitcase-style body is the canonical product direction; references to a dog-inspired or four-legged form are incorrect and superseded.
-- The intended form is a compact suitcase-style four-wheel assistant with an integrated pull handle; the 8–10 kg target and 10 kg maximum remain design targets, not measured prototype values.
+- The intended form is a compact suitcase-style four-wheel assistant with an integrated pull handle; mass and payload limits remain TBD pending the suitcase-form mechanical design, centre-of-gravity analysis and verification; previous rover-form mass targets are superseded.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 

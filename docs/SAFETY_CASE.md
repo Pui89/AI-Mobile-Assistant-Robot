@@ -1,69 +1,68 @@
 # PUI89 AI NOMAD — Initial Safety Case and Validation Gates
 
-**Status: PROPOSED / DOCUMENTARY BASELINE ONLY. This is not a completed hazard analysis, a verified safety system, a certification, or permission to operate a physical robot.**
+**Canonical form:** Upright premium suitcase-style four-wheel mobile assistant with four integrated wheels and a retractable telescopic handle.  
+**Status:** PROPOSED / DOCUMENTARY BASELINE ONLY. This is not a completed hazard analysis, verified safety system, certification or permission to operate a physical robot.
 
 ## Intended use and boundaries
 
-PUI89 AI NOMAD is an early-stage, owner-supervised compact four-wheel mobile-assistant concept for suitable indoor and outdoor everyday environments. Intended research areas include supervised accompaniment, carrying items within a future validated payload envelope, environmental observation and navigation assistance.
+PUI89 AI NOMAD is an early-stage, owner-supervised mobile-assistant concept with a familiar premium-luggage appearance. Its current design identity is an upright suitcase-style enclosure, four integrated wheels, a retractable telescopic handle, Deep Navy finish and restrained Electric Cyan details. The understated appearance is a visual-design objective; it must not conceal safety-critical status, required disclosures or venue rules.
 
-NOMAD is not an emergency responder, mobility aid, security/enforcement device, child or pet caretaker, or unsupervised roaming robot. It must not enter hazardous areas, approach road traffic, enter water, climb stairs, cross unverified terrain, or continue a mission merely to complete a task. A person remains responsible for supervision and decisions.
+Candidate use includes user-directed manual handling and future supervised mobility only after the mechanical, electrical and safety design is established. Autonomous following, unsupervised public-space operation, emergency response, security/enforcement, child or pet care, mobility-aid use and hazardous-area entry are not assumed or authorised by this document.
 
-The current compact design targets are **28 cm wide × 22 cm long/deep × 45 cm high** (body height excluding the extended handle), with a maximum total mass of **8 kg including battery** and four protected wheels. These are proposed targets only, not measured operating limits. Payload, wheel diameter, ground clearance, speed, braking/stop distance, turning clearance, slope, terrain, weather and endurance limits remain undefined or unvalidated. The current repository does not establish a built or field-validated robot, real sensor integration, verified emergency stop, battery protection hardware, ingress rating or fire performance.
+**No current dimensions, complete-system mass, payload, drive layout, speed, braking distance, slope limit, threshold limit, endurance or environmental rating is established by this safety case.** Previous dimensions and mass targets associated with an earlier compact rover direction are superseded. Current values must be derived from the suitcase-form design and verified calculations/tests.
 
 ## Safety principles
 
-1. **No motion by default in software tests.** All movement interfaces remain mock, proposal-only or simulation-only unless a separately reviewed physical test plan is approved.
-2. **Human supervision.** Movement, following, carrying, recovery and restart require an accountable operator and a clearly defined supervision boundary.
-3. **Fail closed on uncertainty.** Missing, stale, conflicting, implausible or uncalibrated inputs must not be interpreted as a safe path or safe operating condition.
-4. **Safe stop is context-specific.** A stop request must be designed and tested for the actual wheel-drive configuration and braking behaviour, terrain and load; software alone cannot guarantee a physical stop or prevent a fall.
-5. **Independent protection.** Motor-current/thermal limits, battery protection, physical emergency stop and electrical isolation must not depend solely on an AI model or network connection.
-6. **No unsupported claims.** Do not claim safe stair climbing, obstacle avoidance, child/pet safety, all-weather operation, waterproofing, fire resistance, payload capacity, endurance or autonomous navigation without appropriate evidence.
+1. No physical motion in software tests. Movement interfaces remain mock, proposal-only or simulation-only unless a separately reviewed physical test plan is approved.
+2. Human supervision and explicit user control are required for any future powered movement.
+3. Fail closed on uncertainty: missing, stale, conflicting, implausible or uncalibrated inputs must not be interpreted as a safe path.
+4. Safe stop is configuration-specific. Braking behaviour must be designed and tested for the actual wheel/drive configuration, payload, floor and slope; software alone cannot guarantee a physical stop.
+5. Independent protection: emergency stop, motor-current/thermal limits, battery protection and electrical isolation must not depend solely on AI or network connectivity.
+6. No unsupported claims for autonomous following, obstacle avoidance, child/pet safety, public-space autonomy, payload, endurance, weatherproofing, water resistance, ingress rating or fire performance.
+7. The suitcase-inspired appearance must not hide system identity where disclosure is required, safety status, sensing indicators or venue/accessibility rules.
 
 ## Hazard register and required controls
 
 | Hazard area | Foreseeable failure or harm | Required design and validation controls |
 |---|---|---|
-| Locomotion, balance and falls | Trip, stumble, collapse, tip-over, unstable recovery, loss of balance under load or on uneven ground | Define a bounded operating envelope by wheel configuration, speed, steering, braking, slope, surface, step/threshold, payload and centre of mass. Test tip-over, wheel obstruction, braking/stop distance, recovery and fault transitions with an instrumented test setup before any supervised physical trial. No stairs, edges, steep slopes or loose/unknown terrain until separately assessed. |
-| People, children and animals | Collision, fright, trapping, paw/hand injury, unexpected approach or movement near a vulnerable person | Define separation distances, speed/force limits, approach and retreat rules, visibility and human override. Test representative contact and avoidance cases with safe surrogates before people or animals are present. Never rely on AI perception alone for protective separation. |
-| Joints, limbs and payload | Pinch, crush, shear, entanglement, dropped load, overload or limb obstruction | Guard accessible pinch/shear zones; define mechanical stops and torque/current limits; secure payload and prevent load shift. Validate worst-case load, wheel-drive state transition, jam, obstruction and power-loss cases. Do not carry people, animals, hazardous materials or unrestrained loads. |
-| Navigation and environment | Stairs, ledges, glass, reflective surfaces, darkness, rain, puddles, mud, dust, loose ground, slopes, heat/cold or GPS/network loss cause unsafe movement | Keep the permitted environment explicit and conservative. Validate each sensor and operating condition independently; unknown or out-of-envelope terrain triggers a supervised stop/abort. GPS is not a safety sensor; loss or spoofing must not create an unsafe route. No water entry or operation in flood/current. |
-| Battery, charging, electrical and fire | Cell damage, short circuit, overcurrent, overheating, charging fault, thermal runaway, electric shock or fire | Use a separately engineered battery pack, BMS, fuse/overcurrent protection, temperature monitoring, protected wiring/connectors and safe charging/storage procedure. Validate cell/pack, charger and assembled system with qualified methods. Isolate damaged or abnormal batteries; do not charge unattended or after impact/water ingress until inspected. No fire-resistant/fireproof claim without exact-system testing. |
-| Water, dust and weather | Ingress through seams/connectors, condensation, corrosion, wet-ground damage, short circuit or loss of traction | Define separate exposure limits for rain, splash, puddles, humidity, dust and temperature. Design sealing, drainage, corrosion control and service access for the actual configuration. Test components and complete assembly, including joints, connectors and service panels. No IP rating or waterproof/weatherproof claim until tested. |
-| Communications, software and security | Lost link, stale/replayed command, compromised update, sensor spoofing, unsafe restart or unauthorized movement | Local safety behavior must not depend on cloud or continuous network. Authenticate and validate commands; expire stale proposals; use least privilege and reviewed updates. On loss of required communications or localization, inhibit new movement proposals and request the validated local safe state. No remote movement without explicit owner authorization and safeguards. |
-| Privacy, misuse and recovery | Unnecessary recording, location disclosure, unauthorized following, unsafe manual lifting/towing or restart after a fault | Minimize camera/audio/location collection; provide visible sensing status, access controls, retention limits and deletion. Require owner authorization and manual inspection for recovery after a fall, impact, ingress, battery fault or emergency stop. Provide a documented carry/lift/tow method that avoids pinch and load hazards. |
+| Stability and payload | Tip-over, load shift, unstable handling or uncontrolled movement on slope | Define mass, payload, centre of gravity, wheelbase/track, speed, slope and threshold envelope. Analyse worst-case payload placement and verify with an instrumented setup. |
+| Wheels and locomotion | Wheel jam/slip, caster shimmy, unintended movement, poor stopping or floor damage | Select wheel/drive architecture through a documented trade study; guard pinch points; define current/speed limits and brake strategy; test slip, jam, stopping distance and floor conditions. |
+| People and public spaces | Pedestrian collision, trip hazard, unexpected movement, accessibility conflict or venue-rule violation | Keep user control and supervision explicit; define exclusion/operating zones, approach speed and stop rules; conduct controlled human-factors evaluation before any public trial. |
+| Telescopic handle and manual handling | Handle collapse, pinch, pull-over, lifting injury or poor ergonomics | Define load cases, locking mechanism, handle proof-test criteria, pinch protection, grip and lifting/rolling guidance. |
+| Battery, charging and electrical | Cell damage, short circuit, overcurrent, overheating, charging fault or fire | Engineer a suitable battery/BMS, fuses, temperature monitoring, protected wiring/connectors and safe charging/storage. Test the exact pack, charger and assembled system using qualified methods. |
+| Enclosure and environment | Water/dust ingress, impact damage, corrosion, condensation or loss of traction | Define exposure limits for rain, splash, puddles, humidity, dust and temperature; test components and complete assembly. No IP/weatherproof claim until verified. |
+| Sensors and perception | Blind spots, occlusion by handle/load/body, dirty lens, stale or conflicting observations | Map sensor coverage with handle positions and carried loads; validate calibration, freshness and degraded modes; unknown coverage must not imply a safe path. |
+| Communications/software/security | Lost link, stale command, compromised update, unsafe restart or unauthorised movement | Keep local safety behaviour independent of cloud; authenticate/expire commands; use least privilege and reviewed updates; inhibit movement proposals on critical faults. |
+| Privacy and transparency | Unnecessary recording, hidden sensing or misleading bystanders/owners | Minimise capture; provide clear owner-facing sensing/status controls, retention/deletion policy and required disclosures. Design discretion must not become concealment. |
+| Recovery and maintenance | Unsafe lifting/towing, restart after fall/impact/ingress or hidden damage | Document manual handling, isolation and inspection; require human inspection and deliberate reset after safety faults, impacts, ingress or battery abnormality. |
 
 ## Required operating states
 
-The software and future hardware design must distinguish at least:
-
-- **SUPERVISED_READY:** required checks pass within a specifically validated operating envelope; operator is present and supervising.
-- **ADVISORY:** non-critical maintenance or environmental deviation; operator is informed.
-- **RESTRICTED:** a bounded function or area is unavailable; no proposal may exceed the remaining verified envelope.
-- **SAFE_STOP_REQUESTED:** request the project-specific stop behavior; this label does not prove that physical motion has stopped.
-- **UNKNOWN_DEGRADED:** required localization, sensing, communication, battery or actuator-health evidence is missing, stale, invalid or conflicting.
+The future software/hardware design must distinguish:
+- **MANUAL_HANDLING:** conventional user-directed pull/roll handling; no powered autonomy implied.
+- **SUPERVISED_READY:** only after required checks pass within a validated envelope and an accountable operator is supervising.
+- **ADVISORY:** non-critical status or maintenance information.
+- **RESTRICTED:** one or more functions unavailable; no proposal may exceed the remaining verified envelope.
+- **SAFE_STOP_REQUESTED:** request the project-specific stop behaviour; this label does not prove physical motion has stopped.
+- **UNKNOWN_DEGRADED:** required localisation, sensing, communication, battery or actuator evidence is missing, stale, invalid or conflicting.
 - **EMERGENCY:** operator or independently validated protective system initiates the documented emergency procedure.
-- **RECOVERY_REQUIRED:** movement remains inhibited pending human inspection and authorized reset.
+- **RECOVERY_REQUIRED:** movement remains inhibited pending human inspection and authorised reset.
 
-Do not report a global NORMAL or SAFE state when a safety-relevant subsystem is unknown. Do not automatically resume after a fall, collision, emergency stop, sensor fault, loss of localization or power interruption.
+## Validation gates
 
-## Minimum validation sequence before physical trials
+1. **G0 — Identity and intended use:** suitcase form, user journey, manual handling and supervised-use boundaries approved.
+2. **G1 — Mechanical requirements:** dimensions, mass, payload, centre of gravity, wheel geometry, handle and enclosure specified.
+3. **G2 — Hazard analysis:** hazards, controls, residual risks and reviewer recorded.
+4. **G3 — Simulation:** wheel, payload, stability, sensor coverage and fault scenarios evaluated with assumptions recorded.
+5. **G4 — Component/bench:** identified wheels, drive, handle, battery, sensors and stop hardware tested under controlled conditions.
+6. **G5 — Integrated system:** interfaces, faults, emergency stop, loss-of-power response and restart inhibition tested.
+7. **G6 — Supervised trial:** only after G0–G5 review, permissions and risk approval.
+8. **G7 — Release/compliance:** destination-market obligations and independent assessments completed as applicable.
 
-1. **Requirements and hazard analysis:** define intended users, supervision, excluded environments, operating envelope, payload, foreseeable misuse and risk controls.
-2. **Software-only tests:** deterministic tests for invalid/stale/conflicting observations, command expiry, lost link, localization uncertainty, emergency-stop requests, restart lockout and safe-state transitions. No hardware commands.
-3. **Component evidence:** review actuator, gearbox, joint, battery, BMS, charger, wiring, connector, enclosure and sensor specifications and licences.
-4. **Bench and surrogate tests:** independently approved, guarded and instrumented tests for joint limits, torque/current, thermal behavior, contact forces, braking/stop distance, power loss, falls and payload retention. Keep people and animals out of the test area.
-5. **Environmental tests:** controlled ingress, humidity/condensation, dust, temperature, corrosion and post-exposure electrical/function checks for the exact assembly. No exposure beyond an approved test plan.
-6. **Supervised mobility trials:** only after prior gates pass; use a controlled closed test area, trained operators, independent emergency stop, spotters where appropriate, exclusion zones, staged speed/terrain/load increments and a documented abort plan.
-7. **Evidence review:** record exact hardware/software revision, method, calibration, conditions, sample counts, failures, stop performance, recovery, reviewer and date. Publish only the tested envelope.
+A software test cannot pass a physical-safety gate. Simulation, bench, field and certified evidence remain separate.
 
-## Mandatory abort and inspection triggers
+## Current conclusion
 
-Stop the trial and inhibit restart after unexpected motion, loss of balance, collision, joint/actuator fault, abnormal noise or temperature, battery swelling/damage, smoke/odor, water ingress, exposed wiring, sensor disagreement, localization loss, emergency-stop activation or loss of operator supervision. A qualified person must inspect and authorize recovery where risk warrants it.
+NOMAD remains an early software/design concept. The suitcase form is the current canonical design direction, but no physical prototype, integrated drive system, verified emergency stop, payload, stopping performance, battery protection hardware, ingress rating or field safety is established. All physical safeguards and mobility capabilities remain NOT VERIFIED / NOT VALIDATED.
 
-## Evidence and status policy
-
-Use **PROPOSED**, **IMPLEMENTED**, **TESTED**, **MEASURED**, **SIMULATION-ONLY**, **NOT VERIFIED** and **NOT VALIDATED** precisely. A passing software test proves only the tested software behavior. Simulation, component datasheets and concept artwork do not prove assembled-robot or field safety.
-
-**Current conclusion:** NOMAD remains an early software/design concept. The hazards and gates in this document are requirements for future work; physical safeguards, locomotion, stability, payload, emergency stopping, battery safety, environmental protection and real-world performance remain **NOT VERIFIED / NOT VALIDATED**.
-
-_Last reviewed: 8 November 2026 (Asia/Bangkok)._
+_Last reviewed: 28 November 2026 (Asia/Bangkok)._
