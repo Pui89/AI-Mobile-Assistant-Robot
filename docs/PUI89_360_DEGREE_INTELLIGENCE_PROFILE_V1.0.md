@@ -3,11 +3,11 @@
 **Status:** Proposed product-specific requirements; no physical prototype or integrated 360° sensor suite is established.
 
 ## Mission
-Support a discreet suitcase-style personal assistant that can provide its owner with a clear, local understanding of nearby surroundings while blending naturally into everyday travel settings. The intended public presence is understated and non-threatening—not that of an obvious robot or robotic bodyguard. The upright luggage form, four integrated wheels and retractable telescopic handle are the canonical product identity.
+Support an understated suitcase-style personal assistant that provides its owner with a clear, local understanding of nearby surroundings. Its familiar luggage-inspired appearance should be calm and non-threatening, while safety-critical status, required disclosures and venue rules remain respected. The upright luggage form, four integrated wheels and retractable telescopic handle are the canonical product identity.
 
 ## Candidate workflow
 1. Define supervised indoor and suitable outdoor operating zones.
-2. Map candidate sensor fields of view around the upright suitcase body, telescopic handle, four wheels and carried loads; integrate sensors discreetly without sacrificing coverage or serviceability.
+2. Map candidate sensor fields of view around the upright suitcase body, telescopic handle, four wheels and carried loads; integrate sensors with a clean, function-led appearance without sacrificing field of view, safety visibility or serviceability.
 3. Detect relevant obstacles, people and environmental context; preserve object tracks only when continuity is verified.
 4. Estimate local free/occupied/unknown space only when calibrated depth or range evidence exists.
 5. Provide concise status and route-context advice; stop or request human input when coverage or localisation is uncertain.

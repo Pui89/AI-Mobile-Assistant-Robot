@@ -24,13 +24,13 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is an **upright suitcase-style mobile assistant designed to blend into everyday travel settings**. Its defining form is ordinary premium luggage: four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so people nearby do not immediately perceive it as a robot or robotic bodyguard. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is an **upright suitcase-style mobile assistant designed to blend into everyday travel settings**. Its defining form is ordinary premium luggage: four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
 
-## Discreet design philosophy
+## Understated, transparent design philosophy
 
 > **Designed to blend in, built to assist.**
 
-NOMAD should look like a normal premium suitcase rather than an obvious robot. Its public presence should be understated, quiet and non-threatening—useful without becoming the centre of attention. Movement should be smooth, predictable and natural when future engineering and testing support it. Avoid unnecessary lighting, sounds, exposed robotic styling and abrupt motion. This is a design objective, not a validated behavioural capability. Safety-critical status and legally required disclosures must remain clear.
+NOMAD uses familiar premium-luggage design cues to create an understated, non-threatening appearance. This is a visual-design objective, not a reason to conceal that the product is an assisted mobile system. Safety-critical status, owner-facing information, legally required disclosures and venue rules must remain clear. Future movement should be smooth, predictable and natural only if engineering and supervised testing support those claims. Avoid unnecessary lighting, sounds, exposed styling and abrupt motion.
 
 ## Intended role
 
