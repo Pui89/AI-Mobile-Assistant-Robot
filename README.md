@@ -234,3 +234,22 @@ When inputs are missing, stale, conflicting or unreliable, show the reason and a
 **Proposed requirements — not implemented, camera hardware not selected, not field-validated.** A restart returns to a safe software state and repeats self-checks; it never automatically resumes motion or erases fault history. Detect stalls, impact/fall, abnormal power, sensor faults or software failures; stop safely, log the event, run bounded diagnostics and resume only after the fault is cleared. Suspected electrical short, overheating or physical damage requires hardware isolation and human inspection; do not repeatedly power-cycle. Camera inputs are local-first and are not the sole safety sensor.
 
 An optional forward/environment camera may support local navigation assistance and post-event inspection. After tip-over or a jam, stop drive, assess posture and available route; do not self-right unless engineered and tested. Return-to-Owner is not assumed available.
+
+
+## Responsible Product Design
+
+AI NOMAD is designed as a discreet, premium upright suitcase-style assistant. Its unobtrusive appearance must never conceal its operating state or weaken user control.
+
+- **User-directed operation:** the owner initiates and supervises movement and can stop the product directly. Do not assume autonomous following or unattended operation.
+- **Safe movement:** stop drive and report the condition when an obstacle, stall, impact/fall, sensor fault, abnormal power or software fault makes movement unreliable. Do not automatically resume after a fault.
+- **Transparent status:** safety warnings, low-power state and fault indications must remain visible/audible as appropriate, even when quiet and discreet operation is a design goal.
+- **Privacy:** use camera/environment data only for the authorised assistance task, with local-first handling as specified; do not record unrelated people or spaces unnecessarily.
+- **Evidence honesty:** four-wheel suitcase styling and design intent do not establish validated following, payload, range, obstacle handling or field mobility.
+
+| Evidence area | Current status | Evidence rule |
+|---|---|---|
+| Responsible requirements | DOCUMENTED | This README and linked NOMAD safety/privacy requirements |
+| Responsible-feature implementation | NOT YET VERIFIED | Requires traceable integrated movement, stop and status controls |
+| Responsible-feature testing | NOT YET VERIFIED | Requires recorded obstacle, fault, stop-distance and user-control tests |
+
+Do not infer IMPLEMENTED or TESTED from a design description or simulation alone.
