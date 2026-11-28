@@ -51,10 +51,10 @@ These are proposed product directions, not verified or implemented capabilities.
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Total mass | Preliminary target 8–10 kg; 10 kg maximum | Target only; not measured |
+| Total mass | TBD pending suitcase-form mechanical design and centre-of-gravity analysis | Not yet specified or measured |
 | Dimensions, payload and wheel layout | To be defined through product and user research | Not established |
 
-The 10 kg figure is a preliminary complete-product design ceiling, not a measured prototype result. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
+Total mass and payload limits remain TBD pending the suitcase-form mechanical design, centre-of-gravity analysis and verification. Previous rover-form mass targets are superseded. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
 
 ## Safety, privacy and evidence
 
@@ -186,7 +186,7 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 A reproducible resource-aware inference policy showing when lightweight specialist perception is sufficient, when semantic escalation is useful, and how uncertainty and compute constraints should govern degraded operation.
 
 ### Product and publication boundaries
-AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integrated pull handle; its 8–10 kg mass target and 10 kg maximum design limit are unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
+AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integrated pull handle; its total mass and payload limits remain TBD pending engineering analysis and measured testing. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
 
 ## 360° Intelligence
 
