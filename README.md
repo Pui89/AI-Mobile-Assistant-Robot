@@ -234,3 +234,21 @@ When inputs are missing, stale, conflicting or unreliable, show the reason and a
 **Proposed requirements — not implemented, camera hardware not selected, not field-validated.** A restart returns to a safe software state and repeats self-checks; it never automatically resumes motion or erases fault history. Detect stalls, impact/fall, abnormal power, sensor faults or software failures; stop safely, log the event, run bounded diagnostics and resume only after the fault is cleared. Suspected electrical short, overheating or physical damage requires hardware isolation and human inspection; do not repeatedly power-cycle. Camera inputs are local-first and are not the sole safety sensor.
 
 An optional forward/environment camera may support local navigation assistance and post-event inspection. After tip-over or a jam, stop drive, assess posture and available route; do not self-right unless engineered and tested. Return-to-Owner is not assumed available.
+
+## PUI89 Product Excellence Standard
+
+**Easy to Engineer. Easy to Use. Loved by Customers.**
+
+AI NOMAD combines discreet premium-suitcase styling with user-directed mobile assistance. It should be easy to understand, comfortable to accompany and straightforward to service.
+- **Engineerability:** documented four-wheel chassis, handle, enclosure, power and sensor interfaces; replaceable wheel/handle modules; clear diagnostics, drawings, BOM and service procedures.
+- **Ease of use:** intuitive setup and user-directed operation, natural manual handling, clear status, simple charging and accessible physical stop/power controls.
+- **Premium experience:** refined suitcase appearance, Deep Navy with restrained Electric Cyan details, quiet and smooth movement, stable handling and a non-threatening public presence. Never hide safety-critical indicators.
+- **Performance:** measure stability, noise, turning, stopping distance, obstacle response, handle ergonomics, runtime and surface limits. Smooth and quiet movement are design goals until demonstrated by tests.
+- **Safety and reliability:** define supervised operating envelope, safe-stop, loss-of-control/link response, pinch-point and tip-over assessment, battery protection, fault diagnostics and human recovery.
+- **Commercial objective:** validate travel/hospitality use cases, user handling expectations, willingness to pay, serviceability, warranty exposure and positive unit economics. Profitability and best-seller potential are goals, not established results.
+
+**Customer experience goal:** NOMAD should feel like a premium, discreet mobility companion—not a complicated robot or intimidating bodyguard. The user remains in control, with predictable movement and clear feedback.
+
+**Evidence boundary:** the four-wheel suitcase design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
+
+**Mass-production gate:** require design/prototype verification, mobility and safety validation, battery/durability testing, manufacturing quality readiness, applicable transport/regulatory review and accepted pilot production.
