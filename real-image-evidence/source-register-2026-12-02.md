@@ -22,3 +22,10 @@ Checked 2026-12-02. Candidate only; no image downloaded or accepted.
 - Although the metadata displays CC BY 4.0 for images, the dataset description explicitly says it is made available for academic use only. Reject for PUI89 commercial use; do not download.
 
 Gate: 0 accepted / 0 downloaded / 0 hashed / 0 perception runs.
+
+## New dataset lead — Ground Mobile Robot Perception Dataset (GMRPD) (2026-12-02)
+- Original repository: https://github.com/HKUSTGZ-IADC/GMRPD
+- Described as 3,896 real RGB-D images at 1280×720 with hand-labelled drivable-area/road-anomaly segmentation, 30 common ground-mobile-robot scenes and 18 anomaly types; RealSense D415 depth, invalid border pixels noted by publisher.
+- Creator/publisher country, capture country, exact version, direct file URLs, dataset licence, commercial permission and third-party rights: NOT VERIFIED. Repository page does not expose an adequate licence statement in the reviewed metadata; download links include Google Drive/Lab NAS.
+- Intended use: possible terrain/drivable-area evaluation, but environment imagery is not evidence that AI NOMAD itself traversed terrain.
+- Decision: DISCOVERED / SOURCE VERIFIED / RIGHTS REVIEW REQUIRED / NOT DOWNLOADED / HOLD. No accepted data, SHA-256, annotation audit or inference.
