@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T06:28:57.393101+07:00",
+    "cadence": "daily",
+    "score": 30,
+    "score_percent": 30,
+    "evidence_coverage_percent": 88,
+    "evidence_confidence_proxy": "High",
+    "shared_ai_core_integration_percent": 0
+  }
+]
