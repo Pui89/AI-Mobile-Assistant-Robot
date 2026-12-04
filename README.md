@@ -302,3 +302,27 @@ AI NOMAD combines discreet premium-suitcase styling with user-directed mobile as
 **Evidence boundary:** the four-wheel suitcase design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
 
 **Mass-production gate:** require design/prototype verification, mobility and safety validation, battery/durability testing, manufacturing quality readiness, applicable transport/regulatory review and accepted pilot production.
+
+## Reinforcement Learning & Research Links
+
+**Status: proposed simulation research direction only.** RL may be investigated for four-wheel mobile navigation, route selection, terrain-aware speed recommendations, ramp/threshold negotiation and safe-stop recovery. NOMAD remains a compact four-wheel mobile assistant; quadruped or legged policies are not applicable to its physical architecture.
+
+- [Hugging Face — Simaihub mobile robot navigation sample](https://huggingface.co/datasets/Simaihub/Simaihub_Mobile_Robot_Navigation_Training_Dataset_sample) — transfer candidate only; exact licence, source provenance, origin and commercial-use rights remain **HOLD**.
+- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
+
+**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
+
+## Canonical Q1 Research Topics & Academic Collaboration
+
+The two candidate studies for AI NOMAD are maintained in the central PUI89-Research register. NOMAD remains a compact vertical four-wheel mobile assistant, not a legged robot. These are proposed topics, not confirmed novelty or completed experiments.
+
+1. **N01 — Learning Adaptive Wheel–Terrain Interaction for a Compact Four-Wheel Mobile Assistant**
+2. **N02 — Uncertainty-Aware Traversability and Mobility-Failure Prediction for Four-Wheel Outdoor Robots**
+
+- [Canonical 12-topic Q1 portfolio and lecturer collaboration framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
+- [AI NOMAD end-to-end research plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/end-to-end/04-ai-nomad.md)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+
+Topic IDs and titles above follow the central register. Lecturer participation and authorship remain unconfirmed until explicitly agreed.
