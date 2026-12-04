@@ -147,7 +147,7 @@ The current Hugging Face release says faces and licence plates are blurred and t
 
 Known sensor brands in the documentation include SICK, ESPROS, Baumer, FLIR, Texas Instruments and an Intel PC; no China-origin supplier is identified in the reviewed sensor list, but the four ultrasonic sensor models and complete supplier/manufacturing origins remain unverified. It is a labeled multimodal object-detection/safety dataset, not a continuous NOMAD navigation-trajectory dataset.
 
-**Decision: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW.** CC BY-SA 4.0 may impose obligations incompatible with proprietary product/data distribution; obtain a legal compatibility review and exact rights-holder terms before considering commercial ML use. Do not download the 3.97 GB conversion or request/obtain the source data without a separate explicit approval.
+**Decision: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW.** CC BY-SA 4.0 may impose obligations incompatible with proprietary product/data distribution; obtain a legal compatibility review and exact rights-holder terms before considering commercial ML use. Do not download the current 20 GB preview or 78 GB main archive without separate explicit approval.
 
 No raw dataset, image, video, ROS bag or archive was downloaded during this audit. No sample was extracted, labelled or trained on. No paid access, account or compute was used.
 
