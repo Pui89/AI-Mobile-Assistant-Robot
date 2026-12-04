@@ -150,3 +150,39 @@ Known sensor brands in the documentation include SICK, ESPROS, Baumer, FLIR, Tex
 **Decision: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW.** CC BY-SA 4.0 may impose obligations incompatible with proprietary product/data distribution; obtain a legal compatibility review and exact rights-holder terms before considering commercial ML use. Do not download the 3.97 GB conversion or request/obtain the source data without a separate explicit approval.
 
 No raw dataset, image, video, ROS bag or archive was downloaded during this audit. No sample was extracted, labelled or trained on. No paid access, account or compute was used.
+
+## 12. Priority simulation baseline — MVSim-LIO v2.1
+
+Official page: https://w3.ual.es/~jlblanco/datasets/mvsim-lio-benchmark/
+
+The publisher describes 15 simulated worlds and 30 trajectories (20.1 km / 148 minutes) across five virtual carriers, including a ground robot. Data includes ray-traced LiDAR with per-point timestamps and semantic labels, 200 Hz IMU, wheel odometry, and exact-by-construction trajectory/map ground truth. Worlds include campus, streets, tunnel, forest, orchard, greenhouse, warehouse, office, stairs, ramps and apartment settings.
+
+Generated data is explicitly CC BY 4.0; the publisher explicitly permits commercial use and model training with attribution. Generator/code/worlds/trajectories/sensor definitions are BSD 3-Clause. Pin Hugging Face release v2.1. A recommended all-sequence subset is 26 GB; the full corpus is 272 GB rawlogs plus 101 GB plain text.
+
+**Decision: CANDIDATE — PRIORITY SIMULATION BASELINE.** This is the strongest rights-indicated source found for NOMAD simulated LiDAR/IMU/odometry, uncertainty, localization and sim-to-real evaluation. It is simulation only and must not be counted as real-world image/video or physical-product validation. No raw data has been downloaded and no compute has been run.
+
+## 13. Other UAL datasets — exclusions and task-limited candidates
+
+- **GREENBOT Greenhouse Dataset — EXCLUDED:** the official UAL index states CC BY-NC-SA 3.0. NonCommercial conflicts with PUI89's commercial-use-only rule. Do not use for training, evaluation or product work.
+- **Málaga Urban Dataset — ON HOLD / task-limited:** publisher states CC BY 4.0 and describes real urban-traffic stereo, five LiDARs, GPS and IMU (36.8 km). It is instrumented road-vehicle data, not a NOMAD mobile-base dataset. Consider only as an external road-scene/SLAM robustness reference after exact-file, privacy, third-party rights and sensor-origin review.
+- **Málaga 2009 Dataset — ON HOLD / task-limited:** publisher index states CC BY 4.0 and six outdoor sequences with RTK ground truth, lasers, cameras and IMU. Platform/sensor origins, exact asset rights and privacy remain unverified; it is not a direct NOMAD base-navigation dataset.
+
+## 14. SEW Multimodal AMR — correction to 2026 release status
+
+The current official repository documents Version 1.3 (2026): 15,921 synchronized key frames, approximately 10k train / 2.7k validation / 3.2k test, with RGB, thermal, NIR, depth/ToF, radar, laser and ultrasonic modalities. Current publisher downloads are available: 20 GB preview (39 GB unpacked), 78 GB main archive (162 GB unpacked), and 97 GB additional preceding-frame archive (194 GB unpacked). This corrects the older note that the dataset was temporarily unavailable and the stale 3.97 GB converted-test-set size.
+
+The dataset itself is CC BY-SA 4.0; documentation is CC BY 4.0; demo code is MIT. Sensor suppliers identified in the current documentation include SICK, ESPROS, Baumer, FLIR and Texas Instruments, with an Intel UP Xtreme PC. Exact models/origins for the four ultrasonic sensors and manufacturing origins of all physical units remain incomplete. CC BY-SA is not automatically excluded, but legal compatibility must be reviewed for commercial ML training, model outputs, dataset derivatives and proprietary product distribution. Public-footage privacy and staged-scene limitations also require review.
+
+**Decision: ON HOLD — SHAREALIKE / ORIGIN / PRIVACY REVIEW.** No download authorized. Even the preview archive is 20 GB / 39 GB unpacked; no data has been downloaded.
+
+## 15. Current dataset decision summary
+
+| Source | Status | Reason |
+|---|---|---|
+| MVSim-LIO v2.1 | **CANDIDATE — PRIORITY SIMULATION** | Explicit CC BY 4.0 commercial ML permission; simulation only |
+| Husky UAL | **ON HOLD** | Taobotics China-origin IMU channel present; filtered path not approved |
+| SEW Multimodal AMR 2026 v1.3 | **ON HOLD** | CC BY-SA legal compatibility, sensor origin and privacy review |
+| GREENBOT | **EXCLUDED** | CC BY-NC-SA 3.0 |
+| Málaga Urban / Málaga 2009 | **ON HOLD — TASK LIMITED** | Road-vehicle data, not direct NOMAD base data; privacy/origin review pending |
+
+No raw dataset, image, video, ROS bag, archive or model was downloaded during this audit. No sample was extracted, labelled or trained on. No paid access, account or compute was used.
