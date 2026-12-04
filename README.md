@@ -16,7 +16,7 @@
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents an compact upright vertical assistant with exactly four small integrated wheels underneath the base and a retractable telescopic handle, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents a compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
@@ -24,7 +24,7 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, four small integrated wheels, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
 
 ## Understated, transparent design philosophy
 
@@ -52,12 +52,12 @@ These are proposed product directions, not verified or implemented capabilities.
 - **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
 - **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
 - **Wheel scale:** small small integrated wheels; never oversized, exposed, off-road or monster-truck wheels.
-- **Upper handling:** a integrated user-handling features may extend from the top, like compact mobile-assistant design. Keep it integrated and proportionate.
+- **Upper handling:** a user-accessible handling provisions, if required by the final engineering design may extend from the top, like compact mobile-assistant design. Keep it integrated and proportionate.
 - **Overall appearance:** compact compact vertical proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
 - **Mobility architecture:** four-wheel base and drive/steering arrangement remain engineering decisions. Do not imply omnidirectional motion, autonomous following or any other untested behaviour.
 - **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, robot dog, humanoid robot, bulky travel trunk or oversized-wheel robot.
 
-The airplane vertical-proportion comparison describes the **upright silhouette and familiar luggage proportions only**. Final dimensions, mass, wheel diameter, stability, handle geometry and any transport compatibility must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
+The vertical-orientation requirement defines the product silhouette only. Final dimensions, mass, wheel geometry and stability must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
 
 | Element | Design direction | Evidence status |
 |---|---|---|
@@ -245,7 +245,7 @@ The [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE
 
 ## Environmental, Material & Safety Qualification
 
-This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact vertical four-wheel shell, reinforced impact corners, replaceable wheel modules, protected handle mounts, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD must not be treated as ordinary passenger cabin luggage; air cargo requires carrier approval and applicable battery/dangerous-goods compliance. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
+This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact vertical body, reinforced impact corners and replaceable wheel modules, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD is not designed or represented as passenger cabin baggage. Any future transport or shipment must meet the carrier's applicable requirements. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
 
 
 ## Vibration Detection & Console Classification
