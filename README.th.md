@@ -136,6 +136,8 @@ AI NOMAD เป็นหุ่นยนต์ผู้ช่วยเคลื�
 
 
 ## ระบบนิเวศเทคโนโลยีและการเชื่อมโยงงานวิจัย
+**การนำเข้า Dataset และสื่อ:** [ทะเบียนแหล่ง Dataset และสื่อ NOMAD](docs/data/NOMAD-DATASET-SOURCE-REGISTER.th.md) · [ทะเบียนนำเข้า CSV](docs/data/NOMAD-DATASET-INTAKE-REGISTER.csv) เป็นเพียงการคัดกรองเบื้องต้น ยังไม่มี Dataset ที่อนุมัติหรือดาวน์โหลด
+
 **แผนดำเนินงานวิจัย:** [เมทริกซ์งานวิจัยและการตรวจสอบสมรรถนะ AI NOMAD](docs/research/NOMAD-RESEARCH-VALIDATION-MATRIX.th.md) — การทดลอง Metric หลักฐานที่ต้องจัดเก็บ และเงื่อนไขนำ Dataset/Model เข้าระบบ
 
 

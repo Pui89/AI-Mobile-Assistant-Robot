@@ -206,6 +206,8 @@ AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integra
 
 
 ## Technical Ecosystem & Research Integration
+**Dataset and media intake:** [NOMAD Dataset & Media Source Register](docs/data/NOMAD-DATASET-SOURCE-REGISTER.md) · [CSV intake register](docs/data/NOMAD-DATASET-INTAKE-REGISTER.csv). Candidate screening only; no dataset is approved or downloaded.
+
 **Research execution plan:** [AI NOMAD Research & Validation Matrix](docs/research/NOMAD-RESEARCH-VALIDATION-MATRIX.md) — proposed experiments, metrics, evidence requirements and dataset/model intake gates.
 
 
