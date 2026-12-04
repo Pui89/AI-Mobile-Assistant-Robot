@@ -45,10 +45,10 @@ These are proposed product directions, not verified or implemented capabilities.
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Total mass | Preliminary target 8–10 kg; 10 kg maximum | Target only; not measured |
+| Total mass | Preliminary complete mass target 7 kg; 10 kg maximum design ceiling | Target only; not measured |
 | Dimensions, payload and wheel layout | To be defined through product and user research | Not established |
 
-The 10 kg figure is a preliminary complete-product design ceiling, not a measured prototype result. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
+The 7 kg target and 10 kg maximum are preliminary design targets, not measured prototype results. Confirm the complete mass budget, including battery and all installed hardware, through engineering analysis and weighing. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
 
 ## Safety, privacy and evidence
 
@@ -75,7 +75,7 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 **Recent verified repository progress:**
 - The compact upright vertical body and four small integrated wheels are the canonical product direction. It is not a suitcase, bulky luggage item or carry-on product; a four-legged form is also incorrect.
-- The intended form is a compact upright vertical four-wheel assistant with four small integrated wheels. The 8–10 kg target and 10 kg maximum remain design targets, not measured prototype values.
+- The intended form is a compact upright vertical four-wheel assistant with four small integrated wheels. The 7 kg target and 10 kg maximum remain design targets, not measured prototype values.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
