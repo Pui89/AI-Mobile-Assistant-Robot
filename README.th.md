@@ -115,7 +115,13 @@ NOMAD ควรดูเหมือนกระเป๋าเดินทา�
 ใช้ Detector/Segmenter ขนาดเล็กสำหรับงานต่อเนื่อง ประเมินความซับซ้อน ความกำกวม คุณภาพ Sensor และ Compute Headroom ก่อนเรียก Vision/Foundation Model ขนาดใหญ่ขึ้น ทดลอง Quantization/Distillation เมื่อวัดผลได้จริง คง Geometry, Localization, Mapping และ Obstacle Check แบบดั้งเดิม ใช้ Scheduler ปรับโมเดล Resolution และความถี่ Inference เมื่อเกินกำลังหรือหลักฐานไม่พอ ให้ลดระดับ ขอมนุษย์ช่วย หรือหยุด
 
 ### ชุดข้อมูล
-พิจารณา RELLIS-3D, TartanAir และ OpenLORIS-Scene หลังตรวจสอบใบอนุญาตและความเหมาะสม ต้องมีข้อมูลเส้นทางภายนอกที่ได้รับอนุญาต พร้อม RGB/Depth, IMU/Odometry เท่าที่มี Route/Session, แสง อากาศ พื้นผิว และป้ายกำกับสิ่งกีดขวาง บันทึก CPU/GPU/NPU, RAM, วิธีวัด Energy และ Thermal แยกผล Simulation, Desktop และ Embedded Device
+พิจารณา **TartanAir V2** เป็นข้อมูลจำลองสำหรับทดสอบความทนทานของการรับรู้และ Sensor Fusion โดยเอกสารระบุใบอนุญาต Dataset เป็น CC BY 4.0 และ Toolkit เป็น MIT ต้องเก็บ Attribution และตรวจสอบ Release/ไฟล์จริงกับวัตถุประสงค์การฝึกก่อนนำเข้า ข้อมูลจำลองใช้แทนการทดสอบโลกจริงไม่ได้
+
+**OpenLORIS-Scene** มีประโยชน์ต่อการศึกษา RGB-D/Visual-Inertial SLAM และการเปลี่ยนแปลงของฉากระยะยาว ผู้เผยแพร่ระบุ CC BY-ND 4.0 และอนุญาตการใช้เชิงพาณิชย์ แต่จำกัดการเผยแพร่ชุดข้อมูลดัดแปลง จึงให้สถานะ **ON HOLD** จนกว่า PUI89 จะมีบันทึกทบทวนสิทธิ์ด้านการฝึกโมเดล การแปลงข้อมูล การเผยแพร่ และผลลัพธ์ที่เป็นงานดัดแปลง
+
+**RELLIS-3D ไม่อนุญาตให้นำเข้าเพื่อฝึก/ประเมินเชิงพาณิชย์ของ PUI89** เนื่องจากใบอนุญาตที่เผยแพร่คือ CC BY-NC-SA 3.0 ซึ่งมีข้อจำกัด NonCommercial
+
+ข้อมูลเส้นทาง NOMAD ที่ได้รับอนุญาตยังจำเป็น: RGB/Depth, IMU/Odometry เท่าที่มี, Route/Session, แสง อากาศ พื้น/ภูมิประเทศ ธรณีประตู ผู้คนเคลื่อนที่ และป้ายกำกับสิ่งกีดขวาง ห้ามใช้ข้อมูลจำลองหรือชุดข้อมูลภายนอกเป็นหลักฐานยืนยันสมรรถนะ NOMAD
 
 ### การทดลองและตัวชี้วัด
 เปรียบเทียบ Always-small, Always-large, Fixed Cascade, Adaptive Scheduler และ Navigation Baseline ทดสอบความซับซ้อน/กำกวม แสงน้อย แสงสะท้อน สิ่งกีดขวางเคลื่อนที่ เส้นทางใหม่ Sensor Dropout และ Compute Saturation วัด Latency, Throughput, RAM, Model Size, Energy, Thermal และผลภายใต้งบ Compute/Energy ที่เท่ากัน
@@ -127,6 +133,36 @@ NOMAD ควรดูเหมือนกระเป๋าเดินทา�
 นโยบาย Adaptive Inference ที่ทำซ้ำได้สำหรับหุ่นยนต์ผู้ช่วยเคลื่อนที่ แสดงเงื่อนไขที่โมเดลเล็กเพียงพอและเงื่อนไขที่ควรใช้ Semantic Model
 
 AI NOMAD เป็นหุ่นยนต์ผู้ช่วยเคลื่อนที่ทรงกระเป๋าเดินทาง มีล้อ 4 ล้อและด้ามจับแบบดึงในตัว น้ำหนักรวมและน้ำหนักบรรทุกยังเป็น TBD จนกว่าจะออกแบบโครงสร้างกระเป๋า วิเคราะห์จุดศูนย์ถ่วง และทดสอบจริง โดยยกเลิกเป้าหมายน้ำหนักจากรูปแบบ Rover เดิม และแตกต่างจาก AI HOME ต้องตรวจสอบที่มา ใบอนุญาต และแหล่งกำเนิดโมเดล/ข้อมูล ห้ามกล่าวอ้างความสามารถภาคสนามหรือ Runtime หากไม่มีผลวัดจริง
+
+
+## ระบบนิเวศเทคโนโลยีและการเชื่อมโยงงานวิจัย
+
+รายการต่อไปนี้เป็น **แหล่งอ้างอิงสำหรับศึกษาและวิศวกรรม** ไม่ได้หมายความว่ามีการติดตั้ง เลือกใช้ เชื่อมต่อ หรือ Validate ใน NOMAD แล้ว ต้องเลือกเฉพาะส่วนที่จำเป็นหลังตรวจสอบสถาปัตยกรรม ความเข้ากันได้ แหล่งกำเนิด และใบอนุญาต ตรวจสอบ Dependency และไฟล์ข้อมูลทุกชิ้นแยกกัน ใบอนุญาตของ Repository หลักไม่ได้ครอบคลุม Dependency, Dataset, Model หรือสื่อทั้งหมดโดยอัตโนมัติ
+
+| แหล่งข้อมูลทางการ | ความเกี่ยวข้องกับ AI NOMAD | ขอบเขตการใช้ของ PUI89 |
+|---|---|---|
+| [ROS 2 Documentation](https://docs.ros.org/) | Middleware, Sensor Interface, Lifecycle Node และซอฟต์แวร์หุ่นยนต์แบบแยกโมดูล | ศึกษาเป็นพื้นฐานซอฟต์แวร์ที่เป็นไปได้ ตรวจสอบใบอนุญาตของแต่ละ Package/Dependency และ Hardware ที่รองรับ |
+| [Nav2 Documentation](https://docs.nav2.org/) | Localization, Mapping Interface, Costmap, Planner, Controller, Behavior Tree และ Recovery | Candidate สำหรับระบบนำทาง ต้องมีระบบหยุด/จำกัดการขับเคลื่อนที่เป็นอิสระ และทดสอบ Kinematics ของฐาน 4 ล้อก่อนใช้ |
+| [Gazebo Sim Documentation](https://gazebosim.org/docs/latest/) | Physics Simulation, Sensor Simulation, Robot Description และการทดสอบสถานการณ์ซ้ำได้ | Candidate สำหรับศึกษาเรขาคณิตล้อ จุดศูนย์ถ่วง ธรณีประตู การชน และตำแหน่ง Sensor การจำลองไม่ใช่การ Validate ทางกายภาพ |
+| [Open-RMF](https://www.open-rmf.org/) | การเชื่อมต่อกับโครงสร้างอาคาร เช่น ประตู/ลิฟต์ และ Fleet ของหุ่นยนต์หลายตัว | พิจารณาในระยะหลัง หาก Use Case ที่ผ่านการตรวจสอบต้องเชื่อมกับอาคาร ไม่ใช่ Dependency สำหรับต้นแบบแรก |
+| [TartanAir V2](https://tartanair.org/) | ข้อมูลจำลอง RGB, Depth, LiDAR, IMU และสภาพภาพที่ท้าทาย | Candidate สำหรับ Simulation Dataset โดยเอกสารระบุ Dataset CC BY 4.0 / Toolkit MIT ต้องตรวจสอบ Release, ไฟล์ Attribution และวัตถุประสงค์การฝึก |
+| [OpenLORIS-Scene](https://lifelong-robotic-vision.github.io/dataset/scene) | ข้อมูล RGB-D/Visual-Inertial จากหุ่นยนต์จริงและการเปลี่ยนแปลงฉากระยะยาวสำหรับ SLAM | **ON HOLD**: ผู้เผยแพร่ระบุ CC BY-ND 4.0 อนุญาตเชิงพาณิชย์แต่จำกัดการเผยแพร่ชุดข้อมูลดัดแปลง ต้องมีคำวินิจฉัยด้านสิทธิ์ก่อนนำเข้า/ฝึก |
+| [RELLIS-3D](https://github.com/unmannedlab/RELLIS-3D) | แหล่งอ้างอิงงานวิจัย Perception หลาย Modalities สำหรับ Off-road | **EXCLUDED**: ใบอนุญาตที่เผยแพร่ CC BY-NC-SA 3.0 มีข้อจำกัด NonCommercial ไม่ผ่านกฎ Commercial-Use-Only ของ PUI89 |
+
+### หัวข้องานวิจัยที่ควรศึกษาใน NOMAD
+
+1. **เสถียรภาพตัวถังแนวตั้งและการกระจายน้ำหนัก:** ขอบเขตจุดศูนย์ถ่วง ระยะเผื่อการพลิกคว่ำ แรงดึงจากด้ามจับ การยึดสัมภาระ มุมรับแรงกระแทก และเสถียรภาพเมื่อบรรทุกต่างกัน
+2. **สถาปัตยกรรมการเคลื่อนที่ด้วยล้อขนาดเล็ก 4 ล้อ:** เปรียบเทียบรูปแบบขับเคลื่อน/บังคับเลี้ยวที่เป็นไปได้ พฤติกรรม Caster วงเลี้ยว การสัมผัสพื้น การสั่นสะเทือน การข้ามธรณีประตู และการปกป้องพื้น ห้ามเลือก Drivetrain ก่อนวิเคราะห์ทางกล
+3. **Human-Aware Assistance และ Social Navigation:** การติดตามผู้ใช้ที่อนุญาต ระยะห่างส่วนบุคคล การเข้าใกล้/หยุด ทางเดินที่มีคนหนาแน่น ประตู และการควบคุมด้วยมือ
+4. **360° Perception ที่คำนึงถึงจุดบอด:** จุดบอดจากตัวถังแนวตั้ง มือจับ ล้อ ผู้ใช้ และสิ่งของที่ถืออยู่ ผสาน Camera/Depth/IMU เฉพาะเมื่อมีเหตุผลรองรับ
+5. **การคาดการณ์สิ่งกีดขวางเคลื่อนที่พร้อม Uncertainty:** ประเมินการเคลื่อนที่ของคนและวัตถุ ระบุความไม่แน่นอน และลดความเร็วหรือ Safe Stop เมื่อจำเป็น
+6. **Resource-Adaptive Hybrid Edge AI:** พัฒนาหัวข้อ Q1 ที่เสนอไว้ต่อ โดยเปรียบเทียบ Lightweight Specialist Model, Semantic Escalation และ Fixed-Model Baseline ภายใต้งบ Latency, Energy, RAM และ Thermal ที่เท่ากัน
+7. **Simulation-to-Real Transfer และการ Validate ที่ทำซ้ำได้:** สร้างสถานการณ์ควบคุมใน Gazebo แล้วเปรียบเทียบกับผลวัดจากต้นแบบจริง รายงานความแตกต่าง ห้ามใช้ Simulation เป็นหลักฐานแทนการทดสอบจริง
+8. **พลังงาน การสั่นสะเทือน และสุขภาพระบบตลอดอายุใช้งาน:** วัด Energy ต่อภารกิจ Thermal Throttling การสั่นของล้อ/แชสซี การสึกหรอ การตรวจจับ Fault และความง่ายในการซ่อมบำรุงบน Hardware ที่ระบุชัดเจน
+
+**ข้อเสนอด้านการวิจัย:** ให้การศึกษา Q1 เรื่อง Resource-Adaptive Hybrid Edge Intelligence for Reliable Perception and Navigation เป็นแกนหลัก ส่วน Mechanical Stability, Human-Aware Navigation, 360° Sensing และ Sim-to-Real Validation เป็น Work Package สนับสนุน ไม่จำเป็นต้องแตกเป็นบทความเพิ่มทั้งหมดในทันที
+
+**เงื่อนไขก่อนนำเข้า:** บันทึก URL ทางการ Version/Commit, Component หรือ Dataset ที่แน่นอน, ข้อความใบอนุญาต, ผลตรวจสิทธิ์เชิงพาณิชย์, การตรวจแหล่งกำเนิดที่ไม่ใช่จีน, Attribution และสถานะ Validation ก่อนนำ Dependency หรือข้อมูลใดเข้าระบบ การอ้างอิงเหล่านี้ไม่ได้หมายถึงอนุมัติบริการแบบเสียเงิน Paid API, Cloud GPU, การซื้ออุปกรณ์ หรือดาวน์โหลดโมเดล
 
 ## 360° Intelligence
 
