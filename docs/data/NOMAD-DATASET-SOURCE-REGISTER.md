@@ -57,3 +57,35 @@ Never combine these buckets without explicit labels in metadata, experiment repo
 ## 6. Current status
 
 This register records a desktop rights-screening pass only. No data have been downloaded or ingested. No dataset is yet approved for NOMAD training. The next gate is exact-release rights verification, followed by a small, controlled metadata/sample inspection only after approval.
+
+
+## 7. Rights-review update — real-world mobile-robot sources
+
+This section records a later review of publisher pages and dataset cards. **CANDIDATE** means the public metadata indicates a potentially compatible licence; it is not final PUI89 approval to ingest, train or deploy. Verify the exact release files, licence notice, upstream provenance, third-party rights and origin before any intake.
+
+| Source | Public evidence reviewed | NOMAD relevance | Current decision | Remaining gate |
+|---|---|---|---|---|
+| [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) | Publisher states all sequences CC BY 4.0; ROS 2 bags, LiDAR, stereo, IMUs, wheel odometry and RTK GNSS; faces and licence plates in camera images are blurred. Six sequences, 5.8 km / 138 min. | **High** — real wheeled mobile robot, campus paths, pedestrians, autonomous navigation and wheel/IMU/GNSS fusion. | **CANDIDATE — RIGHTS INDICATED** | Verify exact Hugging Face release files, attribution, third-party notices, origin/supplier review and any remaining privacy exposure. Large sequence downloads are not authorized by this register. |
+| [Berkeley GNM RECON — LeRobot dataset card](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) | Dataset card displays Apache-2.0; 11,834 episodes, 3 fps, 160×120 video, state/action records; Clearpath Jackal source listed by the collection's source table. | **High** — real wheeled robot navigation trajectories and low-resolution video. | **CANDIDATE — RIGHTS INDICATED** | Confirm upstream Berkeley GNM provenance and exact release/asset scope; inspect dataset card, licence file and notices. Do not rely on the separate non-commercial aggregate package. |
+| [Berkeley GNM Cory Hall — LeRobot dataset card](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) | Dataset card displays Apache-2.0; 7,331 episodes, 5 fps, 86×64 video, state/action records; RC car source. | **Medium–High** — real wheeled navigation in an indoor hall, but low image resolution and RC-car platform differ from NOMAD. | **CANDIDATE — RIGHTS INDICATED** | Confirm upstream provenance, exact release/asset scope, licence file and notices. Treat as a benchmark/reference, not a NOMAD-equivalent robot dataset. |
+| [Málaga Urban Dataset](https://w3.ual.es/~jlblanco/datasets/malaga-urban-dataset/) | Publisher states CC BY 4.0; real urban vehicle data, stereo at 20 fps, five laser scanners and GPS/IMU; 36.8 km. Raw stereo image package is listed at 47.7 GB. | **Medium** — outdoor perception, visual odometry, dynamic urban scenes; not a mobile-assistant robot dataset. | **ON HOLD — PRIVACY / SCOPE REVIEW** | Confirm privacy and third-party image rights for exact image subsets, attribution, origin and intended ML use. Do not download the 47.7 GB package as part of this review. |
+| [Omnidirectional Mobile Robot Dataset — DaRUS](https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-1845) | Dataset metadata states CC BY 4.0 and describes real experimental input/output data for an omnidirectional mobile robot; core MAT files are marked restricted / request access. | **Medium–High** — useful for mobile-base dynamics and regression, but not image/video perception. | **ON HOLD — ACCESS RESTRICTED** | Request and review the actual file access terms and rights-holder confirmation before obtaining restricted files. Public metadata alone is not the training data. |
+| [GrandTour](https://grand-tour.leggedrobotics.com/) / [ETH Research Collection record](https://www.research-collection.ethz.ch/items/a4bf4f1b-e536-483e-9396-f8aee248bcee) | Official dataset site states CC BY-SA 4.0 with commercial reuse; ETH catalogue record states “In Copyright — Non-Commercial Use Permitted” and is marked in review state. | **Medium** — rich real-world quadruped sensing, but not a wheeled platform. | **ON HOLD — RIGHTS CONFLICT** | Obtain written clarification from the rights holder / repository for the exact release. No use until resolved. |
+
+### Correct interpretation of the Hugging Face aggregate package
+
+The [mobile-robot-navigation-and-mobile-manipulation aggregate](https://huggingface.co/datasets/williamTLmiller/mobile-robot-navigation-and-mobile-manipulation) displays **CC BY-NC 4.0 for that package**. Its source table separately lists Apache-2.0 for the LeRobot GNM RECON and Cory Hall source datasets. Therefore:
+- **EXCLUDED:** use or redistribution of the aggregate package under its CC BY-NC terms for PUI89 commercial work.
+- **CANDIDATE, subject to verification:** assess the two individual LeRobot dataset cards and their exact source releases under their separately displayed Apache-2.0 metadata.
+- Do not copy aggregate-package files or metadata into a commercial pipeline merely because an upstream source is permissively licensed. Confirm file provenance and the scope of each licence.
+
+## 8. Metadata-only intake status
+
+Public metadata has been recorded for the candidates above. This is not a raw-data intake:
+- No image, video, ROS bag, MAT file, model or dataset archive has been downloaded.
+- No sample frames have been extracted or labelled.
+- No dataset has been approved for model training or product deployment.
+- No paid access, compute, account or purchase has been used.
+- Origin review remains pending for every candidate; do not infer supplier or hardware origin from the publisher's country.
+
+**Next gate:** complete exact-release provenance, licence-file and origin checks. Only then prepare a small sample-inspection plan specifying files, size, permitted processing, privacy controls and checksums before any download.
