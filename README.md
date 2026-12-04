@@ -206,6 +206,8 @@ AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integra
 
 
 ## Technical Ecosystem & Research Integration
+**Research execution plan:** [AI NOMAD Research & Validation Matrix](docs/research/NOMAD-RESEARCH-VALIDATION-MATRIX.md) — proposed experiments, metrics, evidence requirements and dataset/model intake gates.
+
 
 The following are **research and engineering references**, not a declaration that these packages have been installed, adopted, integrated or validated in NOMAD. Select only the required components after architecture, compatibility, origin and licence review. Check every dependency and asset individually; a repository-level licence does not automatically cover all dependencies, datasets, models or media.
 
