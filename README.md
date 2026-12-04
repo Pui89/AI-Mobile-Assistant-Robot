@@ -1,12 +1,12 @@
-# PUI89 AI NOMAD — Suitcase-Style Four-Wheel Mobile Assistant
+# PUI89 AI NOMAD — Compact Vertical Four-Wheel Mobile Assistant
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD suitcase-style four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
 
 
 
-**A compact suitcase-style mobile assistant with four wheels and an integrated pull handle.**
+**A compact, upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
 
 [English project page](https://pui89.github.io/nomad.html) · [ภาษาไทย](https://pui89.github.io/nomad-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
@@ -16,7 +16,7 @@
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents an upright suitcase-style assistant with exactly four small integrated wheels underneath the base and a retractable telescopic handle, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents an compact upright vertical assistant with exactly four small integrated wheels underneath the base and a retractable telescopic handle, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
@@ -24,13 +24,13 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is an **upright suitcase-style mobile assistant designed to blend into everyday travel settings**. Its defining form is ordinary premium luggage: four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
 
 ## Understated, transparent design philosophy
 
 > **Designed to blend in, built to assist.**
 
-NOMAD uses familiar premium-luggage design cues to create an understated, non-threatening appearance. This is a visual-design objective, not a reason to conceal that the product is an assisted mobile system. Safety-critical status, owner-facing information, legally required disclosures and venue rules must remain clear. Future movement should be smooth, predictable and natural only if engineering and supervised testing support those claims. Avoid unnecessary lighting, sounds, exposed styling and abrupt motion.
+NOMAD uses familiar understated premium industrial-design cues to create an understated, non-threatening appearance. This is a visual-design objective, not a reason to conceal that the product is an assisted mobile system. Safety-critical status, owner-facing information, legally required disclosures and venue rules must remain clear. Future movement should be smooth, predictable and natural only if engineering and supervised testing support those claims. Avoid unnecessary lighting, sounds, exposed styling and abrupt motion.
 
 ## Intended role
 
@@ -45,30 +45,30 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Physical design direction
 
-## Canonical vertical cabin-suitcase form
+## Canonical compact vertical form
 
-**The body must stand upright in a vertical orientation**, like a compact cabin carry-on suitcase placed upright in an airplane cabin or overhead-stowage context. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
+**The body must stand upright in a vertical orientation**, like a compact compact vertical form compact vertical assistant placed upright in an upright vertical orientation reference only. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
 
 - **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
 - **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
-- **Wheel scale:** small carry-on-style caster wheels; never oversized, exposed, off-road or monster-truck wheels.
-- **Upper handling:** a retractable telescopic pull handle may extend from the top, like premium carry-on luggage. Keep it integrated and proportionate.
-- **Overall appearance:** compact premium travel-luggage proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
+- **Wheel scale:** small small integrated wheels; never oversized, exposed, off-road or monster-truck wheels.
+- **Upper handling:** a integrated user-handling features may extend from the top, like compact mobile-assistant design. Keep it integrated and proportionate.
+- **Overall appearance:** compact compact vertical proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
 - **Mobility architecture:** four-wheel base and drive/steering arrangement remain engineering decisions. Do not imply omnidirectional motion, autonomous following or any other untested behaviour.
 - **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, robot dog, humanoid robot, bulky travel trunk or oversized-wheel robot.
 
-The airplane carry-on comparison describes the **upright silhouette and familiar luggage proportions only**. Final dimensions, mass, wheel diameter, stability, handle geometry and any transport compatibility must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
+The airplane vertical-proportion comparison describes the **upright silhouette and familiar luggage proportions only**. Final dimensions, mass, wheel diameter, stability, handle geometry and any transport compatibility must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
 
 | Element | Design direction | Evidence status |
 |---|---|---|
-| Form | Compact suitcase-style mobile assistant with four wheels and an integrated pull handle | Design direction |
+| Form | Compact vertical compact mobile assistant with four wheels and an integrated pull handle | Design direction |
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Total mass | TBD pending suitcase-form mechanical design and centre-of-gravity analysis | Not yet specified or measured |
+| Total mass | TBD pending compact-body mechanical design and centre-of-gravity analysis | Not yet specified or measured |
 | Dimensions, payload and wheel layout | To be defined through product and user research | Not established |
 
-Total mass and payload limits remain TBD pending the suitcase-form mechanical design, centre-of-gravity analysis and verification. Previous rover-form mass targets are superseded. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
+Total mass and payload limits remain TBD pending the compact-body mechanical design, centre-of-gravity analysis and verification. Previous rover-form mass targets are superseded. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
 
 ## Safety, privacy and evidence
 
@@ -91,17 +91,17 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 ## Latest engineering progress — 22 November 2026
 
-**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact suitcase-style four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
+**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact compact vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
 
 **Recent verified repository progress:**
-- The suitcase-style body is the canonical product direction; references to a dog-inspired or four-legged form are incorrect and superseded.
-- The intended form is a compact suitcase-style four-wheel assistant with an integrated pull handle; mass and payload limits remain TBD pending the suitcase-form mechanical design, centre-of-gravity analysis and verification; previous rover-form mass targets are superseded.
+- The vertical compact body is the canonical product direction; references to a dog-inspired or four-legged form are incorrect and superseded.
+- The intended form is a compact compact vertical four-wheel assistant with an integrated pull handle; mass and payload limits remain TBD pending the compact-body mechanical design, centre-of-gravity analysis and verification; previous rover-form mass targets are superseded.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
 **Next evidence gate:** validate the primary user journey and ergonomic requirements; baseline external dimensions, handle geometry, four-wheel arrangement, stability, complete mass budget, sensor placement, power budget, privacy controls and measurable acceptance criteria before selecting hardware.
 
-**Last reviewed:** 26 November 2026. See the [suitcase-style four-wheel identity correction PR](https://github.com/Pui89/AI-Mobile-Assistant-Robot/pull/135).
+**Last reviewed:** 26 November 2026. See the [compact vertical four-wheel identity correction PR](https://github.com/Pui89/AI-Mobile-Assistant-Robot/pull/135).
 
 ## Global manufacturing engineering
 
@@ -202,7 +202,7 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 A reproducible resource-aware inference policy showing when lightweight specialist perception is sufficient, when semantic escalation is useful, and how uncertainty and compute constraints should govern degraded operation.
 
 ### Product and publication boundaries
-AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integrated pull handle; its total mass and payload limits remain TBD pending engineering analysis and measured testing. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
+AI NOMAD is a compact compact vertical four-wheel mobile assistant with an integrated pull handle; its total mass and payload limits remain TBD pending engineering analysis and measured testing. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
 
 
 ## Technical Ecosystem & Research Integration
@@ -245,7 +245,7 @@ The [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE
 
 ## Environmental, Material & Safety Qualification
 
-This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a suitcase-style four-wheel shell, reinforced impact corners, replaceable wheel modules, protected handle mounts, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD must not be treated as ordinary passenger cabin luggage; air cargo requires carrier approval and applicable battery/dangerous-goods compliance. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
+This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact vertical four-wheel shell, reinforced impact corners, replaceable wheel modules, protected handle mounts, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD must not be treated as ordinary passenger cabin luggage; air cargo requires carrier approval and applicable battery/dangerous-goods compliance. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
 
 
 ## Vibration Detection & Console Classification
@@ -259,7 +259,7 @@ The console must separate **Hardware** (sensor presence/type/location/connection
 
 **Status: Proposed / Not implemented / Not tested.** No physical NOMAD console, selected display hardware or live console integration is established.
 
-The NOMAD console is intended for its distinct compact mobile-assistant/suitcase role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
+The NOMAD console is intended for its distinct compact mobile-assistant/compact vertical assistant role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
 
 - Essential local use must not require a phone application, remote control, cloud account or internet.
 - Return-to-Owner is not a verified capability; console labels must show NOT IMPLEMENTED until built and tested. Provide manual recovery and a safe stop.
@@ -289,17 +289,17 @@ An optional forward/environment camera may support local navigation assistance a
 
 **Easy to Engineer. Easy to Use. Loved by Customers.**
 
-AI NOMAD combines discreet premium-suitcase styling with user-directed mobile assistance. It should be easy to understand, comfortable to accompany and straightforward to service.
+AI NOMAD combines discreet premium-compact vertical assistant styling with user-directed mobile assistance. It should be easy to understand, comfortable to accompany and straightforward to service.
 - **Engineerability:** documented four-wheel chassis, handle, enclosure, power and sensor interfaces; replaceable wheel/handle modules; clear diagnostics, drawings, BOM and service procedures.
 - **Ease of use:** intuitive setup and user-directed operation, natural manual handling, clear status, simple charging and accessible physical stop/power controls.
-- **Premium experience:** refined suitcase appearance, Deep Navy with restrained Electric Cyan details, quiet and smooth movement, stable handling and a non-threatening public presence. Never hide safety-critical indicators.
+- **Premium experience:** refined compact vertical assistant appearance, Deep Navy with restrained Electric Cyan details, quiet and smooth movement, stable handling and a non-threatening public presence. Never hide safety-critical indicators.
 - **Performance:** measure stability, noise, turning, stopping distance, obstacle response, handle ergonomics, runtime and surface limits. Smooth and quiet movement are design goals until demonstrated by tests.
 - **Safety and reliability:** define supervised operating envelope, safe-stop, loss-of-control/link response, pinch-point and tip-over assessment, battery protection, fault diagnostics and human recovery.
 - **Commercial objective:** validate travel/hospitality use cases, user handling expectations, willingness to pay, serviceability, warranty exposure and positive unit economics. Profitability and best-seller potential are goals, not established results.
 
 **Customer experience goal:** NOMAD should feel like a premium, discreet mobility companion—not a complicated robot or intimidating bodyguard. The user remains in control, with predictable movement and clear feedback.
 
-**Evidence boundary:** the four-wheel suitcase design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
+**Evidence boundary:** the four-wheel compact vertical assistant design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
 
 **Mass-production gate:** require design/prototype verification, mobility and safety validation, battery/durability testing, manufacturing quality readiness, applicable transport/regulatory review and accepted pilot production.
 
