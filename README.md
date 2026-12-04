@@ -45,6 +45,20 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Physical design direction
 
+## Canonical vertical cabin-suitcase form
+
+**The body must stand upright in a vertical orientation**, like a compact cabin carry-on suitcase placed upright in an airplane cabin or overhead-stowage context. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
+
+- **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
+- **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
+- **Wheel scale:** small carry-on-style caster wheels; never oversized, exposed, off-road or monster-truck wheels.
+- **Upper handling:** a retractable telescopic pull handle may extend from the top, like premium carry-on luggage. Keep it integrated and proportionate.
+- **Overall appearance:** compact premium travel-luggage proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
+- **Mobility architecture:** four-wheel base and drive/steering arrangement remain engineering decisions. Do not imply omnidirectional motion, autonomous following or any other untested behaviour.
+- **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, robot dog, humanoid robot, bulky travel trunk or oversized-wheel robot.
+
+The airplane carry-on comparison describes the **upright silhouette and familiar luggage proportions only**. Final dimensions, mass, wheel diameter, stability, handle geometry and any transport compatibility must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
+
 | Element | Design direction | Evidence status |
 |---|---|---|
 | Form | Compact suitcase-style mobile assistant with four wheels and an integrated pull handle | Design direction |
