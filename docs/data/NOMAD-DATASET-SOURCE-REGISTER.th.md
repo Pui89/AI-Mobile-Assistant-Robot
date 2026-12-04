@@ -65,7 +65,7 @@
 
 | แหล่งข้อมูล | หลักฐานสาธารณะที่ตรวจ | ความเกี่ยวข้องกับ NOMAD | ผลปัจจุบัน | สิ่งที่ต้องตรวจต่อ |
 |---|---|---|---|---|
-| [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) | Publisher ระบุทุก Sequence ใช้ CC BY 4.0; ROS 2 Bags, LiDAR, Stereo, IMU, Wheel Odometry และ RTK GNSS; ภาพใบหน้าและป้ายทะเบียนถูก Blur; 6 Sequence ระยะ 5.8 กม. / 138 นาที | **สูง** — หุ่นยนต์ล้อจริง เส้นทางในมหาวิทยาลัย คนเดินเท้า Autonomous Navigation และการรวม Wheel/IMU/GNSS | **CANDIDATE — RIGHTS INDICATED** | ตรวจไฟล์ Release บน Hugging Face, Attribution, Third-party Notices, แหล่งกำเนิด/ผู้จัดหา และ Privacy ที่อาจยังเหลือ การดาวน์โหลด Sequence ขนาดใหญ่ยังไม่ได้รับอนุญาตจากทะเบียนนี้ |
+| [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) / [Hugging Face Release](https://huggingface.co/datasets/jlblancoc/ual-husky-campus) | Publisher ระบุ CC BY 4.0; Release ระบุ ROS 2 MCAP, Ouster OS0-32, Velodyne VLP-16 (สอง Sequence แรก), กล้อง Point Grey Bumblebee2, Ouster IMU, HandsFree 9-axis IMU จาก Taobotics, Wheel Odometry, u-blox GNSS และ NovAtel ใน Calibration; Release ล่าสุดระบุ Blur ใบหน้าและป้ายทะเบียน; ขนาด Sequence 9.0–69.1 GB และ MOLA Tutorial Subset 74 MB (Publisher ระบุไฟล์ที่เกี่ยวข้อง 69 MB) | **สูง** — Navigation หุ่นยนต์ล้อจริง เส้นทางมหาวิทยาลัย คนเดินเท้า Sensor Fusion และ Ground-truth Evaluation | **ON HOLD — CHINA-ORIGIN SENSOR CHANNEL** | Taobotics เป็น Supplier จาก Shenzhen ประเทศจีน และ Dataset มี Topic HandsFree IMU (/a200_0812/taobotics/imu); ไม่ผ่านนโยบาย China-origin Supplier หากใช้ทั้งชุด พิจารณาเฉพาะ Topic ที่ไม่ใช่ Taobotics และตัด Calibration/Derived Output ที่พึ่งพาออกได้เฉพาะเมื่อผ่านการทบทวนนโยบาย ตรวจ Manifest, Supplier Origin, Attribution และ Privacy ก่อน ยังไม่อนุญาตดาวน์โหลด |
 | [Berkeley GNM RECON — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) | Card ของ LeRobot แสดง Metadata Apache-2.0; 11,834 Episodes, 3 fps, Video 160×120 และ State/Action Records แต่หน้า Publisher ต้นฉบับที่ตรวจยังไม่ระบุใบอนุญาตของ Recording ต้นทาง | **สูง** — Trajectory การนำทางหุ่นยนต์ล้อจริงและวิดีโอความละเอียดต่ำ | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 บน Card ที่แปลง/เผยแพร่ซ้ำไม่ใช่หลักฐานว่า Recording ต้นฉบับได้รับใบอนุญาตใหม่ ต้องมีหลักฐานสิทธิ์จากเจ้าของข้อมูลต้นทางที่ครอบคลุม ML/Commercial Use |
 | [Berkeley GNM Cory Hall — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) | Card ของ LeRobot แสดง Metadata Apache-2.0; 7,331 Episodes, 5 fps, Video 86×64 และ State/Action Records แต่เอกสาร GNM ที่ตรวจยังไม่ยืนยันใบอนุญาตแยกสำหรับ Recording ต้นทาง | **ปานกลาง–สูง** — การนำทางล้อจริงในอาคาร แต่ความละเอียดภาพต่ำและ Platform ต่างจาก NOMAD | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 บน Card ที่แปลง/เผยแพร่ซ้ำไม่ใช่หลักฐานว่า Recording ต้นฉบับได้รับใบอนุญาตใหม่ ต้องมีหลักฐานสิทธิ์จากเจ้าของข้อมูลต้นทางที่ครอบคลุม ML/Commercial Use |
 | [Málaga Urban Dataset](https://w3.ual.es/~jlblanco/datasets/malaga-urban-dataset/) | Publisher ระบุ CC BY 4.0; ข้อมูลรถยนต์ในเมืองจริง Stereo 20 fps, Laser Scanner 5 ตัว และ GPS/IMU; ระยะ 36.8 กม. แพ็กเกจภาพ Stereo ดิบระบุขนาด 47.7 GB | **ปานกลาง** — Perception กลางแจ้ง Visual Odometry และฉากเมืองที่มีการเคลื่อนไหว แต่ไม่ใช่ Dataset หุ่นยนต์ผู้ช่วยเคลื่อนที่ | **ON HOLD — PRIVACY / SCOPE REVIEW** | ตรวจ Privacy และสิทธิ์ภาพบุคคลที่สามของ Image Subset จริง Attribution แหล่งกำเนิด และ ML Use ห้ามดาวน์โหลดแพ็กเกจ 47.7 GB ในขั้นตอนนี้ |
@@ -106,3 +106,49 @@
 Publisher ของ Husky UAL ระบุผู้จัดทำและบริบทของ University of Almería อธิบาย 6 Sequence จาก Clearpath Husky จริง พร้อมระบบ Sensor/ROS 2 และระบุ CC BY 4.0 สำหรับทุก Sequence จึงเป็นหลักฐานสิทธิ์จากแหล่งต้นทางที่ชัดกว่า Badge บน Card ที่ถูกแปลง อย่างไรก็ตาม ข้อมูลนี้ยังไม่ยืนยันประเทศต้นกำเนิดของ Sensor/Component ทุกชิ้น หรือสิทธิ์บุคคลที่สามนอกเหนือจากใบอนุญาต Dataset ที่ Publisher ระบุ ให้คงสถานะ **CANDIDATE — RIGHTS INDICATED** จนกว่าจะตรวจไฟล์ Release จริง Notices แหล่งกำเนิด Hardware/Supplier และ Privacy ที่เหลือ ห้ามถือว่าทะเบียนนี้อนุญาตให้ดาวน์โหลดข้อมูลดิบ
 
 **ขอบเขตหลักฐานที่ไม่เปลี่ยนแปลง:** การตรวจนี้ใช้เฉพาะหน้าเว็บและ Metadata สาธารณะ ไม่มีการดาวน์โหลด Dataset ดิบ ภาพ วิดีโอ ROS Bag Model หรือ Archive ไม่มีการตรวจ Sample และยังไม่มีแหล่งใดได้รับอนุมัติให้ Training หรือ Deployment
+
+
+## 10. Husky UAL — ตรวจ Release และแหล่งกำเนิด Supplier (2026-12-05)
+
+### รายการ Release และขนาดข้อมูลที่ระบุโดย Publisher
+
+หน้า Publisher ปัจจุบันเชื่อมไปยัง Hugging Face Dataset jlblancoc/ual-husky-campus ซึ่งมี 6 Campus Sequences, Calibration Sequence, Calibration Files, RTK Antenna Ground Truth, Evaluation Script และ MOLA Tutorial Subset ขนาดไฟล์ที่ประกาศไว้ค่อนข้างใหญ่: Sequence 00 = 9.0 GB; 01 = 23.4 GB; 02 = 14.2 GB; 03 = 57.0 GB; 04 = 69.1 GB; 05 = 38.4 GB; Calibration = 12.9 GB ส่วน Tutorial Subset ระบุ 74 MB ใน MOLA Tutorial (หน้า Publisher ระบุไฟล์ที่เกี่ยวข้อง 69 MB) ตัวเลขเหล่านี้เป็นขนาดที่ Publisher ประกาศ ไม่ใช่ไฟล์ที่ PUI89 ดาวน์โหลดแล้ว
+
+Tutorial Subset 74 MB มีอย่างน้อย Wheel Odometry, Topic จาก HandsFree/Taobotics IMU และ Topic จาก IMU ภายใน Ouster LiDAR โดย Taobotics Topic คือ /a200_0812/taobotics/imu และ Ouster Topic คือ /a200_0812/ouster/imu ยังไม่สามารถประเมินขนาดไฟล์หลัง Filter ได้อย่างน่าเชื่อถือโดยไม่ตรวจ Archive ซึ่งยังไม่ได้รับอนุญาตให้ดาวน์โหลด
+
+### ผลตรวจแหล่งกำเนิด Hardware/Supplier
+
+| Component | Supplier / ที่ตั้งองค์กรตามข้อมูลสาธารณะ | ผลตรวจแหล่งกำเนิด |
+|---|---|---|
+| Husky A200 Platform | Clearpath Robotics, Ontario, Canada; Rockwell Automation (US) เข้าซื้อกิจการในปี 2023 | ไม่พบว่า Supplier ของ Platform มีต้นกำเนิดจากจีน แต่ไม่พบประเทศผลิตของเครื่องจริง |
+| Ouster OS0-32 / OS1-128 | Ouster มีสำนักงานใหญ่ San Francisco, US | Supplier HQ อยู่ US; ประเทศผลิตของ Unit นี้ยังไม่ยืนยัน |
+| Velodyne VLP-16 | Velodyne (US; ภายหลังรวมกับ Ouster) | Supplier จาก US; ประเทศผลิต Unit จริงยังไม่ยืนยัน |
+| Bumblebee2 Stereo Camera | Point Grey Research, Canada | Supplier จาก Canada; ประเทศผลิต Unit จริงยังไม่ยืนยัน |
+| HandsFree 9-axis IMU | Taobotics / Shenzhen Taobotics, Shenzhen, China | **ยืนยัน Supplier จากจีน**; หน้า Dataset ไม่ระบุรุ่น IMU ที่ใช้ใน Recording อย่างแน่นอน |
+| u-blox ZED-F9P / u-blox 7 GNSS | u-blox, Switzerland | Supplier HQ Switzerland; ประเทศผลิต Unit จริงยังไม่ยืนยัน |
+| NovAtel SPAN-IGM-A1 Calibration Receiver | NovAtel, Canada; อยู่ในกลุ่ม Hexagon (Sweden) | Supplier จาก Canada/กลุ่มบริษัท Sweden; ประเทศผลิต Unit จริงยังไม่ยืนยัน |
+| Robot PC และ Auxiliary Components บางรายการ | Publisher ไม่ระบุรุ่นหรือ Vendor | **ยังไม่ทราบแหล่งกำเนิด** |
+
+ประเทศสำนักงานใหญ่หรือ Corporate Origin ไม่ใช่หลักฐานยืนยันประเทศผลิตของ Component ที่มี Serial Number เฉพาะ ให้ถือเป็นการคัดกรอง Supplier เบื้องต้น ไม่ใช่การรับรอง BOM ครบถ้วน
+
+### การตัดสินใจและขั้นตอนที่อาจอนุญาต
+
+**ผล: ON HOLD — CHINA-ORIGIN SENSOR CHANNEL.** Dataset ที่เผยแพร่ทั้งชุดยังไม่ผ่านการนำเข้า PUI89 เพราะมีข้อมูลจาก Taobotics IMU ซึ่งเป็น Supplier จากจีน Dataset ถูกบันทึกใน Spain และ Publisher ระบุ CC BY 4.0; ประเด็นคือ Hardware/Supplier Channel ที่ทราบว่ามาจากจีน และยังมี Component บางรายการที่ไม่ทราบแหล่งกำเนิด ไม่ใช่ประเทศที่บันทึก Dataset
+
+แนวทางที่อาจพิจารณาได้คือใช้เฉพาะ Topic ที่ไม่ใช่ Taobotics เช่น Wheel Odometry และ Ouster IMU พร้อมตัด Taobotics IMU Stream รวมถึง Calibration, Fused Estimate หรือ Derived Output ที่พึ่งพาข้อมูลดังกล่าวออกทั้งหมด แนวทางนี้ยัง **NOT APPROVED** จนกว่านโยบาย PUI89 จะอนุญาตการตัดแยก Topic และมีการตรวจไฟล์จริง Tutorial Subset ขนาดเล็กยังไม่ได้รับอนุญาตให้ดาวน์โหลด
+
+### Privacy และข้อจำกัด Evaluation
+
+Hugging Face Release ปัจจุบันระบุว่า Blur ใบหน้าและป้ายทะเบียน และตรวจผลด้วยมือแล้ว Publisher ระบุว่า Bag รุ่นก่อนที่เผยแพร่บน Server มีเพียงการ Blur ใบหน้าเท่านั้น หากได้รับอนุญาตในอนาคต ต้องใช้ Release ปัจจุบันเท่านั้น
+
+Coverage ของ RTK Ground Truth ระหว่างเคลื่อนที่แตกต่างกันตาม Sequence (19–92%) ห้ามถือ Epoch ที่ไม่มี RTK Fixed Solution เป็น Ground Truth ที่ถูกต้อง ส่วน Autonomous Navigation Sequence รายงานว่าหุ่นยนต์ไปถึง 8 จาก 15 เป้าหมายที่ Operator สั่ง เป็นผลการทดลองที่บันทึกไว้ ไม่ใช่การยืนยันสมรรถนะของ NOMAD
+
+## 11. แหล่งข้อมูล AMR โลกจริงทางเลือก — SEW Multimodal AMR
+
+[Repository เอกสาร SEW-Eurodrive](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) อธิบาย Dataset จาก EFEU Campus/Urban Logistics AMR มี RGB, Thermal, ToF, 2D Laser Scanners, Radar, Ultrasonic และ 2D/3D Labels README ระบุ Dataset Licence เป็น **CC BY-SA 4.0** (เอกสาร CC BY 4.0; Demo Scripts MIT) ส่วน [Voxel51 Hugging Face Test-set Conversion](https://huggingface.co/datasets/Voxel51/SEW-Multimodal-AMR) มีขนาดประมาณ 3.97 GB และระบุ CC BY-SA 4.0 เช่นกัน Repository ต้นทางแจ้งว่า Dataset กำลังพักการดาวน์โหลดระหว่างอัปโหลดเวอร์ชันใหม่
+
+Sensor Brand ที่เอกสารระบุ ได้แก่ SICK, ESPROS, Baumer, FLIR, Texas Instruments และ Intel PC ไม่พบ Supplier จากจีนในรายชื่อที่ตรวจ แต่รุ่น Supplier ของ Ultrasonic ทั้ง 4 ตัว และประเทศผลิต/แหล่งกำเนิดของ Supplier ทุกชิ้นยังไม่ได้รับการยืนยัน Dataset นี้เหมาะกับ Multimodal Object Detection/Safety ที่มี Label ไม่ใช่ Continuous Navigation Trajectory ของ NOMAD
+
+**ผล: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW** CC BY-SA 4.0 อาจสร้างภาระ ShareAlike ที่ไม่สอดคล้องกับการจัดจำหน่าย Product/Data แบบ Proprietary ต้องให้ผู้เชี่ยวชาญตรวจความเข้ากันได้ของ License และเงื่อนไขจาก Rights Holder ก่อนพิจารณา Commercial ML Use ห้ามดาวน์โหลด Conversion 3.97 GB หรือขอรับข้อมูลต้นทางโดยไม่มีการอนุมัติแยกอย่างชัดเจน
+
+การตรวจครั้งนี้ไม่มีการดาวน์โหลด Dataset ดิบ ภาพ วิดีโอ ROS Bag หรือ Archive ไม่มีการ Extract Sample, Label หรือ Training ไม่มีการใช้บริการเสียเงิน Account หรือ Compute

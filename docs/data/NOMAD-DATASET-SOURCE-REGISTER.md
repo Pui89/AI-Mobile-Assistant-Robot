@@ -65,7 +65,7 @@ This section records a later review of publisher pages and dataset cards. **CAND
 
 | Source | Public evidence reviewed | NOMAD relevance | Current decision | Remaining gate |
 |---|---|---|---|---|
-| [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) | Publisher states all sequences CC BY 4.0; ROS 2 bags, LiDAR, stereo, IMUs, wheel odometry and RTK GNSS; faces and licence plates in camera images are blurred. Six sequences, 5.8 km / 138 min. | **High** — real wheeled mobile robot, campus paths, pedestrians, autonomous navigation and wheel/IMU/GNSS fusion. | **CANDIDATE — RIGHTS INDICATED** | Verify exact Hugging Face release files, attribution, third-party notices, origin/supplier review and any remaining privacy exposure. Large sequence downloads are not authorized by this register. |
+| [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) / [Hugging Face release](https://huggingface.co/datasets/jlblancoc/ual-husky-campus) | Publisher states CC BY 4.0 for all sequences; exact release lists ROS 2 MCAP, Ouster OS0-32, Velodyne VLP-16 (first two sequences), Point Grey Bumblebee2 stereo, Ouster IMU, HandsFree 9-axis IMU by Taobotics, wheel odometry, u-blox GNSS and NovAtel in calibration. Latest HF release says faces and plates blurred. Sequence archives range 9.0–69.1 GB; the MOLA tutorial subset is 74 MB in tutorial docs (69 MB on publisher page). | **High** — real wheeled navigation, campus paths, pedestrians, sensor fusion and ground-truth evaluation. | **ON HOLD — CHINA-ORIGIN SENSOR CHANNEL** | Taobotics is a Shenzhen, China supplier; dataset includes its HandsFree IMU topic (/a200_0812/taobotics/imu). Not eligible as-published under PUI89's China-origin supplier restriction. Consider only a topic-filtered subset excluding Taobotics data and all dependent calibration/derived outputs, if the policy permits; verify exact file manifest, other supplier origins, attribution and privacy first. No download authorized. |
 | [Berkeley GNM RECON — LeRobot dataset card](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) | LeRobot card displays Apache-2.0 metadata; 11,834 episodes, 3 fps, 160×120 video, state/action records. The original RECON publisher page describes the dataset but the reviewed page does not establish a licence for the underlying recordings. | **High** — real wheeled robot navigation trajectories and low-resolution video. | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 on a converted/repackaged card is not proof that the original recordings were relicensed. Obtain explicit rights evidence covering the underlying data and ML/commercial use. |
 | [Berkeley GNM Cory Hall — LeRobot dataset card](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) | LeRobot card displays Apache-2.0 metadata; 7,331 episodes, 5 fps, 86×64 video, state/action records. The reviewed upstream GNM materials identify Cory Hall as a constituent dataset but do not establish a separate licence for those underlying recordings. | **Medium–High** — real wheeled navigation in an indoor hall, but low image resolution and RC-car platform differ from NOMAD. | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 on a converted/repackaged card is not proof that the original recordings were relicensed. Obtain explicit rights evidence covering the underlying data and ML/commercial use. |
 | [Málaga Urban Dataset](https://w3.ual.es/~jlblanco/datasets/malaga-urban-dataset/) | Publisher states CC BY 4.0; real urban vehicle data, stereo at 20 fps, five laser scanners and GPS/IMU; 36.8 km. Raw stereo image package is listed at 47.7 GB. | **Medium** — outdoor perception, visual odometry, dynamic urban scenes; not a mobile-assistant robot dataset. | **ON HOLD — PRIVACY / SCOPE REVIEW** | Confirm privacy and third-party image rights for exact image subsets, attribution, origin and intended ML use. Do not download the 47.7 GB package as part of this review. |
@@ -106,3 +106,47 @@ A stricter source-level review changes the screening decision for both LeRobot d
 The Husky UAL publisher identifies the dataset author and University of Almería context, describes six real Clearpath Husky sequences and the sensor/ROS 2 recording setup, and states CC BY 4.0 for all sequences. This is a stronger, source-level rights signal than a converted-card badge. However, it does not by itself establish the country of origin of every sensor/component or clear any third-party rights beyond the publisher's stated dataset licence. Keep **CANDIDATE — RIGHTS INDICATED** until the exact release files, notices, hardware/supplier origins and residual privacy are checked. No raw data download is authorized.
 
 **No-change evidence boundary:** this audit used public pages and metadata only. No raw dataset, image, video, ROS bag, model or archive was downloaded. No sample was inspected and no source is approved for training or deployment.
+
+
+## 10. Husky UAL — exact-release and supplier-origin audit (2026-12-05)
+
+### Exact release and data-size inventory
+
+The publisher's current page links to the Hugging Face dataset jlblancoc/ual-husky-campus. The release includes six campus sequences, a calibration sequence, calibration files, RTK antenna ground truth, an evaluation script and a MOLA tutorial subset. Published archive sizes are substantial: sequence 00 9.0 GB; 01 23.4 GB; 02 14.2 GB; 03 57.0 GB; 04 69.1 GB; 05 38.4 GB; calibration 12.9 GB. The tutorial subset is stated as 74 MB by the MOLA tutorial (the publisher lists a 69 MB download for the related wheels/IMUs/GNSS subset). These are published sizes, not downloads performed by PUI89.
+
+The 74 MB tutorial subset contains at least wheel odometry, a HandsFree/Taobotics IMU topic and the Ouster LiDAR's embedded IMU topic. The Taobotics topic is /a200_0812/taobotics/imu; the Ouster topic is /a200_0812/ouster/imu. A filtered size cannot be estimated reliably without inspecting the archive, which is not authorized yet.
+
+### Hardware/supplier origin findings
+
+| Component | Publicly identified supplier / corporate location | Origin-screen result |
+|---|---|---|
+| Husky A200 platform | Clearpath Robotics, Ontario, Canada; acquired by Rockwell Automation (US) in 2023 | No China origin indicated for platform supplier; actual manufacturing origin of this specific unit not published |
+| Ouster OS0-32 / OS1-128 | Ouster, headquartered San Francisco, US | Supplier headquarters US; manufacturing origin of this exact unit not established |
+| Velodyne VLP-16 | Velodyne (US; later combined with Ouster) | Supplier origin US; exact unit manufacturing origin not established |
+| Bumblebee2 stereo camera | Point Grey Research, Canada (Bumblebee2 product family) | Supplier origin Canada; exact unit manufacturing origin not established |
+| HandsFree 9-axis IMU | Taobotics / Shenzhen Taobotics company, Shenzhen, China | **China-origin supplier confirmed**; exact IMU model in the recording is not specified on the dataset page |
+| u-blox ZED-F9P / u-blox 7 GNSS | u-blox, Switzerland | Supplier headquarters Switzerland; exact unit manufacturing origin not established |
+| NovAtel SPAN-IGM-A1 calibration receiver | NovAtel, Canada; part of Hexagon (Sweden) | Supplier origin Canada/Sweden corporate group; exact unit manufacturing origin not established |
+| Robot PC and some auxiliary components | Model/vendor not specified by dataset publisher | **Origin unresolved** |
+
+Supplier headquarters/corporate origin is not proof of country of manufacture for a particular serial-numbered component. Record this as an origin screen, not a full bill-of-materials certification.
+
+### Decision and permitted next step
+
+**Decision: ON HOLD — CHINA-ORIGIN SENSOR CHANNEL.** The full published dataset must not be treated as cleared for PUI89 intake because it includes data from a China-origin Taobotics IMU. The dataset itself was recorded in Spain and has a publisher-stated CC BY 4.0 licence; the concern is the known hardware/supplier channel and the still-unverified origins of some components, not the dataset's country of recording.
+
+A possible restricted path is to evaluate only non-Taobotics topics (for example, wheel odometry and Ouster IMU), and remove the Taobotics IMU stream plus any calibration, fused estimates or labels dependent on it. This path remains **NOT APPROVED** until the PUI89 origin policy permits channel-level exclusion and the exact file contents are reviewed. The small tutorial subset is not authorized for download by this register.
+
+### Privacy and evaluation caveats
+
+The current Hugging Face release says faces and licence plates are blurred and the result was manually reviewed. The publisher notes that earlier server-hosted bags had faces blurred only; use the current release only if later authorized. Ground-truth RTK coverage varies by sequence (reported 19–92% while moving), so missing RTK epochs must not be treated as valid ground truth. The autonomous navigation sequence reached 8 of 15 operator-issued goals; this is a recorded experiment, not a validated NOMAD performance claim.
+
+## 11. Alternative real-world AMR source — SEW Multimodal AMR
+
+[SEW-Eurodrive documentation repository](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) describes an EFEU campus/urban logistics AMR dataset with RGB, thermal, ToF, 2D laser scanners, radar, ultrasonic and 2D/3D labels. The source README states the dataset licence is **CC BY-SA 4.0** (documentation CC BY 4.0; demo scripts MIT). The converted [Voxel51 Hugging Face test-set release](https://huggingface.co/datasets/Voxel51/SEW-Multimodal-AMR) is about 3.97 GB and also states CC BY-SA 4.0. The source repository currently says the dataset is temporarily unavailable while an updated version is uploaded.
+
+Known sensor brands in the documentation include SICK, ESPROS, Baumer, FLIR, Texas Instruments and an Intel PC; no China-origin supplier is identified in the reviewed sensor list, but the four ultrasonic sensor models and complete supplier/manufacturing origins remain unverified. It is a labeled multimodal object-detection/safety dataset, not a continuous NOMAD navigation-trajectory dataset.
+
+**Decision: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW.** CC BY-SA 4.0 may impose obligations incompatible with proprietary product/data distribution; obtain a legal compatibility review and exact rights-holder terms before considering commercial ML use. Do not download the 3.97 GB conversion or request/obtain the source data without a separate explicit approval.
+
+No raw dataset, image, video, ROS bag or archive was downloaded during this audit. No sample was extracted, labelled or trained on. No paid access, account or compute was used.
