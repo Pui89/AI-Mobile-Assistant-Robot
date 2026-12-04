@@ -145,7 +145,7 @@ Coverage ของ RTK Ground Truth ระหว่างเคลื่อน�
 
 ## 11. แหล่งข้อมูล AMR โลกจริงทางเลือก — SEW Multimodal AMR
 
-[Repository เอกสาร SEW-Eurodrive](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) อธิบาย Dataset จาก EFEU Campus/Urban Logistics AMR มี RGB, Thermal, ToF, 2D Laser Scanners, Radar, Ultrasonic และ 2D/3D Labels README ระบุ Dataset Licence เป็น **CC BY-SA 4.0** (เอกสาร CC BY 4.0; Demo Scripts MIT) ส่วน [Voxel51 Hugging Face Test-set Conversion](https://huggingface.co/datasets/Voxel51/SEW-Multimodal-AMR) มีขนาดประมาณ 3.97 GB และระบุ CC BY-SA 4.0 เช่นกัน ปัจจุบัน Publisher เปิด Release Version 1.3 แล้ว รายละเอียดขนาดไฟล์และ License ที่แก้ไขอยู่ในหัวข้อ 14
+[Repository เอกสาร SEW-Eurodrive](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) อธิบาย Dataset จาก EFEU Campus/Urban Logistics AMR มี RGB, Thermal, ToF, 2D Laser Scanners, Radar, Ultrasonic และ 2D/3D Labels README ระบุ Dataset Licence เป็น **CC BY-SA 4.0** (เอกสาร CC BY 4.0; Demo Scripts MIT) Publisher ปัจจุบันเปิด Release Version 1.3 (2026) พร้อม Preview และ Main Archive โดยขนาดไฟล์และขอบเขตล่าสุดบันทึกไว้ในหัวข้อ 14 ข้อมูล Conversion เก่าและสถานะ Availability เดิมถูกแทนที่แล้ว
 
 Sensor Brand ที่เอกสารระบุ ได้แก่ SICK, ESPROS, Baumer, FLIR, Texas Instruments และ Intel PC ไม่พบ Supplier จากจีนในรายชื่อที่ตรวจ แต่รุ่น Supplier ของ Ultrasonic ทั้ง 4 ตัว และประเทศผลิต/แหล่งกำเนิดของ Supplier ทุกชิ้นยังไม่ได้รับการยืนยัน Dataset นี้เหมาะกับ Multimodal Object Detection/Safety ที่มี Label ไม่ใช่ Continuous Navigation Trajectory ของ NOMAD
 
