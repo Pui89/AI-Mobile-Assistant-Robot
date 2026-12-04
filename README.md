@@ -1,12 +1,12 @@
-# PUI89 AI NOMAD — Suitcase-Style Four-Wheel Mobile Assistant
+# PUI89 AI NOMAD — Compact Vertical Four-Wheel Mobile Assistant
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD suitcase-style four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
 
 
 
-**A compact suitcase-style mobile assistant with four wheels and an retractable telescopic handle.**
+**A compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
 
 [English project page](https://pui89.github.io/nomad.html) · [ภาษาไทย](https://pui89.github.io/nomad-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
@@ -16,7 +16,7 @@
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents the proposed compact discreet premium upright suitcase-style four-wheel assistant with an retractable telescopic handle. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents a compact upright, vertically proportioned mobile assistant with exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
@@ -24,7 +24,7 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is a **suitcase-style four-wheel mobile assistant with an retractable telescopic handle**. Its enclosure resembles a compact suitcase, and it moves on four wheels. It is a mobile-assistance robot, not a four-legged robot or ordinary luggage. Its defining product identity is a small, mobile assistant platform distinct from the indoor AI HOME robot. The handle supports user-directed handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is a **compact upright, vertically proportioned four-wheel mobile assistant**. Its defining form is a narrow, standing body with exactly four small integrated wheels. It is not a suitcase, bulky luggage item, carry-on product, quadruped or legged robot. The product is distinct from the indoor AI HOME robot. Any manual handling interface must remain compact and user-directed; it does not imply autonomous following or unsupervised operation.
 
 ## Intended role
 
@@ -41,7 +41,7 @@ These are proposed product directions, not verified or implemented capabilities.
 
 | Element | Design direction | Evidence status |
 |---|---|---|
-| Form | Compact suitcase-style mobile assistant with four wheels and an retractable telescopic handle | Design direction |
+| Form | Compact upright, vertically proportioned mobile-assistant body with four small integrated wheels | Design direction |
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
@@ -71,11 +71,11 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 ## Latest engineering progress — 22 November 2026
 
-**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact suitcase-style four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
+**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact upright vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
 
 **Recent verified repository progress:**
-- The suitcase-style body is the canonical product direction; references to a discreet premium upright suitcase-style or four-legged form are incorrect and superseded.
-- The intended form is a compact suitcase-style four-wheel assistant with an retractable telescopic handle; the 8–10 kg target and 10 kg maximum remain design targets, not measured prototype values.
+- The compact upright vertical body and four small integrated wheels are the canonical product direction. It is not a suitcase, bulky luggage item or carry-on product; a four-legged form is also incorrect.
+- The intended form is a compact upright vertical four-wheel assistant with four small integrated wheels. The 8–10 kg target and 10 kg maximum remain design targets, not measured prototype values.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
@@ -180,7 +180,7 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 A reproducible resource-aware inference policy showing when lightweight specialist perception is sufficient, when semantic escalation is useful, and how uncertainty and compute constraints should govern degraded operation.
 
 ### Product and publication boundaries
-AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an retractable telescopic handle; its 8–10 kg mass target and 10 kg maximum design limit are unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
+AI NOMAD is a compact upright vertical four-wheel mobile assistant with four small integrated wheels; its 8–10 kg mass target and 10 kg maximum design limit are unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
 
 ## 360° Intelligence
 
@@ -189,7 +189,7 @@ The [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE
 
 ## Environmental, Material & Safety Qualification
 
-This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a suitcase-style four-wheel shell, reinforced impact corners, replaceable wheel modules, protected handle mounts, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD must not be treated as ordinary passenger cabin luggage; air cargo requires carrier approval and applicable battery/dangerous-goods compliance. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
+This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact upright enclosure, four small integrated replaceable wheel modules, reinforced impact corners, protected sensor apertures, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD is not designed or represented as passenger cabin baggage; no airline or carry-on compliance is claimed. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
 
 
 ## Vibration Detection & Console Classification
@@ -203,7 +203,7 @@ The console must separate **Hardware** (sensor presence/type/location/connection
 
 **Status: Proposed / Not implemented / Not tested.** No physical NOMAD console, selected display hardware or live console integration is established.
 
-The NOMAD console is intended for its distinct compact mobile-assistant/suitcase role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
+The NOMAD console is intended for its distinct compact upright vertical mobile-assistant role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
 
 - Essential local use must not require a phone application, remote control, cloud account or internet.
 - Return-to-Owner is not a verified capability; console labels must show NOT IMPLEMENTED until built and tested. Provide manual recovery and a safe stop.
