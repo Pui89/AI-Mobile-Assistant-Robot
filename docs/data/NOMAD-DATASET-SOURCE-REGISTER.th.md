@@ -66,8 +66,8 @@
 | แหล่งข้อมูล | หลักฐานสาธารณะที่ตรวจ | ความเกี่ยวข้องกับ NOMAD | ผลปัจจุบัน | สิ่งที่ต้องตรวจต่อ |
 |---|---|---|---|---|
 | [Husky UAL LiDAR-Inertial Dataset](https://w3.ual.es/~jlblanco/datasets/husky-ual-lidar-inertial-dataset/) | Publisher ระบุทุก Sequence ใช้ CC BY 4.0; ROS 2 Bags, LiDAR, Stereo, IMU, Wheel Odometry และ RTK GNSS; ภาพใบหน้าและป้ายทะเบียนถูก Blur; 6 Sequence ระยะ 5.8 กม. / 138 นาที | **สูง** — หุ่นยนต์ล้อจริง เส้นทางในมหาวิทยาลัย คนเดินเท้า Autonomous Navigation และการรวม Wheel/IMU/GNSS | **CANDIDATE — RIGHTS INDICATED** | ตรวจไฟล์ Release บน Hugging Face, Attribution, Third-party Notices, แหล่งกำเนิด/ผู้จัดหา และ Privacy ที่อาจยังเหลือ การดาวน์โหลด Sequence ขนาดใหญ่ยังไม่ได้รับอนุญาตจากทะเบียนนี้ |
-| [Berkeley GNM RECON — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) | Dataset Card แสดง Apache-2.0; 11,834 Episodes, 3 fps, Video 160×120 และ State/Action Records; ตาราง Source ของ Collection ระบุ Clearpath Jackal | **สูง** — Trajectory การนำทางหุ่นยนต์ล้อจริงและวิดีโอความละเอียดต่ำ | **CANDIDATE — RIGHTS INDICATED** | ยืนยัน Provenance จาก Berkeley GNM และขอบเขต Release/Asset จริง ตรวจ Dataset Card, Licence File และ Notices ห้ามใช้ Aggregate Package ที่เป็น Non-Commercial แทน |
-| [Berkeley GNM Cory Hall — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) | Dataset Card แสดง Apache-2.0; 7,331 Episodes, 5 fps, Video 86×64 และ State/Action Records; แหล่งข้อมูลเป็น RC Car | **ปานกลาง–สูง** — การนำทางล้อจริงในอาคาร แต่ความละเอียดภาพต่ำและ Platform ต่างจาก NOMAD | **CANDIDATE — RIGHTS INDICATED** | ยืนยัน Provenance ต้นทาง ขอบเขต Release/Asset จริง Licence File และ Notices ใช้เป็น Benchmark/Reference ไม่ใช่ Dataset ของหุ่นยนต์ NOMAD โดยตรง |
+| [Berkeley GNM RECON — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) | Card ของ LeRobot แสดง Metadata Apache-2.0; 11,834 Episodes, 3 fps, Video 160×120 และ State/Action Records แต่หน้า Publisher ต้นฉบับที่ตรวจยังไม่ระบุใบอนุญาตของ Recording ต้นทาง | **สูง** — Trajectory การนำทางหุ่นยนต์ล้อจริงและวิดีโอความละเอียดต่ำ | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 บน Card ที่แปลง/เผยแพร่ซ้ำไม่ใช่หลักฐานว่า Recording ต้นฉบับได้รับใบอนุญาตใหม่ ต้องมีหลักฐานสิทธิ์จากเจ้าของข้อมูลต้นทางที่ครอบคลุม ML/Commercial Use |
+| [Berkeley GNM Cory Hall — LeRobot Dataset Card](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) | Card ของ LeRobot แสดง Metadata Apache-2.0; 7,331 Episodes, 5 fps, Video 86×64 และ State/Action Records แต่เอกสาร GNM ที่ตรวจยังไม่ยืนยันใบอนุญาตแยกสำหรับ Recording ต้นทาง | **ปานกลาง–สูง** — การนำทางล้อจริงในอาคาร แต่ความละเอียดภาพต่ำและ Platform ต่างจาก NOMAD | **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** | Apache-2.0 บน Card ที่แปลง/เผยแพร่ซ้ำไม่ใช่หลักฐานว่า Recording ต้นฉบับได้รับใบอนุญาตใหม่ ต้องมีหลักฐานสิทธิ์จากเจ้าของข้อมูลต้นทางที่ครอบคลุม ML/Commercial Use |
 | [Málaga Urban Dataset](https://w3.ual.es/~jlblanco/datasets/malaga-urban-dataset/) | Publisher ระบุ CC BY 4.0; ข้อมูลรถยนต์ในเมืองจริง Stereo 20 fps, Laser Scanner 5 ตัว และ GPS/IMU; ระยะ 36.8 กม. แพ็กเกจภาพ Stereo ดิบระบุขนาด 47.7 GB | **ปานกลาง** — Perception กลางแจ้ง Visual Odometry และฉากเมืองที่มีการเคลื่อนไหว แต่ไม่ใช่ Dataset หุ่นยนต์ผู้ช่วยเคลื่อนที่ | **ON HOLD — PRIVACY / SCOPE REVIEW** | ตรวจ Privacy และสิทธิ์ภาพบุคคลที่สามของ Image Subset จริง Attribution แหล่งกำเนิด และ ML Use ห้ามดาวน์โหลดแพ็กเกจ 47.7 GB ในขั้นตอนนี้ |
 | [Omnidirectional Mobile Robot Dataset — DaRUS](https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-1845) | Metadata ระบุ CC BY 4.0 และข้อมูล Input/Output จากการทดลองหุ่นยนต์เคลื่อนที่แบบ Omnidirectional จริง แต่ไฟล์ MAT หลักถูกจำกัดสิทธิ์ / ต้อง Request Access | **ปานกลาง–สูง** — ใช้ศึกษาพลวัตฐานล้อและ Regression แต่ไม่มีข้อมูลภาพ/วิดีโอ Perception | **ON HOLD — ACCESS RESTRICTED** | ขอและตรวจเงื่อนไขการเข้าถึงไฟล์จริงและการยืนยันจากเจ้าของสิทธิ์ Metadata สาธารณะไม่ใช่ไฟล์ข้อมูลสำหรับ Training |
 | [GrandTour](https://grand-tour.leggedrobotics.com/) / [ETH Research Collection record](https://www.research-collection.ethz.ch/items/a4bf4f1b-e536-483e-9396-f8aee248bcee) | เว็บไซต์ Dataset ทางการระบุ CC BY-SA 4.0 และอนุญาตเชิงพาณิชย์ แต่ ETH Catalogue ระบุ “In Copyright — Non-Commercial Use Permitted” และอยู่ในสถานะ Review | **ปานกลาง** — Sensor ข้อมูลจริงจากหุ่นยนต์สี่ขา แต่ไม่ใช่ฐานล้อ | **ON HOLD — RIGHTS CONFLICT** | ขอคำชี้แจงเป็นลายลักษณ์อักษรจากเจ้าของสิทธิ์/Repository สำหรับ Release ที่แน่นอน ห้ามใช้จนกว่าจะแก้ข้อขัดแย้ง |
@@ -76,7 +76,7 @@
 
 [mobile-robot-navigation-and-mobile-manipulation aggregate](https://huggingface.co/datasets/williamTLmiller/mobile-robot-navigation-and-mobile-manipulation) แสดงใบอนุญาต **CC BY-NC 4.0 สำหรับ Package นี้** แต่ตาราง Source แยกต่างหากระบุ Apache-2.0 สำหรับ Dataset ต้นทาง LeRobot GNM RECON และ Cory Hall ดังนั้น:
 - **EXCLUDED:** ห้ามใช้หรือ Redistribute Aggregate Package ภายใต้ CC BY-NC สำหรับงานเชิงพาณิชย์ของ PUI89
-- **CANDIDATE เมื่อผ่านการตรวจ:** ตรวจ LeRobot Dataset Card ทั้งสองรายการและ Release ต้นทางตาม Metadata Apache-2.0 ที่แสดงแยกกัน
+- **ON HOLD:** แม้ LeRobot Card ทั้งสองรายการแสดง Apache-2.0 แต่ Metadata ดังกล่าวยังไม่ยืนยันสิทธิ์ของ Recording จาก Berkeley ต้นทาง ห้ามนำไปใช้ฝึกเชิงพาณิชย์จนกว่าเจ้าของสิทธิ์หรือเงื่อนไข Release ต้นฉบับจะยืนยันสิทธิ์ของข้อมูลและ ML/Commercial Use อย่างชัดเจน
 - ห้ามคัดลอกไฟล์หรือ Metadata จาก Aggregate Package เข้า Commercial Pipeline เพียงเพราะ Dataset ต้นทางมีใบอนุญาตที่เปิดกว้าง ต้องยืนยัน Provenance และขอบเขตใบอนุญาตของแต่ละไฟล์ก่อน
 
 ## 8. สถานะการนำเข้า Metadata เท่านั้น
@@ -89,3 +89,20 @@
 - การตรวจแหล่งกำเนิดยังคงรอดำเนินการสำหรับทุก Candidate ห้ามอนุมานแหล่งกำเนิดของ Supplier หรือ Hardware จากประเทศของ Publisher
 
 **ขั้นตอนถัดไป:** ตรวจ Provenance ของ Release ที่แน่นอน Licence File และ Origin ให้ครบก่อน จากนั้นจึงจัดทำแผนตรวจ Sample ขนาดเล็ก โดยระบุไฟล์ ขนาด วิธีประมวลผลที่อนุญาต Privacy Controls และ Checksum ก่อนดาวน์โหลดใด ๆ
+
+
+## 9. การแก้ไขผลตรวจ Provenance — Berkeley GNM Derivatives
+
+หลังตรวจแหล่งข้อมูลต้นทางอย่างเข้มงวดขึ้น จึงปรับสถานะ LeRobot Derivatives ทั้งสองรายการ:
+
+- [หน้า Publisher ต้นฉบับของ RECON](https://rail.eecs.berkeley.edu/datasets/recon-navigation/) อธิบาย Trajectory จากโลกจริงและลิงก์ดาวน์โหลด แต่หน้าเว็บที่ตรวจยังไม่ระบุ Dataset Licence หรือสิทธิ์ Commercial ML Training
+- [รายงานทางเทคนิค Berkeley GNM](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/Archive/EECS-2024-166.pdf) ระบุ RECON และ Cory Hall เป็น Dataset ต้นทางที่นำมารวมกัน ซึ่งยืนยัน Provenance ในเชิงงานวิจัย แต่ไม่ได้เป็นการให้ใบอนุญาตสำหรับ Recording ต้นทางแต่ละชุด
+- LeRobot Card ของ [GNM RECON](https://huggingface.co/datasets/lerobot/berkeley_gnm_recon) และ [Cory Hall](https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall) แสดง Metadata Apache-2.0 แต่ใบอนุญาตระดับ Card ของ Dataset ที่ถูกแปลงแล้วไม่เพียงพอที่จะยืนยันว่าเจ้าของสิทธิ์อนุญาตให้ใช้ Video/Trajectory ต้นฉบับภายใต้ใบอนุญาตดังกล่าว
+- ดังนั้นทั้งสองรายการจึงเป็น **ON HOLD — UPSTREAM RIGHTS UNVERIFIED** ห้ามดาวน์โหลด นำเข้า ฝึกโมเดล หรือ Redistribute เพื่อ PUI89 Commercial Work จนกว่าจะมีหนังสืออนุญาตหรือเงื่อนไข Release ต้นฉบับที่เชื่อถือได้ ครอบคลุม Recording และ Commercial ML Use ที่ต้องการ
+- Aggregate Package ที่เป็น CC BY-NC ยังคง **EXCLUDED**
+
+### ขอบเขต Provenance ของ Husky UAL
+
+Publisher ของ Husky UAL ระบุผู้จัดทำและบริบทของ University of Almería อธิบาย 6 Sequence จาก Clearpath Husky จริง พร้อมระบบ Sensor/ROS 2 และระบุ CC BY 4.0 สำหรับทุก Sequence จึงเป็นหลักฐานสิทธิ์จากแหล่งต้นทางที่ชัดกว่า Badge บน Card ที่ถูกแปลง อย่างไรก็ตาม ข้อมูลนี้ยังไม่ยืนยันประเทศต้นกำเนิดของ Sensor/Component ทุกชิ้น หรือสิทธิ์บุคคลที่สามนอกเหนือจากใบอนุญาต Dataset ที่ Publisher ระบุ ให้คงสถานะ **CANDIDATE — RIGHTS INDICATED** จนกว่าจะตรวจไฟล์ Release จริง Notices แหล่งกำเนิด Hardware/Supplier และ Privacy ที่เหลือ ห้ามถือว่าทะเบียนนี้อนุญาตให้ดาวน์โหลดข้อมูลดิบ
+
+**ขอบเขตหลักฐานที่ไม่เปลี่ยนแปลง:** การตรวจนี้ใช้เฉพาะหน้าเว็บและ Metadata สาธารณะ ไม่มีการดาวน์โหลด Dataset ดิบ ภาพ วิดีโอ ROS Bag Model หรือ Archive ไม่มีการตรวจ Sample และยังไม่มีแหล่งใดได้รับอนุมัติให้ Training หรือ Deployment
