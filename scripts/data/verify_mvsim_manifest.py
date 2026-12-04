@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import io
 import re
 import sys
@@ -94,8 +93,16 @@ def main() -> int:
         base = f"{sequence}/{VARIANT}"
         for pattern in SEQUENCE_FILES:
             path = pattern.format(base=base, sequence=sequence)
-            role = pattern.split("}", 1)[-1].lstrip(".") or "shared 200 Hz ground truth"
-            expected.append((sequence, path, role))
+            role_by_pattern = {
+                "{base}.rawlog": "MRPT sensor record: LiDAR, IMU, odometry",
+                "{base}.gt.tum": "base_link ground truth at LiDAR sweep times",
+                "{base}.lidar1.gt.tum": "LiDAR-frame ground truth at sweep times",
+                "{base}.counts.json": "sequence sample and message counts",
+                "{base}.gen.log": "dataset generation command and log",
+                "{base}.errors.json": "realistic LiDAR error-model parameters",
+                "{sequence}/gt_200hz.tum": "shared 200 Hz base_link ground truth",
+            }
+            expected.append((sequence, path, role_by_pattern[pattern]))
 
     missing = [path for _, path, _ in expected if path not in upstream]
     if missing:
