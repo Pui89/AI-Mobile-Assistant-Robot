@@ -16,11 +16,11 @@
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents an upright suitcase-style assistant with four integrated wheels and a retractable telescopic handle, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents an upright suitcase-style assistant with exactly four small integrated wheels underneath the base and a retractable telescopic handle, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Preserve the source page, creator, asset URL, licence, attribution, access date and edit history. Verify each asset's exact licence and commercial/derivative permissions.
+**Image/video rights gate:** Wikimedia Commons, Pexels and other platforms are discovery sources, not blanket permissions. Review the exact asset, creator, source page, licence version, commercial-use rights, modification/derivative rights, attribution, redistribution rights and any model-training restrictions before intake. If any right is unclear, do not use the asset for training, product content or redistribution. Preserve the source page, asset URL, licence evidence, access date and edit history.
 
 ## Product identity
 
@@ -182,8 +182,10 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 7. On overload, missing evidence or model failure, degrade conservatively, request human input or stop.
 
 ### Candidate datasets and original evidence
-- **RELLIS-3D** for off-road perception, **TartanAir** for simulation/visual robustness, and **OpenLORIS-Scene** for long-term RGB-D perception may be considered after licence and suitability review.
-- Original authorised outdoor-route data should include RGB/depth where available, IMU/odometry where available, route/session identity, lighting, weather, terrain and obstacle labels.
+- **TartanAir V2** is a candidate for simulation-only robustness and sensor-fusion experiments. Its dataset is published under CC BY 4.0 and its toolkit under MIT; preserve attribution and verify the exact downloaded release/assets and intended ML use before intake. Synthetic data must not replace real-world validation.
+- **OpenLORIS-Scene** is relevant to long-term RGB-D/visual-inertial SLAM. Its publisher states CC BY-ND 4.0 and permits commercial use while restricting distribution of derivative datasets; keep it **ON HOLD** until PUI89 completes a documented review of model-training, transformation, redistribution and derivative-output implications.
+- **RELLIS-3D is EXCLUDED** from PUI89 commercial training/evaluation because its published dataset licence is CC BY-NC-SA 3.0 (NonCommercial).
+- Original authorised NOMAD-route data remains essential: RGB/depth where available, IMU/odometry where available, route/session identity, lighting, weather, floor/terrain, thresholds, moving people and obstacle labels. Do not treat simulation or third-party datasets as proof of NOMAD performance.
 - Record target CPU/GPU/NPU, RAM, energy-measurement method and thermal conditions. Report simulation, desktop and embedded-device results separately.
 
 ### Experiments and evaluation
@@ -201,6 +203,36 @@ A reproducible resource-aware inference policy showing when lightweight speciali
 
 ### Product and publication boundaries
 AI NOMAD is a compact suitcase-style four-wheel mobile assistant with an integrated pull handle; its total mass and payload limits remain TBD pending engineering analysis and measured testing. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
+
+
+## Technical Ecosystem & Research Integration
+
+The following are **research and engineering references**, not a declaration that these packages have been installed, adopted, integrated or validated in NOMAD. Select only the required components after architecture, compatibility, origin and licence review. Check every dependency and asset individually; a repository-level licence does not automatically cover all dependencies, datasets, models or media.
+
+| Official resource | Relevance to AI NOMAD | PUI89 use boundary |
+|---|---|---|
+| [ROS 2 documentation](https://docs.ros.org/) | Middleware, sensor interfaces, lifecycle-managed nodes and modular robot software | Evaluate as a possible robotics software foundation; verify each package/dependency licence and supported hardware |
+| [Nav2 documentation](https://docs.nav2.org/) | Localization, mapping interfaces, costmaps, planners, controllers, behavior trees and recovery | Candidate navigation framework; retain independent safety stop/drive limits and test the four-wheel kinematics before use |
+| [Gazebo Sim documentation](https://gazebosim.org/docs/latest/) | Physics-based worlds, simulated sensors, robot description and repeatable scenario testing | Candidate simulation environment for wheel geometry, centre of gravity, thresholds, collision and sensor-placement studies; simulation is not physical validation |
+| [Open-RMF](https://www.open-rmf.org/) | Interoperability with building infrastructure such as doors/elevators and multi-robot fleets | Later-stage option only if NOMAD's validated use case requires facility integration; not a first-build dependency |
+| [TartanAir V2](https://tartanair.org/) | Synthetic RGB, depth, LiDAR, IMU and challenging visual environments | Candidate simulation dataset; dataset CC BY 4.0 / toolkit MIT as stated by its documentation; verify release-specific assets, attribution and intended training use |
+| [OpenLORIS-Scene](https://lifelong-robotic-vision.github.io/dataset/scene) | Real-robot RGB-D/visual-inertial data and long-term scene changes for SLAM research | **ON HOLD**: publisher states CC BY-ND 4.0, commercial use allowed but derivative-dataset distribution restricted; obtain a documented rights decision before intake/training |
+| [RELLIS-3D](https://github.com/unmannedlab/RELLIS-3D) | Off-road multimodal perception research reference | **EXCLUDED**: published CC BY-NC-SA 3.0 licence conflicts with PUI89's commercial-use-only rule |
+
+### NOMAD research topics to investigate
+
+1. **Upright-body stability and load mechanics:** centre-of-gravity envelope, tipping margin, handle-pull forces, payload restraint, impact corners and stability across loading conditions.
+2. **Four-small-wheel mobility architecture:** compare feasible drive/steering arrangements, caster behaviour, turning envelope, wheel contact, vibration, threshold crossing and floor protection. Do not select a drivetrain before mechanical analysis.
+3. **Human-aware assistance and social navigation:** user-authorised following, personal-space constraints, approach/stop behaviour, crowded corridors, doorways and manual takeover.
+4. **360° perception with occlusion-aware sensor placement:** blind zones caused by the upright shell, handle, wheels, user and carried objects; combine camera/depth/IMU inputs only where justified.
+5. **Uncertainty-aware dynamic obstacle prediction:** estimate motion of people and moving objects, quantify uncertainty and trigger conservative speed reduction or safe stop.
+6. **Resource-adaptive hybrid edge AI:** continue the proposed Q1 direction by comparing specialist lightweight models, semantic escalation and fixed-model baselines under equal latency, energy, RAM and thermal budgets.
+7. **Simulation-to-real transfer and reproducible validation:** build controlled Gazebo scenarios, then compare simulation predictions with measured prototype results; report the gap rather than treating simulation as proof.
+8. **Power, vibration and lifecycle health:** measure energy per task, thermal throttling, wheel/chassis vibration, wear, fault detection and maintainability on declared hardware.
+
+**Recommended research focus:** keep the first Q1 study centred on resource-adaptive hybrid edge intelligence for reliable perception/navigation. Treat mechanical stability, human-aware navigation, 360° sensing and sim-to-real validation as essential supporting work packages, not four additional papers by default.
+
+**Evidence and rights gate:** record official source URL, version/commit, exact component or dataset, licence text, commercial-use decision, non-China origin review, attribution obligations and validation status before any dependency or data enters the project. No paid service, paid API, cloud GPU, purchase or model download is implied by these references.
 
 ## 360° Intelligence
 
