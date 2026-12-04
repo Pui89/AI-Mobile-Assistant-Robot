@@ -6,7 +6,7 @@
 
 
 
-**A compact, upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
+**A compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
 
 [English project page](https://pui89.github.io/nomad.html) · [ภาษาไทย](https://pui89.github.io/nomad-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
@@ -16,21 +16,15 @@
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents a compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents a compact upright, vertically proportioned mobile assistant with exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
-**Image/video rights gate:** Wikimedia Commons, Pexels and other platforms are discovery sources, not blanket permissions. Review the exact asset, creator, source page, licence version, commercial-use rights, modification/derivative rights, attribution, redistribution rights and any model-training restrictions before intake. If any right is unclear, do not use the asset for training, product content or redistribution. Preserve the source page, asset URL, licence evidence, access date and edit history.
+**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Preserve the source page, creator, asset URL, licence, attribution, access date and edit history. Verify each asset's exact licence and commercial/derivative permissions.
 
 ## Product identity
 
-PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, four small integrated wheels, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
-
-## Understated, transparent design philosophy
-
-> **Designed to blend in, built to assist.**
-
-NOMAD uses familiar understated premium industrial-design cues to create an understated, non-threatening appearance. This is a visual-design objective, not a reason to conceal that the product is an assisted mobile system. Safety-critical status, owner-facing information, legally required disclosures and venue rules must remain clear. Future movement should be smooth, predictable and natural only if engineering and supervised testing support those claims. Avoid unnecessary lighting, sounds, exposed styling and abrupt motion.
+PUI89 AI NOMAD is a **compact upright, vertically proportioned four-wheel mobile assistant**. Its defining form is a narrow, standing body with exactly four small integrated wheels. It is not a suitcase, bulky luggage item, carry-on product, quadruped or legged robot. The product is distinct from the indoor AI HOME robot. Any manual handling interface must remain compact and user-directed; it does not imply autonomous following or unsupervised operation.
 
 ## Intended role
 
@@ -45,30 +39,16 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Physical design direction
 
-## Canonical compact vertical form
-
-**The body must stand upright in a vertical orientation**, like a compact compact vertical form compact vertical assistant placed upright in an upright vertical orientation reference only. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
-
-- **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
-- **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
-- **Wheel scale:** small small integrated wheels; never oversized, exposed, off-road or monster-truck wheels.
-- **Upper handling:** a user-accessible handling provisions, if required by the final engineering design may extend from the top, like compact mobile-assistant design. Keep it integrated and proportionate.
-- **Overall appearance:** compact compact vertical proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
-- **Mobility architecture:** four-wheel base and drive/steering arrangement remain engineering decisions. Do not imply omnidirectional motion, autonomous following or any other untested behaviour.
-- **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, robot dog, humanoid robot, bulky travel trunk or oversized-wheel robot.
-
-The vertical-orientation requirement defines the product silhouette only. Final dimensions, mass, wheel geometry and stability must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
-
 | Element | Design direction | Evidence status |
 |---|---|---|
-| Form | Compact vertical compact mobile assistant with four wheels and an integrated pull handle | Design direction |
+| Form | Compact upright, vertically proportioned mobile-assistant body with four small integrated wheels | Design direction |
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Total mass | TBD pending compact-body mechanical design and centre-of-gravity analysis | Not yet specified or measured |
+| Total mass | Preliminary target 8–10 kg; 10 kg maximum | Target only; not measured |
 | Dimensions, payload and wheel layout | To be defined through product and user research | Not established |
 
-Total mass and payload limits remain TBD pending the compact-body mechanical design, centre-of-gravity analysis and verification. Previous rover-form mass targets are superseded. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
+The 10 kg figure is a preliminary complete-product design ceiling, not a measured prototype result. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
 
 ## Safety, privacy and evidence
 
@@ -91,17 +71,17 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 ## Latest engineering progress — 22 November 2026
 
-**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact compact vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
+**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact upright vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
 
 **Recent verified repository progress:**
-- The vertical compact body is the canonical product direction; references to a dog-inspired or four-legged form are incorrect and superseded.
-- The intended form is a compact compact vertical four-wheel assistant with an integrated pull handle; mass and payload limits remain TBD pending the compact-body mechanical design, centre-of-gravity analysis and verification; previous rover-form mass targets are superseded.
+- The compact upright vertical body and four small integrated wheels are the canonical product direction. It is not a suitcase, bulky luggage item or carry-on product; a four-legged form is also incorrect.
+- The intended form is a compact upright vertical four-wheel assistant with four small integrated wheels. The 8–10 kg target and 10 kg maximum remain design targets, not measured prototype values.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
 **Next evidence gate:** validate the primary user journey and ergonomic requirements; baseline external dimensions, handle geometry, four-wheel arrangement, stability, complete mass budget, sensor placement, power budget, privacy controls and measurable acceptance criteria before selecting hardware.
 
-**Last reviewed:** 26 November 2026. See the [compact vertical four-wheel identity correction PR](https://github.com/Pui89/AI-Mobile-Assistant-Robot/pull/135).
+**Last reviewed:** 5 December 2026. This README follows the current upright vertical four-wheel product direction.
 
 ## Global manufacturing engineering
 
@@ -182,10 +162,8 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 7. On overload, missing evidence or model failure, degrade conservatively, request human input or stop.
 
 ### Candidate datasets and original evidence
-- **TartanAir V2** is a candidate for simulation-only robustness and sensor-fusion experiments. Its dataset is published under CC BY 4.0 and its toolkit under MIT; preserve attribution and verify the exact downloaded release/assets and intended ML use before intake. Synthetic data must not replace real-world validation.
-- **OpenLORIS-Scene** is relevant to long-term RGB-D/visual-inertial SLAM. Its publisher states CC BY-ND 4.0 and permits commercial use while restricting distribution of derivative datasets; keep it **ON HOLD** until PUI89 completes a documented review of model-training, transformation, redistribution and derivative-output implications.
-- **RELLIS-3D is EXCLUDED** from PUI89 commercial training/evaluation because its published dataset licence is CC BY-NC-SA 3.0 (NonCommercial).
-- Original authorised NOMAD-route data remains essential: RGB/depth where available, IMU/odometry where available, route/session identity, lighting, weather, floor/terrain, thresholds, moving people and obstacle labels. Do not treat simulation or third-party datasets as proof of NOMAD performance.
+- **RELLIS-3D** for off-road perception, **TartanAir** for simulation/visual robustness, and **OpenLORIS-Scene** for long-term RGB-D perception may be considered after licence and suitability review.
+- Original authorised outdoor-route data should include RGB/depth where available, IMU/odometry where available, route/session identity, lighting, weather, terrain and obstacle labels.
 - Record target CPU/GPU/NPU, RAM, energy-measurement method and thermal conditions. Report simulation, desktop and embedded-device results separately.
 
 ### Experiments and evaluation
@@ -202,41 +180,7 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 A reproducible resource-aware inference policy showing when lightweight specialist perception is sufficient, when semantic escalation is useful, and how uncertainty and compute constraints should govern degraded operation.
 
 ### Product and publication boundaries
-AI NOMAD is a compact compact vertical four-wheel mobile assistant with an integrated pull handle; its total mass and payload limits remain TBD pending engineering analysis and measured testing. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
-
-
-## Technical Ecosystem & Research Integration
-**Dataset and media intake:** [NOMAD Dataset & Media Source Register](docs/data/NOMAD-DATASET-SOURCE-REGISTER.md) · [CSV intake register](docs/data/NOMAD-DATASET-INTAKE-REGISTER.csv). Candidate screening only; no dataset is approved or downloaded.
-
-**Research execution plan:** [AI NOMAD Research & Validation Matrix](docs/research/NOMAD-RESEARCH-VALIDATION-MATRIX.md) — proposed experiments, metrics, evidence requirements and dataset/model intake gates.
-
-
-The following are **research and engineering references**, not a declaration that these packages have been installed, adopted, integrated or validated in NOMAD. Select only the required components after architecture, compatibility, origin and licence review. Check every dependency and asset individually; a repository-level licence does not automatically cover all dependencies, datasets, models or media.
-
-| Official resource | Relevance to AI NOMAD | PUI89 use boundary |
-|---|---|---|
-| [ROS 2 documentation](https://docs.ros.org/) | Middleware, sensor interfaces, lifecycle-managed nodes and modular robot software | Evaluate as a possible robotics software foundation; verify each package/dependency licence and supported hardware |
-| [Nav2 documentation](https://docs.nav2.org/) | Localization, mapping interfaces, costmaps, planners, controllers, behavior trees and recovery | Candidate navigation framework; retain independent safety stop/drive limits and test the four-wheel kinematics before use |
-| [Gazebo Sim documentation](https://gazebosim.org/docs/latest/) | Physics-based worlds, simulated sensors, robot description and repeatable scenario testing | Candidate simulation environment for wheel geometry, centre of gravity, thresholds, collision and sensor-placement studies; simulation is not physical validation |
-| [Open-RMF](https://www.open-rmf.org/) | Interoperability with building infrastructure such as doors/elevators and multi-robot fleets | Later-stage option only if NOMAD's validated use case requires facility integration; not a first-build dependency |
-| [TartanAir V2](https://tartanair.org/) | Synthetic RGB, depth, LiDAR, IMU and challenging visual environments | Candidate simulation dataset; dataset CC BY 4.0 / toolkit MIT as stated by its documentation; verify release-specific assets, attribution and intended training use |
-| [OpenLORIS-Scene](https://lifelong-robotic-vision.github.io/dataset/scene) | Real-robot RGB-D/visual-inertial data and long-term scene changes for SLAM research | **ON HOLD**: publisher states CC BY-ND 4.0, commercial use allowed but derivative-dataset distribution restricted; obtain a documented rights decision before intake/training |
-| [RELLIS-3D](https://github.com/unmannedlab/RELLIS-3D) | Off-road multimodal perception research reference | **EXCLUDED**: published CC BY-NC-SA 3.0 licence conflicts with PUI89's commercial-use-only rule |
-
-### NOMAD research topics to investigate
-
-1. **Upright-body stability and load mechanics:** centre-of-gravity envelope, tipping margin, handle-pull forces, payload restraint, impact corners and stability across loading conditions.
-2. **Four-small-wheel mobility architecture:** compare feasible drive/steering arrangements, caster behaviour, turning envelope, wheel contact, vibration, threshold crossing and floor protection. Do not select a drivetrain before mechanical analysis.
-3. **Human-aware assistance and social navigation:** user-authorised following, personal-space constraints, approach/stop behaviour, crowded corridors, doorways and manual takeover.
-4. **360° perception with occlusion-aware sensor placement:** blind zones caused by the upright shell, handle, wheels, user and carried objects; combine camera/depth/IMU inputs only where justified.
-5. **Uncertainty-aware dynamic obstacle prediction:** estimate motion of people and moving objects, quantify uncertainty and trigger conservative speed reduction or safe stop.
-6. **Resource-adaptive hybrid edge AI:** continue the proposed Q1 direction by comparing specialist lightweight models, semantic escalation and fixed-model baselines under equal latency, energy, RAM and thermal budgets.
-7. **Simulation-to-real transfer and reproducible validation:** build controlled Gazebo scenarios, then compare simulation predictions with measured prototype results; report the gap rather than treating simulation as proof.
-8. **Power, vibration and lifecycle health:** measure energy per task, thermal throttling, wheel/chassis vibration, wear, fault detection and maintainability on declared hardware.
-
-**Recommended research focus:** keep the first Q1 study centred on resource-adaptive hybrid edge intelligence for reliable perception/navigation. Treat mechanical stability, human-aware navigation, 360° sensing and sim-to-real validation as essential supporting work packages, not four additional papers by default.
-
-**Evidence and rights gate:** record official source URL, version/commit, exact component or dataset, licence text, commercial-use decision, non-China origin review, attribution obligations and validation status before any dependency or data enters the project. No paid service, paid API, cloud GPU, purchase or model download is implied by these references.
+AI NOMAD is a compact upright vertical four-wheel mobile assistant with four small integrated wheels; its 8–10 kg mass target and 10 kg maximum design limit are unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
 
 ## 360° Intelligence
 
@@ -245,7 +189,7 @@ The [360° Intelligence Profile v1.0](docs/PUI89_360_DEGREE_INTELLIGENCE_PROFILE
 
 ## Environmental, Material & Safety Qualification
 
-This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact vertical body, reinforced impact corners and replaceable wheel modules, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD is not designed or represented as passenger cabin baggage. Any future transport or shipment must meet the carrier's applicable requirements. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
+This product follows the [PUI89 Six-Product Environmental, Material & Safety Qualification Framework](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/standards/PUI89_SIX_PRODUCT_ENVIRONMENTAL_MATERIAL_SAFETY_QUALIFICATION_V1.0.md). NOMAD-specific candidate requirements cover a compact upright enclosure, four small integrated replaceable wheel modules, reinforced impact corners, protected sensor apertures, separated internal storage and battery/power compartments, rain/dust exposure, vibration, payload restraint and safe-stop behaviour. Candidate enclosure ratings are zone-specific and remain TBD pending design/testing. NOMAD is not designed or represented as passenger cabin baggage; no airline or carry-on compliance is claimed. All requirements remain proposed; no payload, ingress, impact or fire qualification is claimed.
 
 
 ## Vibration Detection & Console Classification
@@ -259,7 +203,7 @@ The console must separate **Hardware** (sensor presence/type/location/connection
 
 **Status: Proposed / Not implemented / Not tested.** No physical NOMAD console, selected display hardware or live console integration is established.
 
-The NOMAD console is intended for its distinct compact mobile-assistant/compact vertical assistant role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
+The NOMAD console is intended for its distinct compact upright vertical mobile-assistant role: local assistant status, movement and navigation state, battery, storage/compartment state where instrumented, local alerts, diagnostics and a proposed Return-to-Owner status when that feature is implemented. It must remain distinct from the indoor AI HOME interface.
 
 - Essential local use must not require a phone application, remote control, cloud account or internet.
 - Return-to-Owner is not a verified capability; console labels must show NOT IMPLEMENTED until built and tested. Provide manual recovery and a safe stop.
@@ -284,45 +228,3 @@ When inputs are missing, stale, conflicting or unreliable, show the reason and a
 **Proposed requirements — not implemented, camera hardware not selected, not field-validated.** A restart returns to a safe software state and repeats self-checks; it never automatically resumes motion or erases fault history. Detect stalls, impact/fall, abnormal power, sensor faults or software failures; stop safely, log the event, run bounded diagnostics and resume only after the fault is cleared. Suspected electrical short, overheating or physical damage requires hardware isolation and human inspection; do not repeatedly power-cycle. Camera inputs are local-first and are not the sole safety sensor.
 
 An optional forward/environment camera may support local navigation assistance and post-event inspection. After tip-over or a jam, stop drive, assess posture and available route; do not self-right unless engineered and tested. Return-to-Owner is not assumed available.
-
-## PUI89 Product Excellence Standard
-
-**Easy to Engineer. Easy to Use. Loved by Customers.**
-
-AI NOMAD combines discreet premium-compact vertical assistant styling with user-directed mobile assistance. It should be easy to understand, comfortable to accompany and straightforward to service.
-- **Engineerability:** documented four-wheel chassis, handle, enclosure, power and sensor interfaces; replaceable wheel/handle modules; clear diagnostics, drawings, BOM and service procedures.
-- **Ease of use:** intuitive setup and user-directed operation, natural manual handling, clear status, simple charging and accessible physical stop/power controls.
-- **Premium experience:** refined compact vertical assistant appearance, Deep Navy with restrained Electric Cyan details, quiet and smooth movement, stable handling and a non-threatening public presence. Never hide safety-critical indicators.
-- **Performance:** measure stability, noise, turning, stopping distance, obstacle response, handle ergonomics, runtime and surface limits. Smooth and quiet movement are design goals until demonstrated by tests.
-- **Safety and reliability:** define supervised operating envelope, safe-stop, loss-of-control/link response, pinch-point and tip-over assessment, battery protection, fault diagnostics and human recovery.
-- **Commercial objective:** validate travel/hospitality use cases, user handling expectations, willingness to pay, serviceability, warranty exposure and positive unit economics. Profitability and best-seller potential are goals, not established results.
-
-**Customer experience goal:** NOMAD should feel like a premium, discreet mobility companion—not a complicated robot or intimidating bodyguard. The user remains in control, with predictable movement and clear feedback.
-
-**Evidence boundary:** the four-wheel compact vertical assistant design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
-
-**Mass-production gate:** require design/prototype verification, mobility and safety validation, battery/durability testing, manufacturing quality readiness, applicable transport/regulatory review and accepted pilot production.
-
-## Reinforcement Learning & Research Links
-
-**Status: proposed simulation research direction only.** RL may be investigated for four-wheel mobile navigation, route selection, terrain-aware speed recommendations, ramp/threshold negotiation and safe-stop recovery. NOMAD remains a compact four-wheel mobile assistant; quadruped or legged policies are not applicable to its physical architecture.
-
-- [Hugging Face — Simaihub mobile robot navigation sample](https://huggingface.co/datasets/Simaihub/Simaihub_Mobile_Robot_Navigation_Training_Dataset_sample) — transfer candidate only; exact licence, source provenance, origin and commercial-use rights remain **HOLD**.
-- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
-- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
-- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
-
-**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
-
-## Canonical Q1 Research Topics & Academic Collaboration
-
-The two candidate studies for AI NOMAD are maintained in the central PUI89-Research register. NOMAD remains a compact vertical four-wheel mobile assistant, not a legged robot. These are proposed topics, not confirmed novelty or completed experiments.
-
-1. **N01 — Learning Adaptive Wheel–Terrain Interaction for a Compact Four-Wheel Mobile Assistant**
-2. **N02 — Uncertainty-Aware Traversability and Mobility-Failure Prediction for Four-Wheel Outdoor Robots**
-
-- [Canonical 12-topic Q1 portfolio and lecturer collaboration framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
-- [AI NOMAD end-to-end research plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/end-to-end/04-ai-nomad.md)
-- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
-
-Topic IDs and titles above follow the central register. Lecturer participation and authorship remain unconfirmed until explicitly agreed.
