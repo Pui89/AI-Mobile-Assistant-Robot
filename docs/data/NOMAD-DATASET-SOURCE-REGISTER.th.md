@@ -145,10 +145,46 @@ Coverage ของ RTK Ground Truth ระหว่างเคลื่อน�
 
 ## 11. แหล่งข้อมูล AMR โลกจริงทางเลือก — SEW Multimodal AMR
 
-[Repository เอกสาร SEW-Eurodrive](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) อธิบาย Dataset จาก EFEU Campus/Urban Logistics AMR มี RGB, Thermal, ToF, 2D Laser Scanners, Radar, Ultrasonic และ 2D/3D Labels README ระบุ Dataset Licence เป็น **CC BY-SA 4.0** (เอกสาร CC BY 4.0; Demo Scripts MIT) ส่วน [Voxel51 Hugging Face Test-set Conversion](https://huggingface.co/datasets/Voxel51/SEW-Multimodal-AMR) มีขนาดประมาณ 3.97 GB และระบุ CC BY-SA 4.0 เช่นกัน Repository ต้นทางแจ้งว่า Dataset กำลังพักการดาวน์โหลดระหว่างอัปโหลดเวอร์ชันใหม่
+[Repository เอกสาร SEW-Eurodrive](https://github.com/SEW-Eurodrive-Open-Source/Multimodal_AMR_dataset) อธิบาย Dataset จาก EFEU Campus/Urban Logistics AMR มี RGB, Thermal, ToF, 2D Laser Scanners, Radar, Ultrasonic และ 2D/3D Labels README ระบุ Dataset Licence เป็น **CC BY-SA 4.0** (เอกสาร CC BY 4.0; Demo Scripts MIT) Publisher ปัจจุบันเปิด Release Version 1.3 (2026) พร้อม Preview และ Main Archive โดยขนาดไฟล์และขอบเขตล่าสุดบันทึกไว้ในหัวข้อ 14 ข้อมูล Conversion เก่าและสถานะ Availability เดิมถูกแทนที่แล้ว
 
 Sensor Brand ที่เอกสารระบุ ได้แก่ SICK, ESPROS, Baumer, FLIR, Texas Instruments และ Intel PC ไม่พบ Supplier จากจีนในรายชื่อที่ตรวจ แต่รุ่น Supplier ของ Ultrasonic ทั้ง 4 ตัว และประเทศผลิต/แหล่งกำเนิดของ Supplier ทุกชิ้นยังไม่ได้รับการยืนยัน Dataset นี้เหมาะกับ Multimodal Object Detection/Safety ที่มี Label ไม่ใช่ Continuous Navigation Trajectory ของ NOMAD
 
-**ผล: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW** CC BY-SA 4.0 อาจสร้างภาระ ShareAlike ที่ไม่สอดคล้องกับการจัดจำหน่าย Product/Data แบบ Proprietary ต้องให้ผู้เชี่ยวชาญตรวจความเข้ากันได้ของ License และเงื่อนไขจาก Rights Holder ก่อนพิจารณา Commercial ML Use ห้ามดาวน์โหลด Conversion 3.97 GB หรือขอรับข้อมูลต้นทางโดยไม่มีการอนุมัติแยกอย่างชัดเจน
+**ผล: ON HOLD — SHAREALIKE / AVAILABILITY / ORIGIN REVIEW** CC BY-SA 4.0 อาจสร้างภาระ ShareAlike ที่ไม่สอดคล้องกับการจัดจำหน่าย Product/Data แบบ Proprietary ต้องให้ผู้เชี่ยวชาญตรวจความเข้ากันได้ของ License และเงื่อนไขจาก Rights Holder ก่อนพิจารณา Commercial ML Use ห้ามดาวน์โหลด Preview 20 GB หรือ Main Archive 78 GB โดยไม่มีการอนุมัติแยกอย่างชัดเจน
 
 การตรวจครั้งนี้ไม่มีการดาวน์โหลด Dataset ดิบ ภาพ วิดีโอ ROS Bag หรือ Archive ไม่มีการ Extract Sample, Label หรือ Training ไม่มีการใช้บริการเสียเงิน Account หรือ Compute
+
+## 12. Simulation Baseline ที่ควรตรวจเป็นลำดับแรก — MVSim-LIO v2.1
+
+หน้าอย่างเป็นทางการ: https://w3.ual.es/~jlblanco/datasets/mvsim-lio-benchmark/
+
+Publisher ระบุ 15 Simulation Worlds และ 30 Trajectories (20.1 กม. / 148 นาที) ครอบคลุม Virtual Carriers 5 แบบ รวม Ground Robot ข้อมูลประกอบด้วย Ray-traced LiDAR พร้อม Per-point Timestamp และ Semantic Label, IMU 200 Hz, Wheel Odometry และ Ground Truth ของ Trajectory/Map ที่สร้างจาก Simulator โดยตรง ฉากประกอบด้วย Campus, ถนน, Tunnel, Forest, Orchard, Greenhouse, Warehouse, Office, บันได, Ramp และ Apartment
+
+Generated Data ใช้ CC BY 4.0 และ Publisher ระบุชัดว่าอนุญาต Commercial Use และ Model Training เมื่อให้ Attribution ส่วน Generator/Code/Worlds/Trajectories/Sensor Definitions ใช้ BSD 3-Clause ให้ Pin Hugging Face Release v2.1 ชุดย่อยทุก Sequence ที่แนะนำมีขนาด 26 GB; Full Corpus มี 272 GB Rawlogs และ 101 GB Plain Text
+
+**ผล: CANDIDATE — PRIORITY SIMULATION BASELINE** เป็นแหล่งข้อมูลที่มีหลักฐานสิทธิ์ชัดเจนที่สุดสำหรับพัฒนา Pipeline จำลอง LiDAR/IMU/Odometry, Uncertainty, Localization และ Sim-to-Real Evaluation ของ NOMAD แต่เป็น Simulation เท่านั้น ห้ามนับเป็นภาพ/วิดีโอโลกจริงหรือหลักฐานทดสอบผลิตภัณฑ์จริง ยังไม่มีการดาวน์โหลดข้อมูลหรือรัน Compute
+
+## 13. Dataset อื่นจาก UAL — ข้อยกเว้นและ Candidate ที่จำกัดขอบเขตงาน
+
+- **GREENBOT Greenhouse Dataset — EXCLUDED:** Official UAL Index ระบุ CC BY-NC-SA 3.0 ขัดกับ Commercial-use-only Policy ของ PUI89 ห้ามใช้ Training, Evaluation หรือ Product Work
+- **Málaga Urban Dataset — ON HOLD / จำกัดขอบเขตงาน:** Publisher ระบุ CC BY 4.0 เป็นข้อมูลจราจรจริง มี Stereo, LiDAR 5 ตัว, GPS และ IMU (36.8 กม.) เป็นข้อมูลจากรถที่ติดตั้งเครื่องมือ ไม่ใช่ข้อมูล Mobile Base ของ NOMAD โดยตรง พิจารณาได้เฉพาะ External Road-scene/SLAM Robustness Reference หลังตรวจไฟล์จริง Privacy, Third-party Rights และ Sensor Origin
+- **Málaga 2009 Dataset — ON HOLD / จำกัดขอบเขตงาน:** UAL Index ระบุ CC BY 4.0 และมี Outdoor Sequences 6 ชุด พร้อม RTK Ground Truth, Laser, Camera และ IMU แต่ Platform/Sensor Origin, สิทธิ์ไฟล์จริง และ Privacy ยังไม่ยืนยัน ไม่ใช่ Dataset สำหรับ Navigation ของ NOMAD Base โดยตรง
+
+## 14. SEW Multimodal AMR — แก้ไขสถานะ Release ปี 2026
+
+Repository ทางการปัจจุบันบันทึก Version 1.3 (2026): 15,921 Synchronized Key Frames แบ่งประมาณ 10k Train / 2.7k Validation / 3.2k Test มี RGB, Thermal, NIR, Depth/ToF, Radar, Laser และ Ultrasonic ปัจจุบันมีลิงก์ดาวน์โหลด: Preview 20 GB (แตกไฟล์ 39 GB), Main Archive 78 GB (แตกไฟล์ 162 GB) และ Preceding-frame Archive เพิ่มเติม 97 GB (แตกไฟล์ 194 GB) ข้อมูลนี้แก้ไขข้อความเก่าที่ระบุว่า Dataset ยังไม่พร้อมดาวน์โหลดและ Conversion 3.97 GB
+
+Dataset ใช้ CC BY-SA 4.0; เอกสารใช้ CC BY 4.0; Demo Code ใช้ MIT ผู้ผลิต Sensor ที่เอกสารปัจจุบันระบุ ได้แก่ SICK, ESPROS, Baumer, FLIR และ Texas Instruments พร้อม Intel UP Xtreme PC แต่รุ่น/แหล่งกำเนิดของ Ultrasonic ทั้ง 4 ตัวและประเทศผลิตของอุปกรณ์จริงยังไม่ครบถ้วน ต้องตรวจความเข้ากันได้ทางกฎหมายของ CC BY-SA สำหรับ Commercial ML Training, Model Outputs, Dataset Derivatives และการจัดจำหน่าย Product แบบ Proprietary รวมถึง Privacy ของภาพและข้อจำกัดของฉากที่จัดเตรียมไว้
+
+**ผล: ON HOLD — SHAREALIKE / ORIGIN / PRIVACY REVIEW** ยังไม่อนุญาตดาวน์โหลด แม้แต่ Preview ก็มีขนาด 20 GB / 39 GB หลังแตกไฟล์ ยังไม่มีการดาวน์โหลดข้อมูล
+
+## 15. สรุปสถานะ Dataset ปัจจุบัน
+
+| Source | สถานะ | เหตุผล |
+|---|---|---|
+| MVSim-LIO v2.1 | **CANDIDATE — PRIORITY SIMULATION** | CC BY 4.0 ระบุสิทธิ์ Commercial ML ชัดเจน; Simulation เท่านั้น |
+| Husky UAL | **ON HOLD** | มี China-origin Taobotics IMU; แนวทาง Filter ยังไม่อนุมัติ |
+| SEW Multimodal AMR 2026 v1.3 | **ON HOLD** | ต้องตรวจ CC BY-SA, Sensor Origin และ Privacy |
+| GREENBOT | **EXCLUDED** | CC BY-NC-SA 3.0 |
+| Málaga Urban / Málaga 2009 | **ON HOLD — TASK LIMITED** | ข้อมูลรถบนถนน ไม่ใช่ NOMAD Base โดยตรง; รอตรวจ Privacy/Origin |
+
+การตรวจครั้งนี้ไม่มีการดาวน์โหลด Dataset ดิบ ภาพ วิดีโอ ROS Bag Archive หรือ Model ไม่มีการ Extract Sample, Label หรือ Training ไม่มีการใช้บริการเสียเงิน Account หรือ Compute
