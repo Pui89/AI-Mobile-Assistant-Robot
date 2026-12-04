@@ -298,3 +298,14 @@ AI NOMAD combines discreet premium-suitcase styling with user-directed mobile as
 **Evidence boundary:** the four-wheel suitcase design, mass/dimensions and mobility remain design targets; no physical prototype, autonomous following, validated smooth ride, outdoor mobility or certification is claimed.
 
 **Mass-production gate:** require design/prototype verification, mobility and safety validation, battery/durability testing, manufacturing quality readiness, applicable transport/regulatory review and accepted pilot production.
+
+## Reinforcement Learning & Research Links
+
+**Status: proposed simulation research direction only.** RL may be investigated for four-wheel mobile navigation, route selection, terrain-aware speed recommendations, ramp/threshold negotiation and safe-stop recovery. NOMAD remains a compact four-wheel mobile assistant; quadruped or legged policies are not applicable to its physical architecture.
+
+- [Hugging Face — Simaihub mobile robot navigation sample](https://huggingface.co/datasets/Simaihub/Simaihub_Mobile_Robot_Navigation_Training_Dataset_sample) — transfer candidate only; exact licence, source provenance, origin and commercial-use rights remain **HOLD**.
+- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
+
+**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
