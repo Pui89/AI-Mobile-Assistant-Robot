@@ -4,6 +4,10 @@
 
 ![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
 
+![Proposed NOMAD dimensional envelope: height 35–40 cm, width 30–33 cm, depth 35–40 cm; not to scale](docs/images/nomad-dimension-envelope.svg)
+
+[Compact layout & mass budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md)
+
 
 
 **A compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
@@ -45,10 +49,13 @@ These are proposed product directions, not verified or implemented capabilities.
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Total mass | Preliminary complete mass target 7 kg; 10 kg maximum design ceiling | Target only; not measured |
-| Dimensions, payload and wheel layout | To be defined through product and user research | Not established |
+| Overall height | 35–40 cm, handle stowed; integrated wheels included | Proposed target; not measured |
+| Overall width | 30–33 cm, including wheel modules | Proposed target; not measured |
+| Overall depth | 35–40 cm, including wheel modules | Proposed target; not measured |
+| Complete robot mass | 7 kg target; 10 kg maximum including battery and all installed hardware | Proposed target; not measured |
+| Payload, wheel geometry and centre of mass | TBD after mission, packaging and safety analysis | Not established |
 
-The 7 kg target and 10 kg maximum are preliminary design targets, not measured prototype results. Confirm the complete mass budget, including battery and all installed hardware, through engineering analysis and weighing. Dimensions, stability, handling, terrain limits and mobility performance remain to be engineered and validated.
+The 35–40 cm height, 30–33 cm width and 35–40 cm depth are preliminary external-envelope targets, not measured prototype dimensions. The 7 kg target and 10 kg maximum apply to the complete robot, including battery, handle, wiring and installed hardware. Payload remains TBD. Confirm the envelope, complete mass budget, centre of mass, stability, handling, terrain limits and mobility performance through engineering analysis and controlled validation. See [NOMAD Compact Layout & Mass Budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
 
 ## Safety, privacy and evidence
 
