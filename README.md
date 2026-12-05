@@ -335,14 +335,17 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
 
-## 2027–2028 engineering upgrade direction
+## 2027–2028 Unified System Upgrade
 
-AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Its engineering priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
+### Shared PUI89 engineering systems
+Use the common 12-system architecture: multimodal perception; evidence-grounded world model; calibrated uncertainty and abstention; predictive intelligence; adaptive planning; independent safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation. These are reusable common capabilities, not additional products. Integration remains PROPOSED/SPECIFIED until supported by implementation evidence.
 
-The previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor-to-outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
+### AI NOMAD-specific engineering priorities
+Preserve the compact upright/vertical body, four small integrated wheels, and Deep Navy + Electric Cyan design direction. Keep the proposed 8–9 kg target subject to CAD, verified BOM and physical measurement; do not imply it has been achieved. Develop wheel–terrain interaction learning, slip/traction estimation, ramp and threshold negotiation, predictive obstacle avoidance, payload-aware stability, local mapping, human-following with safe distance, battery-aware mission planning, low-noise operation and serviceable modular construction. NOMAD is not a quadruped, bodyguard or bulky conventional luggage product.
 
-## 2027–2028 engineering upgrade direction
+### Research topics
+- **Topic 7:** Learning Adaptive Wheel–Terrain Interaction.
+- **Topic 8:** Predictive Mobility and Payload-Aware World Models.
 
-AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel-slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
-
-Previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor/outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
+### Evaluation gates
+Measure slip estimation error, traction classification, ramp/threshold success, clearance and collision rate, localization/mapping quality, stability under defined payload distributions, energy per distance, noise and recovery from wheel/sensor faults. Test indoor/outdoor transitions in simulation before controlled physical trials. Dimensions, mass, payload, range and weather resistance remain proposed until measured. No mobility or autonomy performance is claimed as validated.
