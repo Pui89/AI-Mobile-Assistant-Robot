@@ -13,7 +13,7 @@ Premium upright suitcase-style AI companion and personal-safety assistant with a
 
 ## 2. Product envelope and dimensions
 
-Proposed external envelope: height 45–50 cm, width 32–35 cm and depth 23–27 cm, wheels included and handle stowed. Proposed empty robot mass 13 kg; recommended belongings load 3–4 kg; maximum belongings payload 5 kg; maximum operating mass 18 kg. All are proposed, unmeasured targets. Usable storage volume, wheelbase, wheel size, centre of gravity and rolling resistance remain TBD. These are targets only, not measured prototype data.
+Proposed external envelope: height 45–50 cm, width 32–35 cm and depth 23–27 cm, wheels included and handle stowed. Proposed empty robot mass: 6 kg primary engineering target, 5 kg stretch target, with a preferred practical range of 6–7 kg. Recommended belongings load 3–4 kg (provisional); maximum belongings payload 5 kg (proposed); maximum operating mass 11 kg at the 6 kg primary empty target. All are proposed, unmeasured targets. Usable storage volume, wheelbase, wheel size, centre of gravity and rolling resistance remain TBD. These are targets only, not measured prototype data.
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 
@@ -126,10 +126,10 @@ This brief must be used together with the [PUI89 Global Manufacturing Handoff Sy
 
 ## Belongings payload, mass and load safety — proposed
 
-- Empty complete robot target: **13 kg**, including battery, four powered wheels, shell, compute, cameras, wiring and installed hardware.
+- Empty complete robot target: **6 kg primary engineering target** (5 kg stretch target; preferred practical range 6–7 kg), including battery, four powered wheels, shell, compute, cameras, wiring and installed hardware. These are aggressive proposed targets, not measured assembly weights.
 - Everyday belongings guidance: **3–4 kg**.
 - Maximum belongings payload target: **5 kg**.
-- Maximum operating mass target: **18 kg** (13 kg empty + 5 kg payload).
+- Maximum operating mass target: **11 kg** at the 6 kg primary empty target plus 5 kg proposed payload; derived and not tested.
 - External envelope target: **45–50 cm H × 32–35 cm W × 23–27 cm D**.
 - Provide an owner-controlled lock, positive latch, retained organizer, secure pockets, load restraint and separation between the belongings compartment and battery/power electronics.
 - Keep dense contents low and near the chassis centre; define a permitted centre-of-gravity envelope and reject unsafe load distributions.
