@@ -9,7 +9,7 @@
 
 Compact upright / vertical four-wheel mobile assistant with four small integrated wheels and a compact user-handling interface. It is not a suitcase, bulky luggage/carry-on product, horizontal rover or quadruped.
 
-**Current evidence status:** Concept and early software foundations; no completed physical product, integrated sensor suite, validated rolling performance, weather protection or airline acceptance is established.
+**Current evidence status:** Concept and early software foundations; no completed physical product, integrated sensor suite, validated rolling performance or weather protection is established; no airline/carry-on compliance is claimed.
 
 ## 2. Product envelope and dimensions
 
