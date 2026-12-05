@@ -13,7 +13,6 @@
 | Empty robot mass — primary | **6.0 kg** | Complete robot including battery, four powered wheels, compute, cameras, wiring, shell and installed hardware |
 | Empty robot mass — stretch | **5.0 kg** | Ambitious lower-bound design objective; feasibility not established |
 | Preferred practical design range | **6–7 kg** | Target range for engineering trade-off studies |
-| Previous 13 kg concept | **SUPERSEDED** | Retained only as historical preliminary estimate; not the current target |
 | Recommended belongings load | **3–4 kg** | Provisional everyday guidance; must be rechecked against stability and mobility |
 | Maximum belongings payload | **5 kg** | Proposed limit retained from prior concept; not tested |
 | Maximum operating mass at primary target | **11 kg** | 6 kg empty + 5 kg belongings; derived, not tested |
@@ -109,7 +108,6 @@ Test first in a controlled, unoccupied area with secured test masses and an inde
 - 6 kg primary empty mass target: **PROPOSED / NOT WEIGHED**.
 - 5 kg empty-mass stretch target: **PROPOSED / FEASIBILITY NOT ESTABLISHED**.
 - 6–7 kg preferred practical range: **PROPOSED / NOT WEIGHED**.
-- 5 kg subsystem allocation: **SUPERSEDED**; do not treat as the current target.
 - Belongings payload: **PROPOSED / NOT TESTED**.
 - 11 kg maximum operating mass at 6 kg empty + 5 kg payload: **DERIVED TARGET / NOT TESTED**.
 - Load sensor, overload warning, lock, following, cameras and AI: **NOT YET VERIFIED** unless separately evidenced.
