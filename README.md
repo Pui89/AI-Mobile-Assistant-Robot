@@ -344,8 +344,9 @@ Use the common 12-system architecture: multimodal perception; evidence-grounded 
 Preserve the compact upright/vertical body, four small integrated wheels, and Deep Navy + Electric Cyan design direction. Keep the proposed 8–9 kg target subject to CAD, verified BOM and physical measurement; do not imply it has been achieved. Develop wheel–terrain interaction learning, slip/traction estimation, ramp and threshold negotiation, predictive obstacle avoidance, payload-aware stability, local mapping, human-following with safe distance, battery-aware mission planning, low-noise operation and serviceable modular construction. NOMAD is not a quadruped, bodyguard or bulky conventional luggage product.
 
 ### Research topics
-- **Topic 7:** Learning Adaptive Wheel–Terrain Interaction.
-- **Topic 8:** Predictive Mobility and Payload-Aware World Models.
+
+- **Paper 1 (recovered title; verify against original sent copy):** Risk-Aware Multimodal Perception for Human-Aware Navigation in Intelligent Outdoor Mobile Assistive Robots.
+- **Paper 2:** **NOT RECOVERED — do not invent.** Source retrieval is required. Candidate research direction only (not an official title): Learning Adaptive Wheel–Terrain Interaction and Predictive Mobility under Payload and Terrain Uncertainty.
 
 ### Evaluation gates
 Measure slip estimation error, traction classification, ramp/threshold success, clearance and collision rate, localization/mapping quality, stability under defined payload distributions, energy per distance, noise and recovery from wheel/sensor faults. Test indoor/outdoor transitions in simulation before controlled physical trials. Dimensions, mass, payload, range and weather resistance remain proposed until measured. No mobility or autonomy performance is claimed as validated.
