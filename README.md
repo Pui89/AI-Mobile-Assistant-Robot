@@ -1,16 +1,16 @@
-# PUI89 AI NOMAD — Compact Vertical Four-Wheel Mobile Assistant
+# PUI89 AI NOMAD — AI Suitcase Companion & Personal-Safety Robot
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+![PUI89 AI NOMAD suitcase-style four-wheel AI companion concept](docs/images/ai-nomad-concept.svg)
 
-![Proposed NOMAD dimensional envelope: height 35–40 cm, width 30–33 cm, depth 35–40 cm; not to scale](docs/images/nomad-dimension-envelope.svg)
+![Proposed NOMAD suitcase envelope: height 45–50 cm, width 32–35 cm, depth 23–27 cm; not to scale](docs/images/nomad-dimension-envelope.svg)
 
 [Compact layout & mass budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md)
 
 
 
-**A compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
+**A premium upright suitcase-style AI companion with four powered wheels, onboard perception and a lockable private belongings compartment.**
 
 [English project page](https://pui89.github.io/nomad.html) · [ภาษาไทย](https://pui89.github.io/nomad-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
@@ -28,7 +28,7 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is a **compact upright, vertically proportioned four-wheel mobile assistant**. Its defining form is a narrow, standing body with exactly four small integrated wheels. It is not a suitcase, bulky luggage item, carry-on product, quadruped or legged robot. The product is distinct from the indoor AI HOME robot. Any manual handling interface must remain compact and user-directed; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is a **suitcase-style upright four-wheel AI companion and personal-safety assistant**. It is designed to walk alongside one designated owner on suitable routes, carry everyday private belongings in a lockable internal compartment, and use onboard cameras and AI for local situational awareness. The four powered wheels sit beneath the suitcase-like body. It is not a weapon or physical-intervention bodyguard: its intended protective role is safe following, obstacle awareness, owner alerts, SOS support and tamper alerts. Following, perception and security functions remain proposed until implemented and validated.
 
 ## Intended role
 
@@ -49,13 +49,23 @@ These are proposed product directions, not verified or implemented capabilities.
 | Handling | Integrated user-handling handle | Design direction |
 | Mobility | Four-wheel mobile base; layout and drive system to be engineered | Design direction |
 | Intelligence | Discreet embedded sensing and user interaction | Concept |
-| Overall height | 35–40 cm, handle stowed; integrated wheels included | Proposed target; not measured |
-| Overall width | 30–33 cm, including wheel modules | Proposed target; not measured |
-| Overall depth | 35–40 cm, including wheel modules | Proposed target; not measured |
-| Complete robot mass | 7 kg target; 10 kg maximum including battery and all installed hardware | Proposed target; not measured |
-| Payload, wheel geometry and centre of mass | TBD after mission, packaging and safety analysis | Not established |
+| Overall height | 45–50 cm, including wheels; handle stowed | Proposed target; not measured |
+| Overall width | 32–35 cm, including wheel modules | Proposed target; not measured |
+| Overall depth | 23–27 cm, including wheel modules | Proposed target; not measured |
+| Empty robot mass | 13 kg, including battery, four powered wheels, AI, cameras and installed hardware | Proposed target; not measured |
+| Recommended belongings load | 3–4 kg for everyday use | Proposed guidance; not tested |
+| Maximum belongings payload | 5 kg | Proposed rated-load target; not tested |
+| Maximum operating mass | 18 kg (13 kg empty + 5 kg payload) | Derived design target; not tested |
 
-The 35–40 cm height, 30–33 cm width and 35–40 cm depth are preliminary external-envelope targets, not measured prototype dimensions. The 7 kg target and 10 kg maximum apply to the complete robot, including battery, handle, wiring and installed hardware. Payload remains TBD. Confirm the envelope, complete mass budget, centre of mass, stability, handling, terrain limits and mobility performance through engineering analysis and controlled validation. See [NOMAD Compact Layout & Mass Budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+The 45–50 cm height, 32–35 cm width and 23–27 cm depth are preliminary external-envelope targets, not measured prototype dimensions. The 13 kg empty-mass target includes the complete robot; the 5 kg payload is additional, giving an 18 kg maximum operating-mass target. Plan for 3–4 kg of everyday belongings rather than routinely loading to the limit. The storage compartment must secure items and keep belongings separated from the battery and power electronics. Confirm usable internal volume, load distribution, centre of mass, retention, stability, braking and mobility through engineering analysis and controlled validation. See [NOMAD Compact Layout & Mass Budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+
+## Belongings compartment and load guidance
+
+The proposed compartment is for ordinary personal belongings, not hazardous, illegal, leaking, sharp or otherwise unsafe items. Proposed payload limit: **5 kg maximum**, with **3–4 kg recommended for everyday use**. Example planning allowance (illustrative only): small laptop/tablet 1.5 kg, clothing 1.0 kg, water bottle 1.0 kg, wallet/phone/keys 0.5 kg and small accessories 0.5 kg = 4.5 kg. Actual item weights vary; users must weigh the packed load. A load sensor and overload warning are proposed, not implemented. The final compartment needs a positive latch, retained internal organizer, owner-controlled lock, load restraint and a clearly marked payload limit. Do not assume the full external enclosure volume is usable storage volume.
+
+## Follow-me and personal-safety role
+
+Proposed operating targets for engineering study: normal walking speed 0.5–1.2 m/s, capped maximum 1.5 m/s, owner-follow distance 0.8–1.5 m, and 3–5 hours of runtime. These targets are unmeasured and depend on route, load, battery, wheel drive, surface and stop frequency. Restrict operation to suitable indoor and accessible outdoor paths; stairs, large curbs, unsafe road crossings and surfaces outside the validated envelope require the robot to stop and request manual handling. The protective role is non-confrontational: follow safely, observe surroundings, warn the owner, provide local SOS support and detect tampering where validated. No physical confrontation, threat classification or guaranteed crime prevention is claimed.
 
 ## Safety, privacy and evidence
 
@@ -78,11 +88,11 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 ## Latest engineering progress — 22 November 2026
 
-**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact upright vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
+**Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product direction is a suitcase-style upright four-wheel AI companion with a lockable belongings compartment; this status does not imply a built or integrated robot.
 
 **Recent verified repository progress:**
-- The compact upright vertical body and four small integrated wheels are the canonical product direction. It is not a suitcase, bulky luggage item or carry-on product; a four-legged form is also incorrect.
-- The intended form is a compact upright vertical four-wheel assistant with four small integrated wheels. The 7 kg target and 10 kg maximum remain design targets, not measured prototype values.
+- The suitcase-style upright body, lockable private storage, onboard AI/cameras and four powered wheels are the current proposed product direction. A four-legged form is incorrect.
+- The proposed envelope is 45–50 × 32–35 × 23–27 cm (H × W × D); empty mass 13 kg, belongings payload 3–5 kg (5 kg maximum), and maximum operating mass 18 kg. All remain proposed targets, not measured prototype values.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
