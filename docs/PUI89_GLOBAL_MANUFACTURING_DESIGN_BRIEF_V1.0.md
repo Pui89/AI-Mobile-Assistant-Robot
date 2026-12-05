@@ -7,13 +7,13 @@
 
 ## 1. Product identity and scope
 
-Compact upright / vertical four-wheel mobile assistant with four small integrated wheels and a compact user-handling interface. It is not a suitcase, bulky luggage/carry-on product, horizontal rover or quadruped.
+Premium upright suitcase-style AI companion and personal-safety assistant with a lockable belongings compartment, onboard cameras/AI and four powered wheels underneath. It is not a quadruped or physical-intervention device.
 
 **Current evidence status:** Concept and early software foundations; no completed physical product, integrated sensor suite, validated rolling performance or weather protection is established; no airline/carry-on compliance is claimed.
 
 ## 2. Product envelope and dimensions
 
-Proposed external envelope: overall height 35–40 cm, width 30–33 cm and depth 35–40 cm, including integrated wheel modules; handle stowed for the height datum. Proposed complete mass target 7 kg, with a 10 kg maximum design ceiling including battery, handle, wiring and all installed hardware. Payload, wheelbase, wheel size, centre of gravity and rolling resistance remain TBD. These are targets only, not measured prototype data.
+Proposed external envelope: height 45–50 cm, width 32–35 cm and depth 23–27 cm, wheels included and handle stowed. Proposed empty robot mass 13 kg; recommended belongings load 3–4 kg; maximum belongings payload 5 kg; maximum operating mass 18 kg. All are proposed, unmeasured targets. Usable storage volume, wheelbase, wheel size, centre of gravity and rolling resistance remain TBD. These are targets only, not measured prototype data.
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 
@@ -25,7 +25,7 @@ For every final material, the controlled manufacturing package must specify the 
 
 ## 4. Component architecture — no parts selected
 
-Suitcase shell/frame; telescopic handle and locking mechanism; four spinner casters; wheel bearings; optional powered wheel/drive module only if approved by the product architecture; compute and sensors; battery+BMS; charging interface; physical power/stop controls; display/audio/haptic indicators if justified; cable harness and service panels. Propulsion architecture and all electronics remain TBD.
+Suitcase-style shell/frame; owner-controlled lock and positive compartment latch; four powered wheel modules; wheel bearings; onboard AI compute and cameras; battery+BMS; charging interface; physical power/stop controls; local status display/audio/haptic indicators if justified; cable harness and service panels. Exact propulsion architecture and all electronics remain TBD.
 
 For each selected component, the BOM must include: PUI89 part number; description; function; quantity; approved manufacturer and exact model; revision; critical ratings; interface/connector; operating and storage limits; country of manufacture; origin evidence; licence/provenance where relevant; approved alternatives; lifecycle status; inspection criteria; and verification record. Do not substitute a component based on name or appearance alone.
 
@@ -37,7 +37,7 @@ Use representative anthropometric datasets for intended markets and validate wit
 
 ### 5.1 Discreet public-space form and behaviour
 
-- The canonical exterior is a compact upright / vertical mobile-assistant body—not a suitcase, bulky luggage/carry-on product, horizontal rover, quadruped or humanoid bodyguard form.
+- The canonical exterior is a premium upright suitcase-style companion with a lockable private storage compartment, four powered wheels and discreet onboard perception—not a quadruped, weapon or physical-confrontation bodyguard.
 - Use exactly four small integrated wheels. Wheel geometry, drive architecture and the compact user-handling interface remain subject to engineering review.
 - Deep Navy is the primary exterior direction, with restrained Electric Cyan accents. Avoid excessive glow, conspicuous light bars, exposed mechanical limbs, face-like displays or aggressive security styling.
 - Use recessed, function-led sensor apertures within the compact upright enclosure; avoid paired eye-like lights or a face-like front panel. Preserve required fields of view, serviceability, owner awareness and safety visibility.
@@ -122,3 +122,19 @@ Use four distinct labels: **Proposed**, **Specified**, **Tested**, and **Verifie
 ## Mandatory manufacturing handoff control
 
 This brief must be used together with the [PUI89 Global Manufacturing Handoff System v1.0](PUI89_GLOBAL_MANUFACTURING_HANDOFF_SYSTEM_V1.0.md). That system defines the mandatory part/BOM fields, material and process definitions, interface controls, work instructions, inspection and acceptance records, stop-work/TQ/NCR rules, substitution approval, traceability, factory qualification and release authority. If a required value or acceptance criterion is missing, mark it **TBD / NOT RELEASED**; do not guess or procure/build against an assumption.
+
+
+## Belongings payload, mass and load safety — proposed
+
+- Empty complete robot target: **13 kg**, including battery, four powered wheels, shell, compute, cameras, wiring and installed hardware.
+- Everyday belongings guidance: **3–4 kg**.
+- Maximum belongings payload target: **5 kg**.
+- Maximum operating mass target: **18 kg** (13 kg empty + 5 kg payload).
+- External envelope target: **45–50 cm H × 32–35 cm W × 23–27 cm D**.
+- Provide an owner-controlled lock, positive latch, retained organizer, secure pockets, load restraint and separation between the belongings compartment and battery/power electronics.
+- Keep dense contents low and near the chassis centre; define a permitted centre-of-gravity envelope and reject unsafe load distributions.
+- A load sensor and overload warning are proposed only. Calibrate against traceable test masses; if overload is detected or load sensing is unavailable, inhibit autonomous following pending owner inspection.
+- No hazardous, illegal, leaking, flammable, pressurised or unrestrained sharp items. Venue and transport rules remain applicable; no airline carry-on compliance is claimed.
+- Verify empty mass, 0–5 kg payload, uneven/shifted loads, static/dynamic stability, braking, turning, power loss, wheel traction, battery endurance and compartment retention before publishing capability claims.
+
+All values are proposed design targets, not a measured BOM, prototype result or validated payload rating. The detailed acceptance sequence is in [NOMAD Compact Layout & Mass Budget](NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
