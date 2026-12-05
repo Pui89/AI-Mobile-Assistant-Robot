@@ -52,12 +52,12 @@ These are proposed product directions, not verified or implemented capabilities.
 | Overall height | 45–50 cm, including wheels; handle stowed | Proposed target; not measured |
 | Overall width | 32–35 cm, including wheel modules | Proposed target; not measured |
 | Overall depth | 23–27 cm, including wheel modules | Proposed target; not measured |
-| Empty robot mass | 13 kg, including battery, four powered wheels, AI, cameras and installed hardware | Proposed target; not measured |
+| Empty robot mass | **6 kg primary target**; **5 kg stretch target**; preferred practical range 6–7 kg | Proposed target; not measured or weighed |
 | Recommended belongings load | 3–4 kg for everyday use | Proposed guidance; not tested |
 | Maximum belongings payload | 5 kg | Proposed rated-load target; not tested |
-| Maximum operating mass | 18 kg (13 kg empty + 5 kg payload) | Derived design target; not tested |
+| Maximum operating mass | **11 kg** (6 kg primary empty target + 5 kg proposed payload) | Derived design target; not tested |
 
-The 45–50 cm height, 32–35 cm width and 23–27 cm depth are preliminary external-envelope targets, not measured prototype dimensions. The 13 kg empty-mass target includes the complete robot; the 5 kg payload is additional, giving an 18 kg maximum operating-mass target. Plan for 3–4 kg of everyday belongings rather than routinely loading to the limit. The storage compartment must secure items and keep belongings separated from the battery and power electronics. Confirm usable internal volume, load distribution, centre of mass, retention, stability, braking and mobility through engineering analysis and controlled validation. See [NOMAD Compact Layout & Mass Budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+The 45–50 cm height, 32–35 cm width and 23–27 cm depth are preliminary external-envelope targets, not measured prototype dimensions. The current primary empty-mass engineering target is **6 kg**, with a **5 kg stretch target** and a preferred practical design range of **6–7 kg**. The proposed 5 kg maximum belongings payload is retained pending stability and mobility validation; at the 6 kg primary empty target, the derived maximum operating-mass target is **11 kg**. Plan for 3–4 kg of everyday belongings only if load, stability and braking tests support it. These figures are not measured or validated. The storage compartment must secure items and keep belongings separated from the battery and power electronics. Confirm usable internal volume, load distribution, centre of mass, retention, stability, braking and mobility through engineering analysis and controlled validation. See [NOMAD Compact Layout & Mass Budget](docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
 
 ## Belongings compartment and load guidance
 
@@ -92,7 +92,7 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 
 **Recent verified repository progress:**
 - The suitcase-style upright body, lockable private storage, onboard AI/cameras and four powered wheels are the current proposed product direction. A four-legged form is incorrect.
-- The proposed envelope is 45–50 × 32–35 × 23–27 cm (H × W × D); empty mass 13 kg, belongings payload 3–5 kg (5 kg maximum), and maximum operating mass 18 kg. All remain proposed targets, not measured prototype values.
+- The proposed envelope is 45–50 × 32–35 × 23–27 cm (H × W × D); empty mass 6 kg primary target (5 kg stretch; preferred practical range 6–7 kg), belongings payload up to 5 kg proposed, and derived maximum operating mass 11 kg at the 6 kg primary target. All remain proposed targets, not measured prototype values.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
 
@@ -197,7 +197,7 @@ A compact mobile assistant has limited compute, memory, battery energy and therm
 A reproducible resource-aware inference policy showing when lightweight specialist perception is sufficient, when semantic escalation is useful, and how uncertainty and compute constraints should govern degraded operation.
 
 ### Product and publication boundaries
-AI NOMAD is a suitcase-style four-wheel AI companion with a lockable belongings compartment; its proposed targets are 13 kg empty, 5 kg maximum belongings payload and 18 kg maximum operating mass, all unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
+AI NOMAD is a suitcase-style four-wheel AI companion with a lockable belongings compartment; its current proposed targets are 6 kg empty (5 kg stretch; preferred practical range 6–7 kg), 5 kg maximum belongings payload and 11 kg maximum operating mass at the 6 kg primary target, all unvalidated. It is distinct from indoor AI HOME. Check model/data provenance, licence and non-Chinese origin before use. Do not claim outdoor navigation, payload, runtime or safe operation without measured tests. Q1 publication is a target, not a guarantee.
 
 ## 360° Intelligence
 
