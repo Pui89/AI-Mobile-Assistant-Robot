@@ -7,13 +7,13 @@
 
 ## 1. Product identity and scope
 
-Suitcase-form intelligent mobile assistant with upright luggage-inspired enclosure, telescopic pull handle and four luggage-style spinner casters.
+Compact upright / vertical four-wheel mobile assistant with four small integrated wheels and a compact user-handling interface. It is not a suitcase, bulky luggage/carry-on product, horizontal rover or quadruped.
 
 **Current evidence status:** Concept and early software foundations; no completed physical product, integrated sensor suite, validated rolling performance, weather protection or airline acceptance is established.
 
 ## 2. Product envelope and dimensions
 
-Existing preliminary total-mass target 8–10 kg, with 10 kg maximum design ceiling. External dimensions, wheelbase, wheel size, handle height/range, payload, centre of gravity and rolling resistance remain TBD. No cabin-baggage compliance claim.
+Proposed external envelope: overall height 35–40 cm, width 30–33 cm and depth 35–40 cm, including integrated wheel modules; handle stowed for the height datum. Proposed complete mass target 7 kg, with a 10 kg maximum design ceiling including battery, handle, wiring and all installed hardware. Payload, wheelbase, wheel size, centre of gravity and rolling resistance remain TBD. These are targets only, not measured prototype data.
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 
@@ -37,13 +37,13 @@ Use representative anthropometric datasets for intended markets and validate wit
 
 ### 5.1 Discreet public-space form and behaviour
 
-- The canonical exterior is an upright, premium suitcase-style enclosure—not a low rover, dog-inspired body, quadruped or humanoid bodyguard form.
-- Use four integrated luggage-style wheels and a retractable telescopic handle; detailed caster geometry, drive architecture and handle dimensions remain subject to engineering review.
+- The canonical exterior is a compact upright / vertical mobile-assistant body—not a suitcase, bulky luggage/carry-on product, horizontal rover, quadruped or humanoid bodyguard form.
+- Use exactly four small integrated wheels. Wheel geometry, drive architecture and the compact user-handling interface remain subject to engineering review.
 - Deep Navy is the primary exterior direction, with restrained Electric Cyan accents. Avoid excessive glow, conspicuous light bars, exposed mechanical limbs, face-like displays or aggressive security styling.
-- Use recessed, function-led sensor apertures within the luggage-inspired enclosure; avoid paired eye-like lights or a face-like front panel. Preserve required fields of view, serviceability, owner awareness and safety visibility.
+- Use recessed, function-led sensor apertures within the compact upright enclosure; avoid paired eye-like lights or a face-like front panel. Preserve required fields of view, serviceability, owner awareness and safety visibility.
 - Target smooth, quiet, predictable movement and unobtrusive owner accompaniment. These are human-factors objectives requiring acoustic, motion, stability and user studies; they are not current performance claims.
 - An understated public-space appearance must not conceal safety-critical status, bypass venue/security rules or mislead the owner or bystanders where disclosure is required.
-- Evaluate luggage-like handling, wheel noise, turning behaviour, approach distance, stopping behaviour, visual salience and perceived comfort in representative user studies before making usability claims.
+- Evaluate manual handling, wheel noise, turning behaviour, approach distance, stopping behaviour, visual salience and perceived comfort in representative user studies before making usability claims.
 
 ## 6. Extreme-environment design strategy
 
