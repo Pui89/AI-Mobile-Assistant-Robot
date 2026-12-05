@@ -31,7 +31,7 @@ For each selected component, the BOM must include: PUI89 part number; descriptio
 
 ## 5. Global human factors and usability
 
-Must remain easy to lift, pull, roll, store and service. Handle ergonomics for diverse user heights, curb/threshold handling, tip resistance, caster durability, luggage impact, pinch protection and airline-size rules by carrier. Essential handling and stop functions must work without app/cloud.
+Must remain easy to lift, manoeuvre, store and service. Assess the compact user-handling interface, threshold handling, tip resistance, wheel durability, impact protection, pinch protection and safe manual recovery. Essential handling and stop functions must work without an app/cloud.
 
 Use representative anthropometric datasets for intended markets and validate with users of different body sizes, ages, abilities, clothing and protective equipment. Provide clear physical controls, readable alerts, accessible service points and local-language/operator documentation where needed. Do not claim universal fit; document the tested user population and limitations.
 
