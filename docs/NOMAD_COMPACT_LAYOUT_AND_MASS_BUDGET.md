@@ -58,7 +58,7 @@ This is a reverse-design allocation to expose the challenge of a 6 kg complete r
 
 Every line is a mass ceiling, not a selected part weight. The budget must be reconciled against a real component list with exact manufacturer, model, datasheet, origin, commercial-use rights where relevant, and verified mass. Do not reduce battery, braking, structural safety, electrical protection, sensor coverage or wheel control merely to force the total under 6 kg. If the verified BOM exceeds 6 kg, report the variance and revise the design honestly; do not conceal it in an allowance.
 
-The **5 kg stretch target** may require a smaller payload, shorter runtime, lower speed, reduced terrain envelope or a different mechanical configuration. Any such trade-off must be documented and must not undermine safe stopping, stability, privacy or reliable following. Do not claim the 5 kg target until a complete prototype is weighed and passes its required tests.
+The **5 kg empty-mass stretch target** may require a smaller payload, shorter runtime, lower speed, reduced terrain envelope or a different mechanical configuration. Any such trade-off must be documented and must not undermine safe stopping, stability, privacy or reliable following. Do not claim the 5 kg target until a complete prototype is weighed and passes its required tests.
 
 ## 4. Load-management and storage requirements
 
@@ -123,5 +123,5 @@ The verification approach should account for mobile-robot stability with moving/
 
 ---
 **Owner:** PUI89 Founder  
-**Revision:** 3.0 — 5 December 2026  
+**Revision:** 3.1 — 5 December 2026  
 **Release status:** Draft engineering specification; founder review required.
