@@ -334,3 +334,15 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 - [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
+
+## 2027–2028 engineering upgrade direction
+
+AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Its engineering priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
+
+The previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor-to-outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
+
+## 2027–2028 engineering upgrade direction
+
+AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel-slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
+
+Previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor/outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
