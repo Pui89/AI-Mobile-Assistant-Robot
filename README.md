@@ -346,3 +346,17 @@ The previously stated dimensions, mass and payload are proposed targets only unt
 AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel-slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
 
 Previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor/outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 AI NOMAD 4D time-sequenced concept visualization](docs/images/pui89-nomad-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. See the labels in the image: **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE**.
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 AI NOMAD 4D time-sequenced concept visualization](docs/images/pui89-nomad-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
