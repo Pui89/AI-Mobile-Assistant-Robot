@@ -47,7 +47,7 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Canonical compact vertical form
 
-**The body must stand upright in a vertical orientation**, like a compact compact vertical form compact vertical assistant placed upright in an upright vertical orientation reference only. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
+**The body must stand upright in a vertical orientation**, like a compact upright vertical mobile-assistant body with exactly four small integrated wheels. It is not a bulky luggage or luggage design. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
 
 - **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
 - **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
@@ -360,3 +360,17 @@ This 4D visual is a **concept storyboard**: a product/system concept shown acros
 ![PUI89 AI NOMAD 4D time-sequenced concept visualization](docs/images/pui89-nomad-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## Recommended next milestone — freeze the vertical mobile-assistant form
+
+The approved product identity is a **compact upright vertical mobile assistant with exactly four small integrated wheels**, in Deep Navy with restrained Electric Cyan. It is not a bulky suitcase, carry-on or luggage-style product. Keep storage secondary to the mobile-assistant body.
+
+Before expanding AI autonomy:
+- Freeze a dimensioned envelope and packaging layout; identify wheelbase, centre of gravity, sensor placement, battery/electronics separation and service access.
+- Validate stability, obstacle clearance, manual handling/recovery, braking or wheel-stop behaviour, and pinch/entrapment risks in controlled tests.
+- Define the first supervised route and user interaction; do not claim autonomous following or safe operation until measured and reviewed.
+- Maintain local-first privacy, visible system status and an explicit human override. Test camera permissions and no-remote-camera-activation behaviour.
+- Verify all model/tool/data licences and origin before adoption; unclear commercial rights or origin means HOLD.
+
+**Next deliverable:** approved dimensioned concept, mass/centre-of-gravity budget, risk assessment and a repeatable low-speed mobility test plan. All physical targets remain proposed until measured.
