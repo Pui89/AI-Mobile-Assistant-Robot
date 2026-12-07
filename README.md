@@ -8,6 +8,29 @@
 
 **A compact, upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
 
+## Product family & series architecture
+
+**PUI89 AI NOMAD** is the product family. It may grow through multiple design series, allowing the exterior style, materials, finish and user-facing details to evolve without losing the NOMAD product identity or its core role as a compact mobile assistant.
+
+### Series 01 — Suitcase (first / original design)
+
+Series 01 is the original NOMAD design direction: an upright, suitcase-inspired enclosure with a compact vertical silhouette, exactly four small integrated wheels and user-directed handling provisions such as an integrated pull handle where confirmed by the final design. The visual language is premium and understated, using Deep Navy with restrained Electric Cyan details.
+
+“Suitcase-inspired” describes the shape and handling cues only. NOMAD remains a mobile-assistant product—not ordinary luggage, a carry-on product, or a storage-first suitcase. The assistant function, safe and transparent operation, accessible controls, privacy and four-wheel compact mobility take priority over luggage styling.
+
+### Future series
+
+Series 02 and later may explore different exterior styles, materials, finishes or ergonomic treatments. They are **future possibilities only**; no later series, dimensions, mechanical changes or capabilities are approved by this document. Every series must retain the NOMAD product-family identity and pass its own requirements, safety, serviceability, commercial-rights and evidence reviews. Changes to wheel count, mobility architecture, operating envelope or core function require explicit product-level review rather than being treated as cosmetic styling.
+
+| Identity level | Definition | Status |
+|---|---|---|
+| PUI89 AI NOMAD | Product family and shared product purpose | Defined |
+| Series 01 — Suitcase | First/original suitcase-inspired upright design | Design direction specified |
+| Series 02+ | Potential future style families | Not specified / not approved |
+
+All drawings and images remain concept material unless supported by documented prototype and test evidence. This series system does not establish a built product, selected materials, final dimensions, performance, certification or customer validation.
+
+
 [English project page](https://pui89.github.io/nomad.html) · [ภาษาไทย](https://pui89.github.io/nomad-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
 *Concept illustration only. It is not evidence of a built, integrated, tested or validated product.*
