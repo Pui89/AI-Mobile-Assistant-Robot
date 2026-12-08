@@ -402,3 +402,5 @@ Before expanding AI autonomy:
 ## Wave 35 — Multi-model perception & real-media integration
 
 - [AI NOMAD model/perception and real-media plan](docs/PUI89_MODEL_PERCEPTION_AND_REAL_MEDIA_WAVE35.md) — task-mapped candidate stack, real still/video capture requirements, evidence splits and rights/safety gates. Candidate models remain HOLD/DISCOVERY_ONLY; no media or training is claimed.
+
+- [Project real-media intake template](data/REAL_MEDIA_INTAKE_REGISTER_WAVE35_TEMPLATE.csv) — P07/P08 placeholders; no media acquired; rights and provenance gates required.
