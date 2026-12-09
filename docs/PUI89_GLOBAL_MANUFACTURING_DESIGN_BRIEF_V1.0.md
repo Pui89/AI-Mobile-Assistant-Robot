@@ -13,7 +13,10 @@ Suitcase-form intelligent mobile assistant with upright luggage-inspired enclosu
 
 ## 2. Product envelope and dimensions
 
-Existing preliminary total-mass target 8–10 kg, with 10 kg maximum design ceiling. External dimensions, wheelbase, wheel size, handle height/range, payload, centre of gravity and rolling resistance remain TBD. No cabin-baggage compliance claim.
+**Preliminary upright suitcase envelope (body including fixed caster assembly, telescopic handle retracted):** height 600–680 mm × width 380–420 mm × depth 250–300 mm. **Telescopic handle extended height:** study 950–1,100 mm from floor. **Internal volume target:** approximately 45–65 L, subject to battery, compute, camera, storage and structural packaging. **Complete mass target:** 8–9 kg; **maximum design ceiling:** 10 kg. Caster diameter, wheelbase, handle loads, tip stability, impact protection and usable payload remain TBD.
+
+**Sizing rationale:** maintain a visibly upright, tall suitcase form with a low-mounted battery and compute mass, protected four-caster base, replaceable wheels, reinforced handle anchors and separated protected compartments for user storage and electronics. These dimensions do not claim cabin-baggage acceptance; airline and country limits vary and must be checked per market. Outdoor operation is limited to defined paved/managed surfaces unless separately validated.
+
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 
