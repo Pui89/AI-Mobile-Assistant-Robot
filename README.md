@@ -408,3 +408,13 @@ Before expanding AI autonomy:
 ## Wave 37 — First-party real-media capture
 
 - [P07/P08 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P07_08.md)
+
+
+## Preliminary global product dimensions — design targets only
+
+- **Upright suitcase body:** 600–680 H × 380–420 W × 250–300 D mm, including fixed caster assembly and with telescopic handle retracted.
+- **Handle extended height:** 950–1,100 mm from floor as a study range.
+- **Internal volume target:** approximately 45–65 L; **complete mass target:** 8–9 kg, with a 10 kg design ceiling.
+- **Architecture:** four replaceable luggage-style casters; battery and compute mounted low; protected user-storage and electronics compartments.
+
+This is an upright, tall suitcase companion—not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Dimensions, tipping stability, rolling resistance, handle strength and weather protection require testing.
