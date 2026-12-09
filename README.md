@@ -418,3 +418,31 @@ Before expanding AI autonomy:
 - **Architecture:** four replaceable luggage-style casters; battery and compute mounted low; protected user-storage and electronics compartments.
 
 This is an upright, tall suitcase companion—not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Dimensions, tipping stability, rolling resistance, handle strength and weather protection require testing.
+
+## Camera, 360° Perception & Physical Intelligence
+
+### Proposed camera configuration
+- **4 RGB cameras:** front, rear, left and right perimeter views for surrounding awareness and supervised owner tracking.
+- **1 forward-facing depth camera:** estimates distance and 3D structure in the forward path.
+- **1 lower-front ground camera:** studies floor edges, low obstacles and surface transitions.
+- **Total: 6 optical camera modules**, plus a separate top-mounted **360° LiDAR**.
+
+### Additional sensors
+Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders are proposed for complementary close-range and motion awareness. Exact sensor models, quantities, fields of view, placement and interfaces remain subject to engineering selection.
+
+### AI capabilities to evaluate
+1. Supervised owner-aware following and side-by-side accompaniment.
+2. 3D obstacle detection, floor-edge and stair awareness.
+3. Scene understanding and cautious navigation in suitable pedestrian environments.
+4. Lost-owner safe stop, uncertainty reporting and human-assisted recovery.
+5. Event/anomaly alerts for human review; no face identification, threat attribution or enforcement decisions.
+6. Offline-first local perception and status reporting.
+
+### Privacy and safety
+- Physical camera privacy shutters/covers and visible camera-active indicators.
+- No remote camera activation without explicit local authorization.
+- Minimize image retention; recording must be explicit, user-controlled and purpose-limited.
+- AI perception may propose movement, but an independent safety supervisor, bounded speed, safe-stop logic and a physical emergency stop constrain actuation.
+- Stop safely when perception is uncertain, sensors fail, localization is lost or the environment is outside the defined operating envelope.
+
+**Evidence status:** Proposed / Specified concept only. The six cameras, LiDAR and other sensors are not claimed to be purchased, integrated, implemented, tested or validated. The diagram is a conceptual placement reference, not a CAD drawing or field-of-view validation.
