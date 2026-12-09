@@ -387,7 +387,7 @@ This 4D visual is a **concept storyboard**: a product/system concept shown acros
 
 ## Recommended next milestone — freeze the vertical mobile-assistant form
 
-The approved product identity is a **compact upright vertical mobile assistant with exactly four small integrated wheels**, in Deep Navy with restrained Electric Cyan. It is not a bulky suitcase, carry-on or luggage-style product. Keep storage secondary to the mobile-assistant body.
+The approved Series 01 identity is a **premium upright suitcase-inspired AI mobile companion with exactly four small integrated wheels**, in Deep Navy with restrained Electric Cyan, practical storage and an integrated handling method. It should look familiar and socially comfortable in everyday public spaces—not like an experimental robot. The product remains an AI mobile assistant, not ordinary luggage; balance useful cargo capacity with sensors, battery, stability and service access.
 
 Before expanding AI autonomy:
 - Freeze a dimensioned envelope and packaging layout; identify wheelbase, centre of gravity, sensor placement, battery/electronics separation and service access.
@@ -446,3 +446,32 @@ Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders
 - Stop safely when perception is uncertain, sensors fail, localization is lost or the environment is outside the defined operating envelope.
 
 **Evidence status:** Proposed / Specified concept only. The six cameras, LiDAR and other sensors are not claimed to be purchased, integrated, implemented, tested or validated. The diagram is a conceptual placement reference, not a CAD drawing or field-of-view validation.
+
+
+## Series 01 — Premium suitcase form & Walk Together experience
+
+**Design principle: Walk Together. Carry Together.** NOMAD should be a product its owner feels comfortable and proud to take into everyday public spaces—not an experimental-looking robot that requires explanation. Series 01 therefore uses a familiar premium upright suitcase silhouette, Deep Navy finish, restrained Electric Cyan details, softly rounded hard-shell surfaces, an integrated practical handle, four low-profile wheels and genuinely usable storage. No visible robot head, face, arms or legs. Keep camera apertures flush and discreet, while camera-active indicators, physical privacy shutters and the emergency stop remain clear and accessible.
+
+### Proposed six-camera layout
+- **Front RGB:** forward scene and supervised owner-aware perception.
+- **Rear RGB:** rearward scene awareness.
+- **Left and right RGB:** side awareness and complementary coverage.
+- **Forward Depth:** distance and 3D structure ahead.
+- **Lower-front ground camera:** floor edges, low obstacles and surface transitions.
+- **Separate top-mounted 360° LiDAR:** ranging and environmental mapping; it is not a camera.
+
+The six optical modules are a proposed configuration, not proof of seamless 360° visual coverage. Fields of view, overlap, blind spots, glare, low-light performance and sensor placement require engineering analysis and tests. Near-field proximity sensors, physical bumper sensing, IMU and wheel encoders complement the camera/LiDAR suite.
+
+### Walk-together operating modes to develop
+1. **Side-by-Side Mode — primary:** accompany the owner beside them at a bounded, comfortable separation and speed.
+2. **Follow Mode — secondary:** follow behind only when side-by-side travel is unsuitable.
+3. **Crowd / Constrained-Space Mode:** slow down, yield, preserve pedestrian space and stop if no safe path is available.
+4. **Manual Mode:** allow direct human pulling/pushing and handling through the integrated handle.
+5. **Safe-Stop / Recovery:** stop on uncertain owner tracking, localization, perception or sensor health; require deliberate human recovery before resuming.
+
+### Privacy, safety and evidence
+Physical camera shutters/covers, visible camera-active indicators, local authorization before camera activation, data minimization, offline-first essential controls, independent motion-safety supervision and an accessible physical emergency stop are required. AI perception must not be the sole safety authority. Do not claim autonomous public operation, collision prevention, certified safety or validated 360° coverage until supervised testing produces evidence.
+
+**Evidence status:** SPECIFIED design direction only. The appearance, camera count and modes are requirements/proposals; no physical integration, hardware test or field validation is claimed.
+
+**Bilingual design requirements:** [English](docs/PUI89_NOMAD_WALK_TOGETHER_DESIGN_REQUIREMENTS_V1.0.md) · [ภาษาไทย](docs/PUI89_NOMAD_WALK_TOGETHER_DESIGN_REQUIREMENTS_V1.0.th.md)
