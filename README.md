@@ -1,8 +1,22 @@
-# PUI89 AI NOMAD — Compact Vertical Four-Wheel Mobile Assistant
+# PUI89 AI NOMAD — Compact Upright Four-Wheel Mobile Assistant
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+## Current product definition — founder-approved direction
+
+PUI89 AI NOMAD is a **compact, upright, dog-inspired four-wheel mobile assistant with an integrated handle**. It is user-directed, designed for supervised short-range mobility, obstacle awareness and personal assistance. The design is inspired by a dog-like visual language; it is **not a quadruped robot dog and not travel luggage**.
+
+- **Preliminary envelope (H × W × D):** 600–680 × 380–420 × 250–300 mm.
+- **Wheel layout:** exactly four small integrated wheels underneath the upright body.
+- **Human control:** user-directed movement, continuous human supervision, conservative stop behaviour and manual recovery.
+- **Design language:** Deep Navy with restrained Electric Cyan details.
+- **Still TBD:** empty mass, storage volume, payload, exact camera/sensor counts, runtime, speed, terrain limits and ingress protection.
+
+All dimensions and capabilities are preliminary targets. No manufactured prototype, measured physical performance, certification or field validation is claimed. The previous suitcase/travel-luggage wording and any unsupported mass or storage-volume targets are superseded by this definition.
+
+
+
+**Current concept artwork:** Updated render pending. The previously stored suitcase-style illustration is not representative of the current founder-approved product definition and is intentionally not displayed here.
 
 
 
@@ -24,7 +38,7 @@
 
 ## Product identity
 
-PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, four small integrated wheels, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is a compact upright dog-inspired four-wheel mobile assistant with an integrated handle, four small integrated wheels, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
 
 ## Understated, transparent design philosophy
 
@@ -47,7 +61,7 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Canonical compact vertical form
 
-**The body must stand upright in a vertical orientation**, like a compact compact vertical form compact vertical assistant placed upright in an upright vertical orientation reference only. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
+**The body must stand upright in a vertical orientation**, with a compact dog-inspired design language and exactly four small integrated wheels. The design is not travel luggage and does not use a quadruped locomotion architecture.
 
 - **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
 - **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
@@ -55,7 +69,7 @@ These are proposed product directions, not verified or implemented capabilities.
 - **Upper handling:** a user-accessible handling provisions, if required by the final engineering design may extend from the top, like compact mobile-assistant design. Keep it integrated and proportionate.
 - **Overall appearance:** compact compact vertical proportions, smooth enclosure, Deep Navy finish and restrained Electric Cyan details. Sensors and safety indicators should be discreetly integrated but remain visible where safety or disclosure requires.
 - **Mobility architecture:** four-wheel base and drive/steering arrangement remain engineering decisions. Do not imply omnidirectional motion, autonomous following or any other untested behaviour.
-- **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, robot dog, humanoid robot, bulky travel trunk or oversized-wheel robot.
+- **Do not redesign as:** a flat/horizontal platform, low box-shaped rover, quadruped robot dog, humanoid robot, travel suitcase or oversized-wheel robot.
 
 The vertical-orientation requirement defines the product silhouette only. Final dimensions, mass, wheel geometry and stability must be established through engineering analysis and testing. The existing concept illustration is a design reference, not a verified prototype.
 
@@ -94,7 +108,7 @@ NOMAD may reuse versioned interfaces and evidence practices from the [PUI89 Shar
 **Maturity:** Implemented — early software foundation. **Evidence status:** PARTIAL. The product remains a compact compact vertical four-wheel mobile-assistant concept; this status does not imply a built or integrated robot.
 
 **Recent verified repository progress:**
-- The vertical compact body is the canonical product direction; references to a dog-inspired or four-legged form are incorrect and superseded.
+- The upright dog-inspired four-wheel assistant is the canonical product direction; this visual inspiration does not mean quadruped legs or autonomous animal-like behaviour.
 - The intended form is a compact compact vertical four-wheel assistant with an integrated pull handle; mass and payload limits remain TBD pending the compact-body mechanical design, centre-of-gravity analysis and verification; previous rover-form mass targets are superseded.
 
 **Not established:** a physical prototype, integrated sensor suite, validated mobility/stability performance, environmental protection, battery endurance or field reliability.
@@ -341,7 +355,7 @@ Handbook status is SPECIFIED. It defines labels and review rules; it does not me
 Use the common 12-system architecture: multimodal perception; evidence-grounded world model; calibrated uncertainty and abstention; predictive intelligence; adaptive planning; independent safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation. These are reusable common capabilities, not additional products. Integration remains PROPOSED/SPECIFIED until supported by implementation evidence.
 
 ### AI NOMAD-specific engineering priorities
-Preserve the compact upright/vertical body, four small integrated wheels, and Deep Navy + Electric Cyan design direction. Keep the proposed 8–9 kg target subject to CAD, verified BOM and physical measurement; do not imply it has been achieved. Develop wheel–terrain interaction learning, slip/traction estimation, ramp and threshold negotiation, predictive obstacle avoidance, payload-aware stability, local mapping, human-following with safe distance, battery-aware mission planning, low-noise operation and serviceable modular construction. NOMAD is not a quadruped, bodyguard or bulky conventional luggage product.
+Preserve the compact upright dog-inspired four-wheel assistant, integrated handle, four small wheels and Deep Navy + Electric Cyan design direction. Empty mass, storage volume, payload and camera/sensor counts remain TBD; do not invent targets or imply measured performance. Develop wheel–terrain interaction learning, slip/traction estimation, ramp and threshold negotiation, predictive obstacle avoidance, payload-aware stability, local mapping, human-following with safe distance, battery-aware mission planning, low-noise operation and serviceable modular construction. NOMAD is not a quadruped, bodyguard or bulky conventional luggage product.
 
 ### Research topics
 
