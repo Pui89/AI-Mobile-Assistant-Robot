@@ -26,7 +26,7 @@ class SideBySideSimulatorTests(unittest.TestCase):
     def test_sb04_obstacle_yields(self):
         result = self.sim.step(Frame(obstacle_intrusion=True))
         self.assertEqual(result.state, State.YIELDING)
-        self.assertEqual(result.linear_speed_mps, 0.10)
+        self.assertEqual(result.linear_speed_mps, 0.0)
 
     def test_sb05_blocked_selected_side_stops_without_switching(self):
         result = self.sim.step(Frame(selected_side_blocked=True))
