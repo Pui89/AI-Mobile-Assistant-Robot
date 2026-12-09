@@ -446,3 +446,18 @@ Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders
 - Stop safely when perception is uncertain, sensors fail, localization is lost or the environment is outside the defined operating envelope.
 
 **Evidence status:** Proposed / Specified concept only. The six cameras, LiDAR and other sensors are not claimed to be purchased, integrated, implemented, tested or validated. The diagram is a conceptual placement reference, not a CAD drawing or field-of-view validation.
+
+
+## Approved Product Experience — Walk Together. Carry Together.
+
+NOMAD's approved identity is a premium upright smart suitcase with practical cargo storage, an integrated handle and four low-profile wheels. It must feel natural and socially comfortable to take into everyday public spaces. This direction supersedes earlier wording that rejected a luggage identity or treated storage as secondary.
+
+**Primary mode: Side-by-Side.** NOMAD is intended to accompany its owner beside them at a conservative walking pace. **Follow Mode** is a secondary, user-authorized option for spaces where side-by-side travel is unsuitable. **Crowd Mode** yields, slows and increases clearance; **Manual Mode** supports ordinary pull/push handling; **Safe Stop** holds position whenever tracking, localization, sensing or path confidence is inadequate. No unexpected autonomous mode switching.
+
+Movement requirements include smooth predictable starts/stops, pedestrian priority, accessible-route clearance, no blocking of doorways/queues/exits, clear mode/status indicators and physical emergency stop. Initial operating domain excludes stairs, escalators, road crossings, public-road travel, steep ramps, deep water and unattended operation. The safety supervisor—not the perception model—must constrain motion. A passive parking restraint/brake is to be evaluated against uncontrolled rolling on power loss.
+
+Verification must measure owner-track continuity, side-gap error, speed matching, turn response, stopping distance, obstacle clearance, emergency-stop response, crowd behaviour, manual pull force, stability at empty/full load, privacy-shutter operation and fault recovery. Numeric acceptance limits must be set after mechanical design and hazard analysis. Simulation is not physical validation.
+
+**Requirements:** [Walk-Together Product Requirements v1.1](docs/PUI89_NOMAD_WALK_TOGETHER_REQUIREMENTS_V1.1.md) | [ภาษาไทย](docs/PUI89_NOMAD_WALK_TOGETHER_REQUIREMENTS_V1.1.th.md)
+
+**Evidence status:** Design direction and requirements specified. Side-by-side mobility, sensors, stability, runtime and public-space safety are NOT YET VERIFIED.
