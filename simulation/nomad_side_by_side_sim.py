@@ -120,7 +120,7 @@ class SideBySideSimulator:
             return Result(State.SAFE_STOP, "CROWD_OUTSIDE_ENVELOPE", 0.0, drive_inhibit=True)
 
         if frame.obstacle_intrusion:
-            return Result(State.YIELDING, "PEDESTRIAN_OR_OBSTACLE_INTRUSION", c.yield_speed_mps)
+            return Result(State.YIELDING, "PEDESTRIAN_OR_OBSTACLE_INTRUSION", 0.0, drive_inhibit=True)
 
         speed = min(max(frame.owner_speed_mps, 0.0), c.max_speed_mps)
         return Result(State.SIDE_BY_SIDE_MOVING, "SIDE_BY_SIDE_TARGET_VALID", speed)
