@@ -446,3 +446,10 @@ Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders
 - Stop safely when perception is uncertain, sensors fail, localization is lost or the environment is outside the defined operating envelope.
 
 **Evidence status:** Proposed / Specified concept only. The six cameras, LiDAR and other sensors are not claimed to be purchased, integrated, implemented, tested or validated. The diagram is a conceptual placement reference, not a CAD drawing or field-of-view validation.
+
+
+## Hardware & Technical Readiness
+
+PUI89's engineering handover baseline for hardware partners, manufacturers and technical reviewers is documented in the [PUI89 AI NOMAD Hardware & Technical Readiness file](docs/HARDWARE-TECHNICAL-READINESS.md). It covers product scope, Observation / WorldState / ActionProposal / FailureReport interfaces, architecture handover, mass/power/thermal/sensor TBDs, evidence labels, safety boundaries, fault injection, OFF-01–OFF-15, regulatory planning, IP controls and partner checklist.
+
+**Maturity notice:** this is a documentation and test-planning baseline. It does not claim a built or integrated hardware prototype, completed physical tests, validation, certification or production readiness. All untested items remain NOT YET VERIFIED.
