@@ -446,3 +446,7 @@ Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders
 - Stop safely when perception is uncertain, sensors fail, localization is lost or the environment is outside the defined operating envelope.
 
 **Evidence status:** Proposed / Specified concept only. The six cameras, LiDAR and other sensors are not claimed to be purchased, integrated, implemented, tested or validated. The diagram is a conceptual placement reference, not a CAD drawing or field-of-view validation.
+
+## Product Concept Baseline v1.1
+
+See [PUI89 AI NOMAD — Preliminary Product Concept Baseline v1.1](docs/portfolio/PUI89_PRODUCT_CONCEPT_BASELINE_V1.1.md) for the preliminary design envelope, AI/control boundary and explicit maturity limitations. This is a concept/software-architecture baseline, not evidence of a built or field-validated physical product.
