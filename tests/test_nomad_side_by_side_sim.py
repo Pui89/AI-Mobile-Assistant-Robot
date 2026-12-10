@@ -1,6 +1,6 @@
 import unittest
 
-from nomad_side_by_side_sim import (
+from simulation.nomad_side_by_side_sim import (
     Config, Frame, SideBySideSimulator, State, scenario_catalog,
 )
 
