@@ -3,12 +3,23 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 import hashlib
+import math
+
+
+def _finite_number(value: object) -> bool:
+    return (
+        isinstance(value, (int, float))
+        and not isinstance(value, bool)
+        and math.isfinite(value)
+    )
+
 
 def parse_timestamp(value: str) -> datetime:
     dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
     if dt.tzinfo is None:
         raise ValueError("timestamp must include a timezone")
     return dt.astimezone(timezone.utc)
+
 
 @dataclass(frozen=True)
 class Observation:
@@ -29,9 +40,14 @@ class Observation:
             raise ValueError("identity, domain, metric, unit and location are required")
         if self.quality not in {"VALID", "DEGRADED", "INVALID"}:
             raise ValueError("invalid quality state")
-        if self.uncertainty is not None and self.uncertainty < 0:
-            raise ValueError("uncertainty cannot be negative")
+        if not _finite_number(self.value):
+            raise ValueError("observation value must be a finite real number")
+        if self.uncertainty is not None and (
+            not _finite_number(self.uncertainty) or self.uncertainty < 0
+        ):
+            raise ValueError("uncertainty must be a finite non-negative real number")
         parse_timestamp(self.timestamp)
+
 
 @dataclass(frozen=True)
 class Baseline:
@@ -43,20 +59,29 @@ class Baseline:
     location: str
 
     def validate(self) -> None:
-        if self.tolerance < 0 or self.sample_count < 1:
+        if not _finite_number(self.mean):
+            raise ValueError("baseline mean must be a finite real number")
+        if not _finite_number(self.tolerance) or self.tolerance < 0:
+            raise ValueError("baseline tolerance must be a finite non-negative real number")
+        if isinstance(self.sample_count, bool) or not isinstance(self.sample_count, int) or self.sample_count < 1:
             raise ValueError("invalid baseline tolerance or sample count")
         if not all((self.metric, self.unit, self.location)):
             raise ValueError("baseline metric, unit and location are required")
+
 
 def evaluate(observation: Observation, baseline: Baseline, now: datetime | None = None,
              max_age_seconds: int = 3600) -> dict:
     observation.validate()
     baseline.validate()
+    if isinstance(max_age_seconds, bool) or not isinstance(max_age_seconds, int) or max_age_seconds < 0:
+        raise ValueError("max_age_seconds must be a non-negative integer")
     if (observation.metric, observation.unit, observation.location) != (
         baseline.metric, baseline.unit, baseline.location
     ):
         raise ValueError("observation and baseline metric/unit/location must match")
     current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None or current.utcoffset() is None:
+        raise ValueError("now must be timezone-aware")
     age = (current - parse_timestamp(observation.timestamp)).total_seconds()
     digest = hashlib.sha256(observation.observation_id.encode()).hexdigest()[:12]
     limitations = []
