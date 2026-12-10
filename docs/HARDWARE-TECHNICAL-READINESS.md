@@ -41,8 +41,8 @@ Partner co-design package:
 
 ### Open engineering register (TBD)
 
-- [ ] Target envelope 35–40 L × 30–33 W × 35–40 H cm and 8–9 kg empty are preliminary targets only
-- [ ] reconcile with current active mass baseline before approval. Centre of gravity and tip stability
+- [ ] Confirm preliminary target envelope: 35–40 L × 30–33 W × 35–40 H cm; confirm 8–9 kg empty-mass target. Neither is a verified or frozen specification.
+- [ ] Establish the approved mass budget and centre-of-gravity envelope; assess static/dynamic tip stability and payload effects.
 - [ ] four-wheel geometry and drive/brake architecture
 - [ ] handle and user interaction
 - [ ] camera locations and physical privacy shutter
