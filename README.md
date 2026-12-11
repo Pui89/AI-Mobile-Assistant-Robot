@@ -2,7 +2,20 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+## Current founder-approved product definition (2026-12-10)
+
+PUI89 AI NOMAD is a **compact upright, dog-inspired four-wheel mobile assistant with an integrated handle**. It is user-directed and intended for supervised short-range mobility, obstacle awareness and personal assistance. The dog-inspired visual language does **not** mean a quadruped robot dog. NOMAD is **not travel luggage**; all earlier suitcase/luggage descriptions and conflicting legacy concept references below are superseded by this definition.
+
+- **Preliminary envelope (H × W × D):** 600–680 × 380–420 × 250–300 mm.
+- **Wheel layout:** exactly four small integrated wheels underneath the upright body.
+- **Human control:** user-directed movement, continuous human supervision, conservative stop behaviour and manual recovery.
+- **Design language:** Deep Navy with restrained Electric Cyan details.
+- **TBD:** empty mass, storage volume, payload, exact camera/sensor counts, runtime, speed, terrain limits and ingress protection.
+
+These are preliminary design targets only. No prototype, measured performance, certification, model training or field validation is claimed. The previous suitcase-style illustration is intentionally withheld pending a new concept render.
+
+
+<!-- Legacy suitcase-style concept image withheld pending current-definition render. -->
 
 
 
