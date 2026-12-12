@@ -1,12 +1,12 @@
-# PUI89 AI NOMAD — Compact Vertical Four-Wheel Mobile Assistant
+# PUI89 AI NOMAD — Upright Smart-Suitcase AI Companion
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD compact vertical four-wheel mobile assistant concept](docs/images/ai-nomad-concept.svg)
+![PUI89 AI NOMAD upright smart-suitcase companion concept](docs/images/ai-nomad-smart-suitcase.svg)
 
 
 
-**A compact, upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels.**
+**A premium upright smart-suitcase companion with practical storage, four integrated wheels, a retractable handle and user-directed AI assistance.**
 
 ## Product family & series architecture
 
@@ -14,9 +14,9 @@
 
 ### Series 01 — Suitcase (first / original design)
 
-Series 01 is the original NOMAD design direction: an upright, suitcase-inspired enclosure with a compact vertical silhouette, exactly four small integrated wheels and user-directed handling provisions such as an integrated pull handle where confirmed by the final design. The visual language is premium and understated, using Deep Navy with restrained Electric Cyan details.
+Series 01 is the original NOMAD design direction: a premium upright smart-suitcase body with practical personal-item storage, exactly four small integrated wheels and a retractable telescopic pull handle. The visual language is premium and understated, using Deep Navy with restrained Electric Cyan details.
 
-“Suitcase-inspired” describes the shape and handling cues only. NOMAD remains a mobile-assistant product—not ordinary luggage, a carry-on product, or a storage-first suitcase. The assistant function, safe and transparent operation, accessible controls, privacy and four-wheel compact mobility take priority over luggage styling.
+NOMAD is a **smart-suitcase AI companion and personal-safety assistant**, combining practical storage with supervised, user-directed mobility and local perception. It is not merely conventional luggage. Its AI assistance, safe and transparent operation, accessible controls, privacy and four-wheel mobility must work together. No airline or cabin-baggage approval is implied.
 
 ### Future series
 
@@ -39,7 +39,7 @@ All drawings and images remain concept material unless supported by documented p
 
 **Real-world reference:** cite existing compact four-wheel service robots, mobile-assistant platforms, handles, wheels, sensors and relevant indoor/outdoor routes. References illustrate available components and contexts, not a completed PUI89 NOMAD.
 
-**PUI89 concept image:** NOMAD artwork represents a compact upright mobile assistant with a vertically proportioned body and exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
+**PUI89 concept image:** NOMAD artwork represents the upright smart-suitcase companion with practical storage, a retractable handle, four small integrated wheels and Deep Navy with restrained Electric Cyan details. It is a design concept, not evidence of a built or validated product.
 
 **Evidence caption:** identify real third-party reference equipment, PUI89 concept artwork, simulations and verified prototype tests separately. Never imply autonomous following, payload capacity, range or terrain capability without measured evidence.
 
@@ -47,7 +47,7 @@ All drawings and images remain concept material unless supported by documented p
 
 ## Product identity
 
-PUI89 AI NOMAD is an **compact upright vertical mobile assistant designed to blend into everyday travel settings**. Its defining form is compact mobile-assistant enclosure: four integrated wheels, four small integrated wheels, a Deep Navy finish and restrained Electric Cyan details. It should remain understated and non-threatening, so its appearance remains calm and non-threatening without obscuring safety-critical status, required disclosures or venue rules. Its design goal is to accompany and assist its owner without attracting unnecessary attention. The handle also supports user-directed manual handling; it does not imply autonomous following or unsupervised operation.
+PUI89 AI NOMAD is an **upright smart-suitcase AI companion designed for everyday travel and personal assistance**. Its defining form combines a practical luggage-style enclosure, usable personal-item storage, four integrated wheels, a retractable telescopic handle, a Deep Navy finish and restrained Electric Cyan details. Its appearance should remain calm and premium without obscuring safety-critical status, required disclosures or venue rules. The user retains control; the design does not imply validated autonomous following or unsupervised operation.
 
 ## Understated, transparent design philosophy
 
@@ -70,7 +70,7 @@ These are proposed product directions, not verified or implemented capabilities.
 
 ## Canonical compact vertical form
 
-**The body must stand upright in a vertical orientation**, like a compact upright vertical mobile-assistant body with exactly four small integrated wheels. It is not a bulky luggage or luggage design. This is a shape and proportion reference only; it is not a claim of airline approval, cabin-baggage compliance, or permission to operate the device aboard an aircraft.
+**The body must stand upright in a conventional suitcase-like orientation**, with a compact premium luggage silhouette, practical storage, a retractable handle and exactly four small integrated wheels. The reference is a suitcase form factor, not a claim of airline approval, cabin-baggage compliance or permission to operate the device aboard an aircraft.
 
 - **Body orientation:** tall, upright and vertically proportioned. The main enclosure rises above the wheel base; it must not be laid flat or presented as a low horizontal rover platform.
 - **Wheel arrangement:** exactly four small, discreet wheels located underneath the bottom base, one near each corner. The wheels support the upright body and should be visually integrated into the base.
@@ -360,13 +360,13 @@ Handbook status is SPECIFIED. It defines labels and review rules; it does not me
 
 ## 2027–2028 engineering upgrade direction
 
-AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Its engineering priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
+AI NOMAD remains an **upright smart-suitcase AI companion** with practical storage, a retractable handle and four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot, industrial cart or oversized travel trunk. Its engineering priorities are stability, predictable rolling, obstacle awareness, local mapping, battery-aware operation, privacy and user-directed mobility.
 
 The previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor-to-outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
 
 ## 2027–2028 engineering upgrade direction
 
-AI NOMAD remains a **compact, upright, vertical-bodied four-wheel mobile assistant** with four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot or bulky conventional luggage product. Priorities are adaptive wheel–terrain interaction, stability on transitions and ramps, wheel-slip/traction estimation, predictive mobility, obstacle avoidance, local mapping, battery-aware mission planning and quiet, unobtrusive operation as a design goal.
+AI NOMAD remains an **upright smart-suitcase AI companion** with practical storage, a retractable handle and four small integrated wheels. Preserve the Deep Navy and Electric Cyan design direction. It is not a quadruped, bodyguard robot, industrial cart or oversized travel trunk. Priorities are stability, predictable rolling, obstacle awareness, local mapping, battery-aware operation, privacy and user-directed mobility.
 
 Previously stated dimensions, mass and payload are proposed targets only until supported by CAD, a verified BOM and physical measurements. Evaluate indoor/outdoor transitions and representative surfaces in simulation before controlled prototype testing. No autonomy, payload, range, weather resistance or mobility performance is claimed as validated.
 
@@ -387,7 +387,7 @@ This 4D visual is a **concept storyboard**: a product/system concept shown acros
 
 ## Recommended next milestone — freeze the vertical mobile-assistant form
 
-The approved product identity is a **compact upright vertical mobile assistant with exactly four small integrated wheels**, in Deep Navy with restrained Electric Cyan. It is not a bulky suitcase, carry-on or luggage-style product. Keep storage secondary to the mobile-assistant body.
+The approved product identity is a **premium upright smart-suitcase AI companion** with practical personal-item storage, a retractable handle and exactly four small integrated wheels, in Deep Navy with restrained Electric Cyan. Do not imply airline or cabin-baggage approval.
 
 Before expanding AI autonomy:
 - Freeze a dimensioned envelope and packaging layout; identify wheelbase, centre of gravity, sensor placement, battery/electronics separation and service access.
@@ -410,14 +410,14 @@ Before expanding AI autonomy:
 - [P07/P08 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P07_08.md)
 
 
-## Preliminary global product dimensions — design targets only
+## Upright smart-suitcase dimensions & usable storage — preliminary targets (13 December 2026)
 
-- **Upright suitcase body:** 600–680 H × 380–420 W × 250–300 D mm, including fixed caster assembly and with telescopic handle retracted.
+- **Overall envelope:** 550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels and with telescopic handle retracted.
 - **Handle extended height:** 950–1,100 mm from floor as a study range.
-- **Internal volume target:** approximately 45–65 L; **complete mass target:** 8–9 kg, with a 10 kg design ceiling.
+- **Usable storage target:** 35–40 L; external geometric envelope approximately 48 L. **Empty-mass target:** 8–9 kg; preliminary complete-mass design ceiling 10 kg.
 - **Architecture:** four replaceable luggage-style casters; battery and compute mounted low; protected user-storage and electronics compartments.
 
-This is an upright, tall suitcase companion—not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Dimensions, tipping stability, rolling resistance, handle strength and weather protection require testing.
+This is an upright smart-suitcase companion, not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Usable storage, mass, tipping stability, rolling resistance, handle strength and weather protection require engineering and testing.
 
 ## Camera, 360° Perception & Physical Intelligence
 

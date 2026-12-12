@@ -4,20 +4,21 @@
 
 ## 1. Product family
 
-PUI89 AI NOMAD is the single product-family identity for PUI89's compact four-wheel mobile assistant. Series may vary exterior styling and user-facing industrial-design treatments while preserving the product's purpose and approved core architecture.
+PUI89 AI NOMAD is PUI89's upright smart-suitcase AI companion and personal-safety assistant, with practical storage, a retractable handle and four small integrated wheels. Series may vary exterior styling while preserving this product identity and its approved core architecture.
 
 ## 2. Series 01 — Suitcase
 
 Series 01 is the first and original NOMAD design direction.
 
-- Upright / vertical compact body.
-- Suitcase-inspired silhouette and familiar handling cues.
-- Exactly four small integrated wheels.
+- Upright smart-suitcase body with practical personal-item storage.
+- Overall preliminary envelope: **550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels, handle retracted**.
+- Usable storage target: **35–40 L**; external geometric envelope approximately **48 L**.
+- Empty-mass target: **8–9 kg**; preliminary complete-mass design ceiling: **10 kg**.
+- Exactly four small integrated wheels and an integrated retractable telescopic pull handle.
 - Deep Navy with restrained Electric Cyan details.
-- Integrated user-handling provision; a pull/telescopic handle remains subject to ergonomic and mechanical design confirmation.
-- The product remains a mobile assistant, not ordinary luggage, carry-on baggage or a storage-first suitcase.
+- AI assistance and personal-safety alerts remain user-directed; physical performance is not validated.
 
-The suitcase reference is a styling and handling inspiration only. It does not establish airline or cabin-baggage compliance, dimensions, mass, payload, autonomy, range, terrain capability or weather resistance.
+These are preliminary engineering targets, not frozen manufacturing specifications or measured prototype results. They do not establish airline or cabin-baggage compliance, payload, autonomy, range, terrain capability or weather resistance.
 
 ## 3. Future series governance
 
@@ -28,7 +29,7 @@ Series 02+ are reserved for possible future styling families. They are not curre
 | Area | Family-level rule |
 |---|---|
 | Brand | PUI89 AI NOMAD remains the product-family name. |
-| Purpose | Compact mobile assistant; not luggage-first. |
+| Purpose | Smart-suitcase AI companion with practical storage and user-directed assistance. |
 | Mobility | Four-wheel architecture is the current family baseline; any change requires explicit review. |
 | Design | Series-specific exterior styles are permitted within safety and usability constraints. |
 | Evidence | Concept, specified, implemented, tested and validated states must remain distinct. |

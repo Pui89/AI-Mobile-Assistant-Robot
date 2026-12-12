@@ -4,7 +4,7 @@
 **Parent standard:** PUI89 Robotics & Mobile Systems Hardware Safety Gate V1.0
 
 ## Product-specific scope
-Upright four-wheel mobile assistant with integrated handle for supervised, user-directed assistance. It is not a suitcase/luggage product and not an autonomous follower. Local controls and safe behavior must remain available without a phone app, Wi-Fi, or cloud connection.
+Upright smart-suitcase AI companion with practical storage, four wheels and an integrated retractable handle for supervised, user-directed assistance. Overall preliminary envelope: 550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels; usable-storage target 35–40 L; empty-mass target 8–9 kg and preliminary 10 kg complete-mass ceiling. These are unvalidated design targets. Autonomous following is not validated and remains disabled until separately approved and verified. Local controls and safe behavior must remain available without a phone app, Wi-Fi, or cloud connection.
 
 ## Required mobility and structure checks
 - Establish centre-of-gravity envelope for empty, nominal, and maximum payload; test tip stability during turning, stopping, threshold crossing, handle use, and foreseeable user-applied forces.

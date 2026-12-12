@@ -8,7 +8,7 @@
 
 NOMAD must look and behave like a refined personal travel companion—not an experimental robot, a humanoid machine or an industrial cart. Its exterior should feel familiar, premium, calm and socially acceptable in airports, hotels, shopping centres, offices and other permitted public environments.
 
-The visual reference is a premium upright carry-on suitcase, while the product remains an AI mobile assistant with useful cargo capacity. It must not be presented as ordinary luggage or imply airline/cabin-baggage approval.
+NOMAD is a premium upright smart-suitcase AI companion with practical personal-item storage, four integrated wheels and a retractable handle. This design does not imply airline or cabin-baggage approval.
 
 ## 2. Exterior design requirements
 
@@ -22,7 +22,7 @@ The visual reference is a premium upright carry-on suitcase, while the product r
 - Provide a physical camera privacy shutter/cover and an accessible physical stop control.
 - Avoid unnecessary flashing lights, loud sounds, abrupt movements and decorative features that make the device conspicuous.
 
-**Preliminary envelope only:** H 600–680 mm × W 380–420 mm × D 250–300 mm. These are concept targets, not frozen manufacturing dimensions. Final dimensions, mass, cargo volume, stability and handle geometry require engineering and user validation.
+**Preliminary envelope only:** H 550 mm × W 350 mm × D 250 mm (55 × 35 × 25 cm), including wheels with the telescopic handle retracted. External geometric envelope is approximately 48 L; usable storage target is 35–40 L. Empty-mass target is 8–9 kg, with a preliminary 10 kg complete-mass ceiling. These are unvalidated engineering targets, not frozen manufacturing dimensions. Stability, usable volume, mass and handle geometry require engineering and user validation.
 
 ## 3. Walk-together mobility experience
 
