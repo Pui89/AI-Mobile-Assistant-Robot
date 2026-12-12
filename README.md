@@ -410,7 +410,7 @@ Before expanding AI autonomy:
 - [P07/P08 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P07_08.md)
 
 
-## Preliminary global product dimensions — design targets only
+## Upright smart-suitcase dimensions & usable storage — preliminary targets (13 December 2026)
 
 - **Overall envelope:** 550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels and with telescopic handle retracted.
 - **Handle extended height:** 950–1,100 mm from floor as a study range.
