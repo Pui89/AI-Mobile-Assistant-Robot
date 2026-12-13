@@ -453,3 +453,18 @@ Near-field proximity sensors, physical bumper sensing, an IMU and wheel encoders
 PUI89's engineering handover baseline for hardware partners, manufacturers and technical reviewers is documented in the [PUI89 AI NOMAD Hardware & Technical Readiness file](docs/HARDWARE-TECHNICAL-READINESS.md). It covers product scope, Observation / WorldState / ActionProposal / FailureReport interfaces, architecture handover, mass/power/thermal/sensor TBDs, evidence labels, safety boundaries, fault injection, OFF-01–OFF-15, regulatory planning, IP controls and partner checklist.
 
 **Maturity notice:** this is a documentation and test-planning baseline. It does not claim a built or integrated hardware prototype, completed physical tests, validation, certification or production readiness. All untested items remain NOT YET VERIFIED.
+
+
+## Owner-operated physical camera privacy shutter
+
+Every image-capturing camera lens on AI NOMAD must have a physical plastic privacy cover that the owner can close directly by hand. This is a hardware privacy boundary, not an app-only setting.
+
+- **CLOSED:** the cover physically blocks the lens. The corresponding camera stream must be unavailable to visual AI/perception, recording, storage, transmission and remote viewing.
+- **OPEN:** only the owner can reopen the cover by direct physical action at the device. AI, automation, voice commands, apps, remote operators and network services must never open it.
+- Every image-capturing lens must be covered; OPEN/CLOSED state must be visually obvious.
+- If shutter state is uncertain or a state sensor fails, visual capture and processing remain disabled until the owner physically confirms OPEN.
+- Non-imaging sensors may continue only when separately permitted by the owner; a camera shutter does not disable or imply control over those sensors.
+
+**Owner privacy principle:** If the owner has not physically opened the lens, AI NOMAD must not open it or capture images through it.
+
+**Evidence status:** Requirement documented; mechanical design, firmware integration and verification remain NOT YET IMPLEMENTED / NOT YET VERIFIED. See [AI NOMAD Physical Privacy Shutter Requirement](docs/requirements/AI_NOMAD_PHYSICAL_PRIVACY_SHUTTER_V1.md).
