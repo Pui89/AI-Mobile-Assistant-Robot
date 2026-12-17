@@ -2,7 +2,7 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![แนวคิดกระเป๋าอัจฉริยะ PUI89 AI NOMAD ทรงตั้งตรง](docs/images/ai-nomad-smart-suitcase.svg)
+![แนวคิดกระเป๋าอัจฉริยะ PUI89 AI NOMAD ทรงตั้งตรง](https://pui89.github.io/images/ai-nomad-smart-suitcase.svg)
 
 
 
