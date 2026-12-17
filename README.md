@@ -2,7 +2,7 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md)
 
-![PUI89 AI NOMAD upright smart-suitcase companion concept](docs/images/ai-nomad-smart-suitcase.svg)
+![PUI89 AI NOMAD upright smart-suitcase companion concept](https://pui89.github.io/images/ai-nomad-smart-suitcase.svg)
 
 
 
