@@ -468,3 +468,12 @@ Every image-capturing camera lens on AI NOMAD must have a physical plastic priva
 **Owner privacy principle:** If the owner has not physically opened the lens, AI NOMAD must not open it or capture images through it.
 
 **Evidence status:** Requirement documented; mechanical design, firmware integration and verification remain NOT YET IMPLEMENTED / NOT YET VERIFIED. See [AI NOMAD Physical Privacy Shutter Requirement](docs/requirements/AI_NOMAD_PHYSICAL_PRIVACY_SHUTTER_V1.md).
+
+
+## Cybersecurity & Anti-Tampering Architecture
+
+The NOMAD cybersecurity baseline defines hardware root of trust, secure boot and signed updates, authenticated wireless communication, owner identity and access control, encrypted data, intrusion/tamper event handling, safe recovery, supply-chain controls and a minimum verification plan.
+
+**Status:** DOCUMENTED / PROPOSED. No security hardware integration, firmware implementation, penetration testing or security validation is claimed.
+
+See [PUI89 AI NOMAD Cybersecurity & Anti-Tampering Architecture v1.0](docs/security/PUI89_AI_NOMAD_CYBERSECURITY_ANTI_TAMPERING_ARCHITECTURE_V1.0.md).
