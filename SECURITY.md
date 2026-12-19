@@ -1,24 +1,29 @@
-# Security Policy
+# AI NOMAD — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.
 
-HOMEGUARD AI is an early-stage, software-first building-condition intelligence demonstrator. It is not a certified fire, intrusion, structural, electrical or life-safety system.
+## Specific security focus
+Secure pairing and user-directed control; minimize travel/location data; authenticate sensor/event streams; signed firmware; protect thermal/battery controller configuration; no unauthorized remote unlock or movement.
 
-## Reporting a vulnerability
+## Mandatory controls
+1. Inventory assets, interfaces, data flows and trust boundaries; maintain a threat model.
+2. Require authenticated privileged access, least privilege and unique credentials.
+3. Verify integrity of code, firmware, model weights, configurations, calibration and data manifests.
+4. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+5. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+6. Keep secrets out of source, logs and build artifacts; define rotation/revocation.
+7. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+8. Validate and bound untrusted inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+9. Log security events without secrets or unnecessary personal data; define privacy retention/deletion.
+10. Define incident response, patching, recovery and vulnerability disclosure.
+11. AI outputs do not replace independent safety interlocks or authorize unsafe physical actions.
+12. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-Please do not publish exploit details, credentials, private building data or personal information in a public issue.
+## Evidence and release gate
+Record commit/build, versions, test procedure, environment, expected/actual results, logs and limitations. Use DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS.
 
-If GitHub private vulnerability reporting is enabled for this repository, use the repository's **Security → Advisories → Report a vulnerability** flow. Otherwise, contact the repository maintainer privately through an established channel before public disclosure. Do not include sensitive operational details in public discussions.
+## Zero-cost constraint
+Prefer local/offline checks. Do not introduce paid services, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private media or personal data.
 
-Please include the affected version or commit, a concise impact description, reproducible steps where safe, and any suggested mitigation.
-
-## Security response
-
-Reports will be triaged on a best-effort basis. No response-time or remediation-time guarantee is made while this project is maintained on a limited-resource basis.
-
-## Current security limitations
-
-- Automated scans are safeguards, not proof that the software is secure.
-- No production deployment or independent penetration test is claimed.
-- No real building network, sensor gateway or actuator is connected by the initial demonstrator.
-- Never use this software as the only protection against fire, intrusion or another emergency.
+## References
+NISTIR 8259A; NIST SP 800-193; NIST SP 800-218; CISA Secure by Design; OWASP ASVS/IoT Security Guidance. This policy is not evidence of implementation, testing, certification or production deployment.
