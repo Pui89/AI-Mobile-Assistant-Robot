@@ -1,24 +1,47 @@
-# Security Policy
+# AI NOMAD — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.  
+**Applies to:** software, AI models, data, APIs, sensors, firmware, hardware interfaces, development tools and operational processes in this repository.
 
-HOMEGUARD AI is an early-stage, software-first building-condition intelligence demonstrator. It is not a certified fire, intrusion, structural, electrical or life-safety system.
+## Security objectives
+- Confidentiality, integrity, availability, privacy and physical safety.
+- Least privilege, authenticated identity, minimized attack surface and secure updates.
+- Fail-safe behavior under uncertain, missing, stale, corrupted or unauthenticated inputs.
+- Traceable security decisions and honest evidence status.
 
-## Reporting a vulnerability
+## Product/repository-specific requirements
+Secure device pairing and user-directed control; minimize location/travel data; authenticate and freshness-check sensor/event streams; signed firmware; protect thermal/battery controller configuration; no remote unlock or movement without explicit authorization and local safety constraints.
 
-Please do not publish exploit details, credentials, private building data or personal information in a public issue.
+## Mandatory controls
+1. Maintain an asset, interface, data-flow and trust-boundary inventory.
+2. Threat-model remote/local access, credential compromise, malicious inputs, supply-chain compromise, denial of service, privacy leakage and physical consequences.
+3. Require authentication for privileged and remote operations; use least privilege and remove default/shared credentials.
+4. Verify integrity of code, firmware, model weights, configurations, calibration files and data manifests.
+5. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+6. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+7. Keep secrets out of source, logs, public issues and build artifacts; define key rotation/revocation.
+8. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+9. Validate and bound all external inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+10. Log security-relevant events without secrets or unnecessary personal data.
+11. Define privacy purpose, minimization, retention, access and deletion.
+12. Define incident response, patching, recovery and vulnerability disclosure.
+13. AI outputs must not replace independent safety interlocks or authorize unsafe physical actions.
+14. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-If GitHub private vulnerability reporting is enabled for this repository, use the repository's **Security → Advisories → Report a vulnerability** flow. Otherwise, contact the repository maintainer privately through an established channel before public disclosure. Do not include sensitive operational details in public discussions.
+## Verification and release gate
+Record the exact commit/build, component versions, procedure, environment, expected/actual results, logs and limitations. Use the evidence states DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS. A release must not claim security readiness while critical findings remain unresolved.
 
-Please include the affected version or commit, a concise impact description, reproducible steps where safe, and any suggested mitigation.
+## Cost and operational constraints
+Prefer local/offline and zero-cost checks. Do not introduce paid cloud, paid scanners, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private sensor media or personal data.
 
-## Security response
+## Incident handling
+Check the vendor's official advisory and exact affected-version matrix. Prioritize actively exploited exposed assets; isolate exposure where safe; preserve evidence; patch using supported guidance; rotate secrets if compromise is suspected; verify remediation. A patch does not prove that prior compromise did not occur.
 
-Reports will be triaged on a best-effort basis. No response-time or remediation-time guarantee is made while this project is maintained on a limited-resource basis.
+## References
+- NISTIR 8259A — IoT Device Cybersecurity Capability Core Baseline.
+- NIST SP 800-193 — Platform Firmware Resiliency Guidelines.
+- NIST SP 800-218 — Secure Software Development Framework.
+- CISA Secure by Design guidance.
+- OWASP ASVS / IoT Security Guidance, as applicable.
 
-## Current security limitations
-
-- Automated scans are safeguards, not proof that the software is secure.
-- No production deployment or independent penetration test is claimed.
-- No real building network, sensor gateway or actuator is connected by the initial demonstrator.
-- Never use this software as the only protection against fire, intrusion or another emergency.
+This policy is a requirements document, not evidence of implementation, testing, certification or production deployment.
