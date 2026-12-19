@@ -477,3 +477,8 @@ The NOMAD cybersecurity baseline defines hardware root of trust, secure boot and
 **Status:** DOCUMENTED / PROPOSED. No security hardware integration, firmware implementation, penetration testing or security validation is claimed.
 
 See [PUI89 AI NOMAD Cybersecurity & Anti-Tampering Architecture v1.0](docs/security/PUI89_AI_NOMAD_CYBERSECURITY_ANTI_TAMPERING_ARCHITECTURE_V1.0.md).
+
+
+## Natural Rubber × AI & Robotics Integration
+
+- [Natural Rubber Integration — AI NOMAD](docs/materials/PUI89_NATURAL_RUBBER_INTEGRATION_NOMAD_20261219.md) — proposed material applications, existing research-topic mapping, physical/AI interfaces, test metrics, evidence gates and validation boundaries. **DOCUMENTED / PROPOSED; no material tests or product validation are claimed.**
