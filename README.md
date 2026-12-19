@@ -482,3 +482,8 @@ See [PUI89 AI NOMAD Cybersecurity & Anti-Tampering Architecture v1.0](docs/secur
 ## Natural Rubber × AI & Robotics Integration
 
 - [Natural Rubber Integration — AI NOMAD](docs/materials/PUI89_NATURAL_RUBBER_INTEGRATION_NOMAD_20261219.md) — proposed material applications, existing research-topic mapping, physical/AI interfaces, test metrics, evidence gates and validation boundaries. **DOCUMENTED / PROPOSED; no material tests or product validation are claimed.**
+
+
+## Cybersecurity and Secure-by-Design
+
+- [Repository security policy](SECURITY.md) — product-specific cybersecurity requirements, evidence gates, zero-cost constraints and incident-response baseline.
