@@ -35,7 +35,7 @@ The declaration is not evidence. VERIFIED requires at least one evidence referen
 - Performance samples are ordered oldest-to-newest and must cite evidence.
 - A trend is screened only when at least three samples exist.
 - A suspected decline requires monotonically non-increasing scores and a first-to-last drop at or above the configured threshold.
-- Explicit degradation signals may be ACTIVE, OBSERVED, CLEARED or UNKNOWN.
+- Explicit degradation signals may be ACTIVE, OBSERVED, CLEARED or UNKNOWN; UNKNOWN itself keeps the decision at WAIT.
 - A trend or signal produces a risk flag and WAIT; it does not claim certainty about future failure or diagnose a physical cause.
 - Missing history is INSUFFICIENT_HISTORY, never “healthy”.
 
