@@ -99,8 +99,6 @@ class SelfModel:
             raise ValueError("system_id is required")
         if not self.operating_state.strip():
             raise ValueError("operating_state is required")
-        if not self.capabilities:
-            raise ValueError("at least one declared capability is required")
         for capability in self.capabilities:
             capability.validate()
         for sensor in self.sensors:
