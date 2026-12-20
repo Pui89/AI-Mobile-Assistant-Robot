@@ -72,6 +72,27 @@ class SelfModelV02Tests(unittest.TestCase):
         )
         self.assertEqual(result["decision"], "WAIT")
 
+    def test_not_declared_capability_remains_unknown(self):
+        result = assess_self_v02(
+            model(capabilities=(profile(declaration=Declaration.NOT_CLAIMED),)),
+            ["terrain_perception"],
+        )
+        self.assertEqual(result["decision"], "WAIT")
+        self.assertIn("terrain_perception", result["unknowns"])
+
+    def test_unknown_degradation_signal_causes_wait(self):
+        signal = DegradationSignal(
+            "unknown-condition", "terrain_perception", "Condition not yet assessed",
+            SignalState.UNKNOWN,
+        )
+        result = assess_self_v02(model(degradation_signals=(signal,)))
+        self.assertEqual(result["decision"], "WAIT")
+        self.assertIn("DEGRADATION_STATE_UNKNOWN:unknown-condition", result["risk_flags"])
+
+    def test_empty_required_capability_set_is_rejected(self):
+        with self.assertRaises(ValueError):
+            assess_self_v02(model(), [])
+
     def test_declining_performance_is_flagged_not_predicted(self):
         history = tuple(
             PerformanceSample("terrain_perception", score, f"fixture-{i}")
