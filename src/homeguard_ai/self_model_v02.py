@@ -171,8 +171,8 @@ def assess_self_v02(model: SelfModelV02,
         required_capabilities if required_capabilities is not None
         else (item.name for item in model.capabilities)
     ))
-    if any(not isinstance(name, str) or not name.strip() for name in required):
-        raise ValueError("required capability names must be non-empty strings")
+    if not required or any(not isinstance(name, str) or not name.strip() for name in required):
+        raise ValueError("at least one non-empty required capability name is required")
 
     profiles = {item.name: item for item in model.capabilities}
     capability_results = []
@@ -192,6 +192,7 @@ def assess_self_v02(model: SelfModelV02,
             declared = "SYSTEM_DECLARES_CAPABILITY"
         else:
             declared = "NOT_DECLARED"
+            unknowns.append(name)
 
         if profile.verification == Verification.FAILED:
             verified = "FAILED"
@@ -215,6 +216,8 @@ def assess_self_v02(model: SelfModelV02,
             or profile.runtime_state != RuntimeState.AVAILABLE
         ):
             risk_flags.append("DECLARED_CAPABILITY_NOT_FULLY_CONFIRMED:" + name)
+        elif profile.declaration == Declaration.NOT_CLAIMED:
+            risk_flags.append("CAPABILITY_NOT_DECLARED:" + name)
 
         trend = _trend_for(name, model.performance_history, model.decline_threshold)
         if trend["status"] == "DECLINING_TREND_SUSPECTED":
@@ -223,10 +226,14 @@ def assess_self_v02(model: SelfModelV02,
         signals = [
             signal for signal in model.degradation_signals
             if signal.affects_capability == name
-            and signal.state in (SignalState.ACTIVE, SignalState.OBSERVED)
+            and signal.state in (SignalState.ACTIVE, SignalState.OBSERVED, SignalState.UNKNOWN)
         ]
         for signal in signals:
-            risk_flags.append("DEGRADATION_SIGNAL:" + signal.signal_id)
+            if signal.state == SignalState.UNKNOWN:
+                unknowns.append(name)
+                risk_flags.append("DEGRADATION_STATE_UNKNOWN:" + signal.signal_id)
+            else:
+                risk_flags.append("DEGRADATION_SIGNAL:" + signal.signal_id)
 
         capability_results.append({
             "name": name,
