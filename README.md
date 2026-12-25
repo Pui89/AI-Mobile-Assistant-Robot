@@ -427,7 +427,7 @@ Before expanding AI autonomy:
 
 - **Overall envelope:** 550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels and with telescopic handle retracted.
 - **Handle extended height:** 950–1,100 mm from floor as a study range.
-- **Usable storage target:** 35–40 L; external geometric envelope approximately 48 L. **Empty-mass target:** 8–9 kg; preliminary complete-mass design ceiling 10 kg.
+- **Usable storage target:** TBD pending packaging/volume verification. **External envelope:** 640 × 400 × 275 mm (H × W × D). **Empty-mass target:** 12–16 kg; **luggage payload:** 15–20 kg; **maximum gross-mass design envelope:** 36 kg. All values are preliminary and unvalidated.
 - **Architecture:** four replaceable luggage-style casters; battery and compute mounted low; protected user-storage and electronics compartments.
 
 This is an upright smart-suitcase companion, not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Usable storage, mass, tipping stability, rolling resistance, handle strength and weather protection require engineering and testing.
