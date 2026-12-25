@@ -44,7 +44,7 @@ class Observation:
         fields = (self.observation_id, self.sensor_id, self.domain, self.metric, self.unit, self.location)
         if any(not isinstance(value, str) or not value.strip() for value in fields):
             raise ValueError("identity, domain, metric, unit and location must be non-empty strings")
-        if self.quality not in {"VALID", "DEGRADED", "INVALID"}:
+        if not isinstance(self.quality, str) or self.quality not in {"VALID", "DEGRADED", "INVALID"}:
             raise ValueError("invalid quality state")
         if type(self.calibrated) is not bool:
             raise ValueError("calibrated must be a boolean")
