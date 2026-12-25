@@ -12,7 +12,7 @@
 - **Payload:** 15–20 kg packed/carry payload target
 - **Gross / maximum:** ≤36 kg maximum gross-mass design envelope
 
-Payload means luggage contents carried by the suitcase. These targets supersede earlier smaller web-page concept figures; wheel/handle geometry, usable volume, airline rules and ergonomic lift tests remain open. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+Payload means luggage contents carried by the suitcase. These targets supersede earlier smaller web-page concept figures; wheel/handle geometry, usable volume, airline rules and ergonomic lift tests remain open. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/main/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
 
 
 ![PUI89 AI NOMAD upright smart-suitcase companion concept](https://pui89.github.io/images/ai-nomad-smart-suitcase.svg)
