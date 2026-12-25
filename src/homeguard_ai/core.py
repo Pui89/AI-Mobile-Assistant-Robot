@@ -15,7 +15,12 @@ def _finite_number(value: object) -> bool:
 
 
 def parse_timestamp(value: str) -> datetime:
-    dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("timestamp must be a non-empty ISO-8601 string")
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (TypeError, ValueError) as exc:
+        raise ValueError("timestamp must be a valid ISO-8601 string") from exc
     if dt.tzinfo is None:
         raise ValueError("timestamp must include a timezone")
     return dt.astimezone(timezone.utc)
@@ -36,10 +41,13 @@ class Observation:
     uncertainty: float | None = None
 
     def validate(self) -> None:
-        if not all((self.observation_id, self.sensor_id, self.domain, self.metric, self.unit, self.location)):
-            raise ValueError("identity, domain, metric, unit and location are required")
+        fields = (self.observation_id, self.sensor_id, self.domain, self.metric, self.unit, self.location)
+        if any(not isinstance(value, str) or not value.strip() for value in fields):
+            raise ValueError("identity, domain, metric, unit and location must be non-empty strings")
         if self.quality not in {"VALID", "DEGRADED", "INVALID"}:
             raise ValueError("invalid quality state")
+        if type(self.calibrated) is not bool:
+            raise ValueError("calibrated must be a boolean")
         if not _finite_number(self.value):
             raise ValueError("observation value must be a finite real number")
         if self.uncertainty is not None and (
@@ -65,12 +73,17 @@ class Baseline:
             raise ValueError("baseline tolerance must be a finite non-negative real number")
         if isinstance(self.sample_count, bool) or not isinstance(self.sample_count, int) or self.sample_count < 1:
             raise ValueError("invalid baseline tolerance or sample count")
-        if not all((self.metric, self.unit, self.location)):
-            raise ValueError("baseline metric, unit and location are required")
+        if any(not isinstance(value, str) or not value.strip() for value in
+               (self.metric, self.unit, self.location)):
+            raise ValueError("baseline metric, unit and location must be non-empty strings")
 
 
 def evaluate(observation: Observation, baseline: Baseline, now: datetime | None = None,
              max_age_seconds: int = 3600) -> dict:
+    if not isinstance(observation, Observation):
+        raise ValueError("observation must be an Observation")
+    if not isinstance(baseline, Baseline):
+        raise ValueError("baseline must be a Baseline")
     observation.validate()
     baseline.validate()
     if isinstance(max_age_seconds, bool) or not isinstance(max_age_seconds, int) or max_age_seconds < 0:
