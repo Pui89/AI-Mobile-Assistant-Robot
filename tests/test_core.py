@@ -30,3 +30,26 @@ def test_timezone_required():
 def test_simulation_label_and_channels():
     r=run_scenario(89); assert r["evidence_status"]=="SIMULATION-ONLY"
     assert len(r["findings"])==3
+
+
+def test_malformed_timestamp_type_is_rejected_as_value_error():
+    with pytest.raises(ValueError, match="timestamp"):
+        obs(timestamp=None).validate()
+
+
+def test_empty_or_non_string_identity_fields_are_rejected():
+    for field, value in (("sensor_id", None), ("domain", []), ("location", "  ")):
+        with pytest.raises(ValueError):
+            obs(**{field: value}).validate()
+
+
+def test_calibration_flag_must_be_boolean():
+    with pytest.raises(ValueError, match="calibrated"):
+        obs(calibrated="yes").validate()
+
+
+def test_evaluate_rejects_missing_contract_objects():
+    with pytest.raises(ValueError, match="observation"):
+        evaluate(None, base())
+    with pytest.raises(ValueError, match="baseline"):
+        evaluate(obs(), None)
