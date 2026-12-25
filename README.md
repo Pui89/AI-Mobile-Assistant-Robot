@@ -4,6 +4,17 @@
 **Engineering standard:** [PUI89 AI-First Engineering Adoption Profile](docs/PUI89_AI_FIRST_ENGINEERING_ADOPTION_V1_2026-12-20.md)
 [English](README.md) · [ภาษาไทย](README.th.md)
 
+## Preliminary dimensions & mass targets — 2026-12-26
+
+**Status: PROPOSED / NOT ENGINEERING-VALIDATED.**
+- **External envelope:** 640 × 400 × 275 mm (H × W × D; upright suitcase)
+- **Empty / ready mass:** 12–16 kg empty suitcase-system target
+- **Payload:** 15–20 kg packed/carry payload target
+- **Gross / maximum:** ≤36 kg maximum gross-mass design envelope
+
+Payload means luggage contents carried by the suitcase. These targets supersede earlier smaller web-page concept figures; wheel/handle geometry, usable volume, airline rules and ergonomic lift tests remain open. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+
+
 ![PUI89 AI NOMAD upright smart-suitcase companion concept](https://pui89.github.io/images/ai-nomad-smart-suitcase.svg)
 
 
@@ -416,7 +427,7 @@ Before expanding AI autonomy:
 
 - **Overall envelope:** 550 H × 350 W × 250 D mm (55 × 35 × 25 cm), including wheels and with telescopic handle retracted.
 - **Handle extended height:** 950–1,100 mm from floor as a study range.
-- **Usable storage target:** 35–40 L; external geometric envelope approximately 48 L. **Empty-mass target:** 8–9 kg; preliminary complete-mass design ceiling 10 kg.
+- **Usable storage target:** TBD pending packaging/volume verification. **External envelope:** 640 × 400 × 275 mm (H × W × D). **Empty-mass target:** 12–16 kg; **luggage payload:** 15–20 kg; **maximum gross-mass design envelope:** 36 kg. All values are preliminary and unvalidated.
 - **Architecture:** four replaceable luggage-style casters; battery and compute mounted low; protected user-storage and electronics compartments.
 
 This is an upright smart-suitcase companion, not a low box-shaped robot. Airline cabin-baggage compliance is not claimed because limits vary by carrier and market. Usable storage, mass, tipping stability, rolling resistance, handle strength and weather protection require engineering and testing.
