@@ -1,0 +1,8 @@
+"Input_ID","Design_Input","Required_Value_or_Decision","Evidence_Required","Status"
+"NOM-IN-001","Product silhouette","Upright suitcase orientation, four integrated wheels, retractable handle","Product definition","SPECIFIED"
+"NOM-IN-002","External dimensions","Width, depth, height and handle extension","User/product requirements + dimensioned drawing","OPEN"
+"NOM-IN-003","Mass and payload","Complete mass, luggage payload and CoG envelope","Mass budget + stability analysis","OPEN"
+"NOM-IN-004","Wheel and drive topology","Four-wheel arrangement, steering, drive and brake configuration","Kinematic trade study + tests","OPEN"
+"NOM-IN-005","Tip and handling safety","Static/dynamic stability, handle loads, stairs/curbs limits","Analysis + physical test","OPEN"
+"NOM-IN-006","Battery and thermal","Pack, BMS, charging interface, runtime and cooling","Datasheets + thermal/electrical analysis","OPEN"
+"NOM-IN-007","Sensor coverage","Obstacle awareness, blind spots, calibration and privacy","Sensor datasheets + coverage study","OPEN"
