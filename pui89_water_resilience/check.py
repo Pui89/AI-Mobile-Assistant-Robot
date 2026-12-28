@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse
 import json
+import math
 from datetime import datetime, timezone
 from pathlib import Path
 import sys
@@ -40,13 +41,30 @@ def main() -> int:
     if config["physical_validation"] != "NOT_PERFORMED":
         print("FAIL: software must not self-certify physical validation", file=sys.stderr)
         return 2
-    limit = float(config["temperature_limit_c"])
+    raw_limit = config["temperature_limit_c"]
+    limit = None
+    if raw_limit is not None:
+        try:
+            limit = float(raw_limit)
+        except (TypeError, ValueError):
+            print("FAIL: temperature_limit_c must be a positive finite number or null", file=sys.stderr)
+            return 2
+        if not math.isfinite(limit) or limit <= 0:
+            print("FAIL: temperature_limit_c must be a positive finite number or null", file=sys.stderr)
+            return 2
+
+    safe_limit = limit if limit is not None else 1.0
     scenarios = [
-        ("dry_valid", dict(sensor_valid=True, ingress_detected=False, temperature_c=25, temperature_limit_c=limit), "NORMAL_MONITORING"),
-        ("water_detected", dict(sensor_valid=True, ingress_detected=True, temperature_c=25, temperature_limit_c=limit), "CRITICAL_INGRESS_STOP"),
-        ("sensor_missing_or_invalid", dict(sensor_valid=False, ingress_detected=False, temperature_c=25, temperature_limit_c=limit), "SENSOR_FAULT_SAFE_HOLD"),
-        ("over_temperature", dict(sensor_valid=True, ingress_detected=False, temperature_c=limit, temperature_limit_c=limit), "THERMAL_WARNING"),
+        ("dry_valid", dict(sensor_valid=True, ingress_detected=False, temperature_c=25, temperature_limit_c=safe_limit), "NORMAL_MONITORING"),
+        ("water_detected", dict(sensor_valid=True, ingress_detected=True, temperature_c=25, temperature_limit_c=safe_limit), "CRITICAL_INGRESS_STOP"),
+        ("sensor_missing_or_invalid", dict(sensor_valid=False, ingress_detected=False, temperature_c=25, temperature_limit_c=safe_limit), "SENSOR_FAULT_SAFE_HOLD"),
     ]
+    not_run = []
+    if limit is None:
+        not_run.append({"scenario": "over_temperature", "status": "NOT_RUN",
+                        "reason": "No validated product thermal limit is specified; threshold must not be invented."})
+    else:
+        scenarios.append(("over_temperature", dict(sensor_valid=True, ingress_detected=False, temperature_c=limit, temperature_limit_c=limit), "THERMAL_WARNING"))
     checks = []
     for name, inputs, expected in scenarios:
         actual = classify(**inputs)
@@ -56,9 +74,11 @@ def main() -> int:
         "schema_version": "1.0",
         "project": config["project"],
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "status": "PASS" if passed else "FAIL",
+        "status": ("FAIL" if not passed else "PASS_WITH_LIMITATION" if not_run else "PASS"),
         "checks_passed": sum(item["passed"] for item in checks),
         "checks_total": len(checks),
+        "scenarios_not_run": not_run,
+        "thermal_threshold_status": "UNSPECIFIED_NOT_TESTED" if limit is None else "CONFIGURED_FOR_SOFTWARE_TEST_ONLY",
         "required_monitoring_signals": config["sensors"],
         "physical_validation": "NOT_PERFORMED",
         "waterproof_claim": "NOT_ESTABLISHED",
@@ -75,6 +95,8 @@ def main() -> int:
         args.summary.write_text(
             f"## PUI89 water-resilience checks — {report['status']}\n\n"
             f"- Project: {config['project']}\n- Software scenarios: {report['checks_passed']}/{report['checks_total']} passed\n"
+            f"- Report status: {report['status']}\n"
+            f"- Thermal threshold: {report['thermal_threshold_status']}\n"
             "- Physical validation: NOT PERFORMED\n- Waterproof claim: NOT ESTABLISHED\n",
             encoding="utf-8",
         )
