@@ -1,46 +1,51 @@
-# PUI89 SHIELD Project Implementation Matrix
+# PUI89 SHIELD — Six Active Product Implementation Matrix
 
-**Status legend:** `POLICY_DEFINED` means requirements are documented; `SOFTWARE_REFERENCE` means dependency-free reference logic and tests exist on this development branch; `NOT_CREATED` means the project repository is not present in the connected Pui89 account. None of these statuses establishes physical validation.
+**Portfolio scope:** Exactly six active PUI89 products. Shared AI Core is a cross-product infrastructure layer, not a seventh product. Flood Rescue AI, Multimodal Screening AI, and generic AI Robot Car / AI Robot Motorcycle entries are not active products and must not appear as product rows.
 
-## Shared requirements for all projects
+**Status legend:** `POLICY_DEFINED` means requirements are documented; `SOFTWARE_REFERENCE` means dependency-free reference logic and tests exist; `NOT_VERIFIED` means the implementation or evidence has not been verified. None of these statuses establishes physical validation.
 
-- Reuse `WorldState`, `Observation`, `ActionProposal`, and `FailureReport` from the PUI89 Shared AI Core where already available.
-- Preserve evidence provenance, timestamps, uncertainty, conflicting/missing input and calibration status.
-- Use SHIELD warning states: `NORMAL`, `ADVISORY`, `WARNING`, `CRITICAL`, `EMERGENCY`, `UNKNOWN_DEGRADED`.
-- Require safety gates and human review for consequential physical-action proposals.
-- Keep AI outputs as proposals; no direct actuator command is introduced by the reference policy.
-- Define project-specific safe states, operating envelopes, hazard thresholds and emergency procedures.
-- Run unit, regression, security, simulation and benchmark checks; retain test configuration and evidence.
-- Physical water/fire/battery/impact/functional safety and cybersecurity claims require suitable independent evidence.
+## Shared requirements
 
-## Project-by-project hazard and response matrix
+- Reuse the governed `Observation`, `WorldState`, `ActionProposal`, and `FailureReport` contracts from PUI89 Shared AI Core only after version and compatibility checks.
+- Preserve source provenance, timestamps, uncertainty, conflicting/missing input, calibration and sensor-health status.
+- Keep AI/model outputs advisory; no direct actuator command or autonomous safety override.
+- Missing, stale, invalid or conflicting evidence must degrade to a product-defined safe/hold state.
+- Require human approval for consequential physical actions and explicit human reset after latched safety faults.
+- Define product-specific operating domains, hazard limits, safe states, emergency stops, recovery and maintenance.
+- Software tests, synthetic simulations, component tests and physical validation are separate evidence classes.
 
-| Project | Principal hazard focus | Safe-state design questions (must be answered and tested per project) | Current repository status |
+## Product-by-product hazard and response matrix
+
+| Active product | Principal hazard focus | Required safe-state / test focus | Current evidence interpretation |
 |---|---|---|---|
-| 01 Coconut Harvest AI | Worker/animal proximity, falling fruit, cutter and arm pinch/jam, dropped loads, tree/terrain stability, rain/moisture, battery and motor heat | Inhibit cutting when the safety envelope is uncertain; prevent uncontrolled arm/load motion; require local emergency stop and human recovery; never assume a sensor alone protects a worker | Existing repository; SHIELD branch prepared |
-| 02 Flood Rescue AI | Water depth/current, capsizing, buoyancy, propulsion and retractable-wheel faults, ingress, battery isolation, tether/load limits, people/animal detection, communications/GPS loss | Define a tested flotation/degraded mode; avoid unsafe thrust or anchoring assumptions; preserve rescue-person safety and manual recovery; do not claim 0–15 m capability without structural and field evidence | Existing repository; SHIELD branch prepared |
-| 03 Multimodal Screening AI | Sensor disagreement, calibration drift, false positives/negatives, adversarial inputs, data provenance, privacy, power/thermal faults | If evidence is incomplete or conflicting, return inconclusive and request qualified human review; never autonomously accuse, enforce, detain or take coercive action | Existing repository; SHIELD branch prepared |
-| 04 Homeguard AI Nomad | Smoke/heat/fire, water leaks, electrical anomalies, stairs/falls, child/pet proximity, pinch points, tampering, privacy and network loss | Stop or park in a project-tested safe location; notify authorized users; preserve privacy; do not claim fire suppression or electrical protection unless actual hardware is installed and validated | Existing repository; SHIELD branch prepared |
-| 05 AI Robot Car | Pedestrians/cyclists, collision, braking/steering faults, tire and stability faults, road/weather conditions, battery thermal events, sensor/GPS spoofing, communication loss, driver override | Define a vehicle-specific minimal-risk condition; avoid sudden-stop assumptions; maintain driver override and independent braking/steering/battery safeguards; no autonomous road operation before formal validation | **Repository not found / not created** |
-| 06 AI Robot Motorcycle | Rider fall, lean-angle and balance dynamics, traction/wheel slip, braking, road users, blind spots, battery/thermal events, sensor faults, rider override | Prioritize rider stability; never issue unvalidated steering/braking/torque commands; define rider override and independently validated emergency behavior; start with rider-assistance research, not full autonomy | **Repository not found / not created** |
+| **AI HOME** — `AI-Home-Safety-Robot` | Indoor collision, stairs/edges, children/pets, wheel pinch, battery/thermal/electrical faults, sensor uncertainty, privacy and network loss | Four-wheel indoor stop/hold behaviour; independent physical E-stop and motor inhibit; edge protection not solely software; physical camera shutter/capture inhibit; no face identification; no control of locks, breakers, valves, appliances or certified alarms | Software reference tests exist; full suite and physical hardware validation not established |
+| **AI NOMAD** — `AI-Mobile-Assistant-Robot` | Pedestrian/obstacle intrusion, corridor clearance, owner-session/track uncertainty, localization/sensor loss, actuator mismatch, watchdog, E-stop and low battery | Stop/yield on uncertainty; latch critical faults; human-acknowledged reset; manual mode has no assist command; test side-by-side and luggage handling as separate capabilities | 81 tests + 13 subtests and deterministic side-by-side simulation reported passing; physics, perception and physical tests not established |
+| **Sentinel** — `PUI89-All-Terrain-Inspection-Robot` | Terrain/traction, slope and rollover, water ingress, obstacle and human proximity, sensor disagreement, localization, communications, battery and thermal faults | Terrain-specific mobility limits; conservative stop/hold; water/ingress and recovery constraints; evidence-backed sensor health; no field capability claim without tests | 453 Python tests passed in inspected CI job; three-version matrix reported successful; package metadata identity correction is on a separate unverified branch |
+| **PUI89 AI Global SUV** — `PUI89-AI-Global-SUV` | HEV energy and thermal management, braking/vehicle control boundary, flood/water exposure, traction, driver override, sensor uncertainty and battery faults | Petrol-primary Full HEV remains driver-controlled; AI advisory only; unknown water means do not enter; no wading/passability certificate from simulation; preserve independent vehicle safety systems | 78 software tests and synthetic engineering checks reported passing; no vehicle/road/flood validation |
+| **AI Step-Through Scooter** — `AI-Step-Through-Scooter` | Road-surface uncertainty, traction, visibility, obstacles, rider stability, braking, weather, battery and sensor faults | Unknown surface never normal; advisory-only output; no throttle/brake/steering/ignition commands; rider control and independent safety systems remain authoritative | 17 software tests reported passing; no physical scooter, road or rider validation |
+| **Coconut Harvest AI** — `Coconut-Harvest-AI` | Boom/reach stability, falling fruit/load, cutter and pinch/jam, worker/animal exclusion zone, collision, force/speed/height, terrain, wind/rain, power and thermal faults | Inhibit hazardous action on uncertainty; physical E-stop and independent load/boom restraint; collision/exclusion-zone evidence; safe manual recovery; reach claims must be validated at the actual configuration | Latest full test workflow blocked at dependency installation; G1 safety and dataset-gate test sources exist but no current full-suite pass verified |
 
-## Minimum validation layers
+## Cross-product validation layers
 
-1. **Contract/unit tests:** schemas, missing/stale/conflicting inputs, warning-state precedence, evidence references and human-approval flags.
-2. **Software integration tests:** sensor adapters, stale-message rejection, logging, privacy and permission boundaries.
-3. **Simulation:** project-specific hazard scenarios with fixed seeds, model/version capture, expected outcomes and repeatable metrics.
-4. **Component bench tests:** only when suitable equipment and safe facilities exist; document calibration and test limits.
-5. **Assembled-system / field validation:** separate approval, hazard analysis, competent supervision and appropriate independent assessment.
+1. **Contract and unit tests:** schema, invalid inputs, missing/stale/conflicting evidence, fail-closed state, authority and reset rules.
+2. **Integration tests:** each product's adapters, model/sensor interfaces, Shared AI Core mapping, offline mode, privacy and update/recovery boundaries.
+3. **Synthetic simulation:** product-specific hazard scenarios, fixed seeds where applicable, expected outputs, deterministic replay and evidence manifests.
+4. **Component bench tests:** calibrated instruments, approved procedures and recorded limits; no hazardous test without an approved safe facility.
+5. **Assembled prototype / vehicle / field validation:** separately authorised, supervised, risk-assessed and independently reviewed where required.
 
-## Shared benchmark record
+For every scenario record scenario ID, active product, hazard, initial state, injected fault, expected result, actual result, evidence refs, software/configuration version, seed, limitations, reviewer and retest disposition.
 
-For every scenario, record: scenario ID, project, hazard, initial state, injected fault, expected warning, expected safe-state proposal, actual result, false alarm/missed hazard, latency, evidence references, software/configuration version, random seed (if simulated), limitations and reviewer.
+## Prohibited portfolio drift
 
-Do not combine simulation success with physical validation. Do not invent thresholds. Thresholds must come from the project hazard analysis, component specifications and appropriate standards.
+The following are not active product rows and must not be reintroduced into six-product coverage:
+- Extreme Flood Rescue AI / Flood Rescue AI
+- Multimodal Narcotics Screening AI
+- Generic AI Robot Car
+- Generic AI Robot Motorcycle
+- “AI NOMAD 2027” as a product name
 
-## Next implementation actions
+The active vehicle product is **PUI89 AI Global SUV**; the active two-wheel product is **AI Step-Through Scooter**. The active mobile assistant is **AI NOMAD** within the AI-Mobile-Assistant-Robot repository.
 
-- Keep the common warning policy and contract tests in sync across the existing repositories until a separately governed shared-core package is established.
-- Add project-specific scenario tests before enabling any physical response.
-- Review existing repository workflows and security checks; avoid duplicate paid scans or new services.
-- Create the Car and Motorcycle repositories only when repository creation is explicitly available/authorized; apply this standard from their first commit.
+## Release interpretation
+
+Passing a software test suite does not establish model accuracy, mechanical integrity, electrical safety, functional safety, environmental resistance, regulatory conformity, commercial readiness or safe unattended operation. Missing evidence remains `NOT_VERIFIED` / `HOLD`.
