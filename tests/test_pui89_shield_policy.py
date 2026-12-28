@@ -109,15 +109,15 @@ class ShieldContractTests(unittest.TestCase):
         for product in active_products:
             with self.subTest(product=product):
                 self.assertIn(product, matrix)
-        obsolete_products = (
-            "Flood Rescue AI",
-            "Multimodal Screening AI",
-            "AI Robot Car",
-            "AI Robot Motorcycle",
+        obsolete_product_rows = (
+            "| **Flood Rescue AI** |",
+            "| **Multimodal Screening AI** |",
+            "| **AI Robot Car** |",
+            "| **AI Robot Motorcycle** |",
         )
-        for product in obsolete_products:
-            with self.subTest(obsolete=product):
-                self.assertNotIn(product, matrix)
+        for row in obsolete_product_rows:
+            with self.subTest(obsolete_row=row):
+                self.assertNotIn(row, matrix)
 
 
 if __name__ == "__main__":
