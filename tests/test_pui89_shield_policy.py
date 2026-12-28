@@ -16,9 +16,6 @@ from pui89_shield_policy import (
 )
 
 
-ROOT = Path(__file__).resolve().parents[1]
-
-
 class ShieldWarningPolicyTests(unittest.TestCase):
     def test_valid_low_risk_evidence_is_normal(self):
         self.assertEqual(classify_warning(HazardAssessment(
@@ -99,13 +96,28 @@ class ShieldContractTests(unittest.TestCase):
         self.assertIn("project", catalog)
         self.assertGreaterEqual(len(catalog["scenarios"]), 13)
 
-    def test_six_project_matrix_covers_vehicle_projects_and_existing_projects(self):
+    def test_six_project_matrix_matches_the_active_portfolio(self):
         matrix = (ROOT / "docs/PUI89_SHIELD_PROJECT_IMPLEMENTATION_MATRIX.md").read_text(encoding="utf-8")
-        for project in ("Coconut Harvest AI", "Flood Rescue AI",
-                        "Multimodal Screening AI", "Homeguard AI Nomad",
-                        "AI Robot Car", "AI Robot Motorcycle"):
-            self.assertIn(project, matrix)
-        self.assertIn("Repository not found / not created", matrix)
+        active_products = (
+            "AI HOME",
+            "AI NOMAD",
+            "Sentinel",
+            "PUI89 AI Global SUV",
+            "AI Step-Through Scooter",
+            "Coconut Harvest AI",
+        )
+        for product in active_products:
+            with self.subTest(product=product):
+                self.assertIn(product, matrix)
+        obsolete_products = (
+            "Flood Rescue AI",
+            "Multimodal Screening AI",
+            "AI Robot Car",
+            "AI Robot Motorcycle",
+        )
+        for product in obsolete_products:
+            with self.subTest(obsolete=product):
+                self.assertNotIn(product, matrix)
 
 
 if __name__ == "__main__":
