@@ -55,9 +55,9 @@ def main() -> int:
 
     safe_limit = limit if limit is not None else 1.0
     scenarios = [
-        ("dry_valid", dict(sensor_valid=True, ingress_detected=False, temperature_c=25, temperature_limit_c=safe_limit), "NORMAL_MONITORING"),
-        ("water_detected", dict(sensor_valid=True, ingress_detected=True, temperature_c=25, temperature_limit_c=safe_limit), "CRITICAL_INGRESS_STOP"),
-        ("sensor_missing_or_invalid", dict(sensor_valid=False, ingress_detected=False, temperature_c=25, temperature_limit_c=safe_limit), "SENSOR_FAULT_SAFE_HOLD"),
+        ("dry_valid", dict(sensor_valid=True, ingress_detected=False, temperature_c=0, temperature_limit_c=safe_limit), "NORMAL_MONITORING"),
+        ("water_detected", dict(sensor_valid=True, ingress_detected=True, temperature_c=0, temperature_limit_c=safe_limit), "CRITICAL_INGRESS_STOP"),
+        ("sensor_missing_or_invalid", dict(sensor_valid=False, ingress_detected=False, temperature_c=0, temperature_limit_c=safe_limit), "SENSOR_FAULT_SAFE_HOLD"),
     ]
     not_run = []
     if limit is None:
