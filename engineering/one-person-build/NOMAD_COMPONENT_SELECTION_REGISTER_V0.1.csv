@@ -1,0 +1,13 @@
+line_id,subsystem,function,minimum_selection_requirements,manufacturer,exact_mpn,quantity,unit_mass_g,price,quote_date,datasheet_url,country_of_origin,manufacturing_site,ownership_screen,material_or_chemistry,certification_or_standard,lifecycle_status,commercial_rights,verification_method,status
+NOM-BOM-001,Structure,Outer shell,Impact durability stiffness mass cleanability and repairability,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Material and impact tests,HOLD
+NOM-BOM-002,Cargo,Internal liner and dividers,Net usable volume load restraint abrasion and cleaning,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Volume and load tests,HOLD
+NOM-BOM-003,Mobility,Four integrated wheels,Load rating diameter width bearing noise rolling resistance,TBD,TBD,4,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Wheel load and rolling tests,HOLD
+NOM-BOM-004,Drive,Motor gearbox and brake,Torque speed braking duty thermal and manual release,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Torque and stopping tests,HOLD
+NOM-BOM-005,Handle,Telescopic handle assembly,Extension lock pull/push loads fatigue pinch protection,TBD,TBD,1,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Static fatigue and misuse tests,HOLD
+NOM-BOM-006,Power,Battery pack and BMS,Energy peak current protection provenance and containment,TBD,TBD,1,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Thermal and electrical tests,HOLD
+NOM-BOM-007,Compute,Main compute module,Local inference budget OS power thermal lifecycle,TBD,TBD,1,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Workload benchmark,HOLD
+NOM-BOM-008,Control,Safety controller and motor inhibit,Watchdog deterministic stop and fault-safe outputs,TBD,TBD,1,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Fault injection and stop tests,HOLD
+NOM-BOM-009,Perception,Owner-relative sensing,Verified range FOV update rate occlusion and privacy,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Controlled tracking tests,HOLD
+NOM-BOM-010,Perception,Obstacle sensing,Range material limits blind zones calibration and failure detection,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Obstacle and false-alarm tests,HOLD
+NOM-BOM-011,Connectivity,Local radio and antenna,Local link coverage coexistence emissions origin and security,TBD,TBD,1,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,RF and coexistence tests,HOLD
+NOM-BOM-012,Interface,Physical stop and indicators,Accessibility visibility and independent safe state,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Human factors and fault tests,HOLD
