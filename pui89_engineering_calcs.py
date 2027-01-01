@@ -1,21 +1,87 @@
-"""Mobile assistant/smart-suitcase preliminary mobility and stability calculators."""
+"""Preliminary mobility and stability calculators for a four-wheel smart-suitcase assistant.
+
+All outputs are screening calculations only. They are not component selection,
+safety limits, a validated dynamic model or authorization for powered testing.
+"""
 import math
-G=9.80665
-def _p(n,x,z=False):
-    if not isinstance(x,(int,float)) or not math.isfinite(x) or x<0 or (x==0 and not z): raise ValueError(f"{n} invalid")
-    return float(x)
+
+G = 9.80665
+
+
+def _positive(name, value, allow_zero=False):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise ValueError(f"{name} must be a finite number")
+    value = float(value)
+    if not math.isfinite(value) or value < 0 or (value == 0 and not allow_zero):
+        raise ValueError(f"{name} invalid")
+    return value
+
+
+def _slope(slope_deg):
+    if isinstance(slope_deg, bool) or not isinstance(slope_deg, (int, float)):
+        raise ValueError("slope_deg must be finite and between -90 and 90 degrees")
+    slope_deg = float(slope_deg)
+    if not math.isfinite(slope_deg) or not -90.0 < slope_deg < 90.0:
+        raise ValueError("slope_deg must be finite and between -90 and 90 degrees")
+    return slope_deg
+
+
+def _driven_wheel_count(value):
+    if isinstance(value, bool) or not isinstance(value, int) or value <= 0:
+        raise ValueError("driven_wheels must be a positive integer")
+    return value
+
+
 def traction_force_n(total_mass_kg, slope_deg=0.0, rolling_resistance=0.04):
-    m=_p("total_mass_kg",total_mass_kg); mu=_p("rolling_resistance",rolling_resistance,True)
-    if not isinstance(slope_deg,(int,float)) or not -90<slope_deg<90: raise ValueError("invalid slope")
-    a=math.radians(slope_deg); return m*G*(math.sin(a)+mu*math.cos(a))
-def wheel_torque_nm(total_mass_kg,wheel_radius_m,driven_wheels,slope_deg=0.0,rolling_resistance=0.04,efficiency=0.8):
-    r=_p("wheel_radius_m",wheel_radius_m); n=_p("driven_wheels",driven_wheels); eta=_p("efficiency",efficiency)
-    if eta>1: raise ValueError("efficiency must be <= 1")
-    return traction_force_n(total_mass_kg,slope_deg,rolling_resistance)*r/(n*eta)
-def static_tipping_factor(base_half_width_m,cg_height_m,lateral_accel_m_s2):
-    b=_p("base_half_width_m",base_half_width_m); h=_p("cg_height_m",cg_height_m); a=_p("lateral_accel_m_s2",lateral_accel_m_s2,True)
-    if a==0: return math.inf
-    return G*b/(a*h)
-def braking_distance_m(speed_m_s,deceleration_m_s2):
-    v=_p("speed_m_s",speed_m_s,True); a=_p("deceleration_m_s2",deceleration_m_s2)
-    return v*v/(2*a)
+    """Signed steady traction force for grade plus rolling resistance."""
+    mass = _positive("total_mass_kg", total_mass_kg)
+    rr = _positive("rolling_resistance", rolling_resistance, allow_zero=True)
+    angle = math.radians(_slope(slope_deg))
+    return mass * G * (math.sin(angle) + rr * math.cos(angle))
+
+
+def wheel_torque_nm(
+    total_mass_kg,
+    wheel_radius_m,
+    driven_wheels,
+    slope_deg=0.0,
+    rolling_resistance=0.04,
+    efficiency=0.8,
+):
+    """Ideal equal-share torque per driven wheel; excludes acceleration and losses beyond efficiency."""
+    radius = _positive("wheel_radius_m", wheel_radius_m)
+    count = _driven_wheel_count(driven_wheels)
+    eta = _positive("efficiency", efficiency)
+    if eta > 1.0:
+        raise ValueError("efficiency must be <= 1")
+    return traction_force_n(total_mass_kg, slope_deg, rolling_resistance) * radius / (count * eta)
+
+
+def wheel_speed_rpm(vehicle_speed_m_s, wheel_radius_m):
+    """No-slip wheel rotational speed for a given linear speed."""
+    speed = _positive("vehicle_speed_m_s", vehicle_speed_m_s, allow_zero=True)
+    radius = _positive("wheel_radius_m", wheel_radius_m)
+    return speed / (2.0 * math.pi * radius) * 60.0
+
+
+def traction_power_w(total_mass_kg, vehicle_speed_m_s, slope_deg=0.0, rolling_resistance=0.04):
+    """Steady traction power at the wheel-ground interface; negative indicates downhill assistance."""
+    speed = _positive("vehicle_speed_m_s", vehicle_speed_m_s, allow_zero=True)
+    return traction_force_n(total_mass_kg, slope_deg, rolling_resistance) * speed
+
+
+def static_tipping_factor(base_half_width_m, cg_height_m, lateral_accel_m_s2):
+    """Rigid-body static lateral tipping factor; not a dynamic stability certification."""
+    half_width = _positive("base_half_width_m", base_half_width_m)
+    cg_height = _positive("cg_height_m", cg_height_m)
+    acceleration = _positive("lateral_accel_m_s2", lateral_accel_m_s2, allow_zero=True)
+    if acceleration == 0:
+        return math.inf
+    return G * half_width / (acceleration * cg_height)
+
+
+def braking_distance_m(speed_m_s, deceleration_m_s2):
+    """Ideal constant-deceleration distance; excludes sensing and human/system reaction time."""
+    speed = _positive("speed_m_s", speed_m_s, allow_zero=True)
+    deceleration = _positive("deceleration_m_s2", deceleration_m_s2)
+    return speed * speed / (2.0 * deceleration)
